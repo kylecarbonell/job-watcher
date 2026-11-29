@@ -76943,6 +76943,18 @@
       "key": "spencer s|||assistant product manager",
       "location": "egg harbor township nj united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:efbe4b1d4558c970d56253374f1ab77ffe0ee38b",
+      "key": "bank of montreal|||software developer new grad",
+      "location": "berkeley heights nj",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0bbf9bab74e9fc7aef0855",
+      "key": "torentify|||cloud engineer",
+      "location": "united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
