@@ -7019,6 +7019,12 @@
       "key": "amazon|||solutions architect ags tech early career 2027 us",
       "location": "austin tx united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0c48a9de8d0a95e27da56e",
+      "key": "microsoft|||software engineer ctj top secret",
+      "location": "reston va united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
