@@ -76955,6 +76955,36 @@
       "key": "torentify|||cloud engineer",
       "location": "united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0c61af4f5bb7ef3fe186b7",
+      "key": "byteful|||graduate software engineer",
+      "location": "manchester england united kingdom",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0c48a9de8d0a95e27da56e",
+      "key": "microsoft|||software engineer ctj top secret",
+      "location": "reston va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6aeb2a2e765815f7d745d4f8",
+      "key": "total expert|||senior software engineer agentic development",
+      "location": "dallas tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0bf5794f5bb7ef3fe17cdc",
+      "key": "xtalks|||quality assurance computer system validation",
+      "location": "wayne pennsylvania united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6a63c8b8979290281c704193",
+      "key": "lambda|||internal tools data product analyst",
+      "location": "san francisco ca united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
