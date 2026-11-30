@@ -77045,6 +77045,378 @@
       "key": "h r block|||assoc product manager",
       "location": "missouri united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:9c824eef-2746-4843-b787-2ab255baba5c",
+      "key": "third bridge group|||associate junior software engineer",
+      "location": "london uk",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:b4820ed449b8fb2d5053dd1d803f637b1a70594c",
+      "key": "ciena|||software engineer new grad",
+      "location": "ottawa on canada",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:fc0ad789ab30cfb235394dc11e2696cfe2ed7d3f",
+      "key": "jp morgan chase|||software engineer 1 multiple teams",
+      "location": "newark de",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:820860caa60de331d5826008e35057cc009132b4",
+      "key": "sierra nevada corporation|||software engineer 1",
+      "location": "southern pines nc",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:5a1cc30f8c9bd9dabc8b2e072e157a39508138bb",
+      "key": "graphcore|||graduate software engineer new grad ai compute libraries performance",
+      "location": "bristol uk",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:26b726392bd2cc48bc128706ff532a5191fc45e0",
+      "key": "graphcore|||software engineer new grad ai compute libraries performance",
+      "location": "bristol uk",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:801f8a09d99f695438f4c0c0da75258cbe07013b",
+      "key": "state street|||software engineer junior rest api development officer",
+      "location": "burlington ma",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:da0dcb95-bd6d-4991-89e5-881c43d15699",
+      "key": "fifth third bank|||data scientist new grad decision sciences group",
+      "location": "cincinnati oh",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:42288a7c4286b3a4015ed104fe9e562b45a710c4",
+      "key": "mantech|||junior data analyst",
+      "location": "ashburn va",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:27331db2de92bcdd9f01cee9a2dfbe31b615a9aa",
+      "key": "pinterest|||master s university graduate data scientist",
+      "location": "4 locationspalo alto ca seattle wa san francisco new york",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:4025d192f91bfdfa6a21dfb22ee88fe12cecc332",
+      "key": "kbr|||junior data engineer",
+      "location": "chantilly va",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:b5b26dafe89381130c164f2886f0b23db6fa12b5",
+      "key": "id me|||associate product manager new grad",
+      "location": "mclean va mountain view ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0ded2339539c788e6dd7ce",
+      "key": "computershare|||business applications specialist",
+      "location": "toronto on canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0de5ff621caf01dbd9faf8",
+      "key": "spacex|||software engineer ads product",
+      "location": "palo alto ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0de2bc2899ca384738b417",
+      "key": "spacex|||software engineer linux kernel",
+      "location": "seattle wa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0de0e9c5b0bc482623f896",
+      "key": "space dynamics laboratory|||embedded software engineer",
+      "location": "north logan ut united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0dce4fc5b0bc482623eb49",
+      "key": "sgi|||developer intermediate developer full stack",
+      "location": "regina sk canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0dd5ebc5b0bc482623efb8",
+      "key": "defence infrastructure organisation dio|||junior software developer",
+      "location": "hereford england united kingdom",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0dd09f621caf01dbd9eb02",
+      "key": "bestgate engineering|||cleared junior software engineer linux applications",
+      "location": "hanover md united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0dcf80c5b0bc482623ebfd",
+      "key": "nokia|||jr embedded software developer timing and synchronization",
+      "location": "ottawa on canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6a50cba15165966a1161bc63",
+      "key": "crossway|||software developer",
+      "location": "wheaton il united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0dc4aa4ecd54c2a7ecaa16",
+      "key": "wyetech llc|||swe 0 software engineer",
+      "location": "annapolis junction md united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0dba93621caf01dbd9de1c",
+      "key": "state of ohio|||software development specialist 1 20102921 20102922",
+      "location": "columbus oh united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0d8a3139539c788e6d9a81",
+      "key": "serco|||software engineer orlando fl",
+      "location": "orlando fl united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0db4952899ca38473894d9",
+      "key": "uk ministry of defence|||junior software developer",
+      "location": "hereford england united kingdom",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0d726f4ecd54c2a7ec82f6",
+      "key": "leonardo|||gradudate software engineer",
+      "location": "basildon england united kingdom",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0db08f4ecd54c2a7ec9c58",
+      "key": "northrop grumman|||2027 associate embedded software engineer roy ut",
+      "location": "roy ut united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0db019f91499900ee5867f",
+      "key": "infosys|||java full stack developer",
+      "location": "jersey city nj united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0da81af91499900ee582ad",
+      "key": "rtx|||full stack software engineer i onsite",
+      "location": "san diego ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0d7407c9045bd0de8bc187",
+      "key": "healthpartners|||application analyst and developer epic cadence and referrals",
+      "location": "bloomington mn united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0d6cd2621caf01dbd9bbe6",
+      "key": "healthpartners|||application analyst and developer epic cadence and referrals",
+      "location": "bloomington mn united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0da76d621caf01dbd9d1c6",
+      "key": "bytedance|||software engineer multiple positions",
+      "location": "san jose ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0da021c5b0bc482623cec6",
+      "key": "onyx point llc|||cloud software engineer 1 kr 6145",
+      "location": "hanover md united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0d979bc5b0bc482623c8d3",
+      "key": "soundexchange|||software engineer new business new tech",
+      "location": "washington washington united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0dd7e04ecd54c2a7ecb4ff",
+      "key": "general dynamics|||software engineer junior level for cross domain solutions",
+      "location": "taunton ma united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0d7a71621caf01dbd9be95",
+      "key": "hudson hospital clinic|||application analyst and developer epic cadence and referrals",
+      "location": "bloomington mn united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0d797a2964016d6f966055",
+      "key": "park nicollet health services|||application analyst and developer epic cadence and referrals",
+      "location": "bloomington mn united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0d763b2964016d6f965fd5",
+      "key": "olivia hospital clinic|||application analyst and developer epic cadence and referrals",
+      "location": "bloomington mn united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0d6de22899ca384738771e",
+      "key": "amery hospital clinic|||application analyst and developer epic cadence and referrals",
+      "location": "bloomington mn united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0d607c39539c788e6d909c",
+      "key": "djr|||quality assurance engineer",
+      "location": "preston england united kingdom",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0d59542964016d6f9658da",
+      "key": "squarespace|||software engineer business systems",
+      "location": "dublin ireland",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0dc3a8621caf01dbd9e402",
+      "key": "simpson strong tie|||associate equipment software engineer early career new graduate",
+      "location": "fulton mo united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0dcaa939539c788e6dc0cd",
+      "key": "shield|||engineer i software test and automation new grad 6218",
+      "location": "arlington va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0dca944ecd54c2a7ecadc2",
+      "key": "shield|||engineer i software test and automation new grad 6218",
+      "location": "san diego ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0dd3e94ecd54c2a7ecb2a3",
+      "key": "brg|||junior software engineer",
+      "location": "chicago il united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0d59fb2964016d6f9658f4",
+      "key": "regeneron|||it applications analyst quality systems",
+      "location": "raheen limerick ireland",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0da88239539c788e6dab5d",
+      "key": "rtx|||software engineer i onsite",
+      "location": "cedar rapids ia united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0db47cc5b0bc482623db62",
+      "key": "northrop grumman|||2027 software engineer dulles va",
+      "location": "dulles va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0dcbbb621caf01dbd9e8c7",
+      "key": "nationwide|||sr engineer software engineer identity access management",
+      "location": "columbus oh united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0deb82621caf01dbd9fde6",
+      "key": "motorola solutions|||software test engineer",
+      "location": "los angeles ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0dea3c2899ca384738b94a",
+      "key": "leidos|||junior software engineer",
+      "location": "clarksburg wv united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0dc00e2899ca3847389c88",
+      "key": "fidelity investments|||april 2027 leap software engineer",
+      "location": "westlake tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0dafb6621caf01dbd9d624",
+      "key": "boeing|||entry level software engineer developer",
+      "location": "richardson tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0dbcd9c5b0bc482623e0f0",
+      "key": "aaa auto club enterprises|||associate cloud engineer",
+      "location": "costa mesa ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0ccf11ab74e9fc7aef1e63",
+      "key": "micron technology|||new college grad product applications engineer",
+      "location": "boise id united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0db4134ecd54c2a7ec9eb9",
+      "key": "lockheed martin|||embedded software engineer asc e1",
+      "location": "grand prairie tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6af85f8c86a9b19681af9450",
+      "key": "national grid|||graduate development program associate product owner us electric it",
+      "location": "waltham ma united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6af85f6c42ae65e2c8f3c781",
+      "key": "national grid|||graduate development program associate product manager us electric it",
+      "location": "waltham massachusetts united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b0da0b039539c788e6da613",
+      "key": "hilco vision|||associate product manager",
+      "location": "mansfield ma united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b0dee4cc5b0bc48262400a3",
+      "key": "women in tech|||associate platform product owner",
+      "location": "birmingham england united kingdom",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b0dde7cf91499900ee5a461",
+      "key": "voya financial|||im entry level analyst program product management analyst",
+      "location": "new york ny united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b0de20b39539c788e6dd156",
+      "key": "s p global|||product specialist indices etf s",
+      "location": "new york ny united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
