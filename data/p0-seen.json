@@ -7025,6 +7025,18 @@
       "key": "microsoft|||software engineer ctj top secret",
       "location": "reston va united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0cc6a8ab74e9fc7aef1de5",
+      "key": "tesla|||software engineer robotaxi simulation vehicle software",
+      "location": "palo alto ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0cc69fde8d0a95e27db0da",
+      "key": "tesla|||software engineer maps navigation robotaxi",
+      "location": "palo alto ca united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
