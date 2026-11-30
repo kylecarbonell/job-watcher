@@ -7037,6 +7037,24 @@
       "key": "tesla|||software engineer maps navigation robotaxi",
       "location": "palo alto ca united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:91754cc467c7d928bbeb4b81e2d5069e94b04c96",
+      "key": "google|||software developer 2 early career",
+      "location": "montreal qc canada waterloo on canada",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:297b1d2aa0ec5dc7d332b9f04e464156f3ed1b93",
+      "key": "google|||software engineer 2 early career",
+      "location": "12 locationspalo alto ca madison wi seattle wa los angeles raleigh nc san bruno ca durham nc pittsburgh pa kirkland wa new york sunnyvale ca mountain view ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b08882d0bb3d71a6231b43c",
+      "key": "h r block|||assoc product manager",
+      "location": "missouri united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
