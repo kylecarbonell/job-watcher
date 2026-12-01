@@ -7085,6 +7085,36 @@
       "key": "bytedance|||software engineer multiple positions",
       "location": "san jose ca united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:bd8218bc-d8fc-4228-9db2-0e017f743011",
+      "key": "nvidia|||deep learning software engineer new grad inference and model optimization",
+      "location": "remote in usa united states",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0e36b9fdad843b97fdc1e3",
+      "key": "oracle|||software developer oracle health ccl sql",
+      "location": "united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0dfaedc5b0bc48262406f4",
+      "key": "spacex|||infrastructure engineer starlink",
+      "location": "redmond wa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0e125939539c788e6de987",
+      "key": "spacex|||wireless software engineer starlink",
+      "location": "redmond wa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0e1267f91499900ee5bff7",
+      "key": "spacex|||wireless software engineer starlink",
+      "location": "palo alto ca united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
