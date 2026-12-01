@@ -7055,6 +7055,36 @@
       "key": "h r block|||assoc product manager",
       "location": "missouri united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:72eaf83ad7722efef58a9b3a406fc94689423037",
+      "key": "pinterest|||university grad software engineer",
+      "location": "san francisco remote in usa",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:27331db2de92bcdd9f01cee9a2dfbe31b615a9aa",
+      "key": "pinterest|||master s university graduate data scientist",
+      "location": "4 locationspalo alto ca seattle wa san francisco new york",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0de5ff621caf01dbd9faf8",
+      "key": "spacex|||software engineer ads product",
+      "location": "palo alto ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0de2bc2899ca384738b417",
+      "key": "spacex|||software engineer linux kernel",
+      "location": "seattle wa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0da76d621caf01dbd9d1c6",
+      "key": "bytedance|||software engineer multiple positions",
+      "location": "san jose ca united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
