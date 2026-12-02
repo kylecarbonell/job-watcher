@@ -7115,6 +7115,48 @@
       "key": "spacex|||wireless software engineer starlink",
       "location": "palo alto ca united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1011f86aaa284d4e1fe757",
+      "key": "bytedance|||software engineer seed model infrastructures sre",
+      "location": "san jose ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0f783f4b9d4901f11d4a4d",
+      "key": "lyft|||software engineer",
+      "location": "san francisco ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0f3118adb1c9c7ace6ad57",
+      "key": "bytedance|||software engineer graduate infrastructure distributed storage 2027 start",
+      "location": "san jose ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0f1af2bfbd3c7230fb66a0",
+      "key": "oracle|||software developer oracle health ccl sql",
+      "location": "united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6ad7a6943dc655658d8ee959",
+      "key": "atlassian|||full stack software engineer",
+      "location": "canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0f152c7e6652edfa94ea4f",
+      "key": "bytedance|||software engineer distributed storage",
+      "location": "san jose ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b0f16789494bbeafd9b0603",
+      "key": "cisco|||engineering product management specialist",
+      "location": "galway ireland",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
