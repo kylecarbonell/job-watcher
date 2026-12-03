@@ -7157,6 +7157,174 @@
       "key": "cisco|||engineering product management specialist",
       "location": "galway ireland",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:e561160e-d698-4c56-bbf9-49aeafeb37f4",
+      "key": "adobe|||machine learning engineer new grad",
+      "location": "san jose ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:736a0bb6-60ff-4551-9529-6e73dde85254",
+      "key": "adobe|||research scientist engineer new grad",
+      "location": "san jose ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:7884d5dd-245b-4a58-a366-ddcef6c1aba6",
+      "key": "adobe|||research scientist engineer new grad",
+      "location": "san francisco",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:183eb52783caf4ae607436ef49a0d2db7e2cf5c3",
+      "key": "adobe|||data scientist new grad",
+      "location": "san jose ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:cedb3a357b96a736462b22c80a3445c71cb6c988",
+      "key": "tiktok|||product manager new grad platform trust and ecosystem",
+      "location": "san jose ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1158061ea92104b5f80db0",
+      "key": "atlassian|||software engineer 2027 graduate canada",
+      "location": "vancouver bc canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b112b8a277b2b5c22f4b0a7",
+      "key": "bytedance|||software development engineer graduate intent based networking 2027 start",
+      "location": "san jose ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b112b85a82eed946e877389",
+      "key": "bytedance|||backend software engineer multiple positions",
+      "location": "seattle wa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b112b7fa82eed946e877384",
+      "key": "bytedance|||software engineer distributed storage",
+      "location": "san jose ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b112b72a82eed946e877374",
+      "key": "bytedance|||frontend software engineer content e commerce multiple positions",
+      "location": "seattle wa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b112b70a82eed946e87736f",
+      "key": "bytedance|||software engineer multiple positions",
+      "location": "san jose ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b112b54a82eed946e877357",
+      "key": "bytedance|||software engineer graduate infrastructure distributed storage 2027 start",
+      "location": "san jose ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b112b5154b2ba99e32ce741",
+      "key": "bytedance|||software engineer graduate traffic infrastructure 2027 start",
+      "location": "san jose ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b112b47277b2b5c22f4b06b",
+      "key": "bytedance|||software engineer seed model infrastructures sre",
+      "location": "san jose ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1077e90e58d1ef57a42ff7",
+      "key": "nvidia|||backend compiler engineer new college grad 2026",
+      "location": "santa clara ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b110f5e21c4a2a667e9566a",
+      "key": "bytedance|||software engineer multiple positions",
+      "location": "san jose ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b10c49da82eed946e875db0",
+      "key": "spacex|||software engineer starlink community",
+      "location": "redmond wa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b10c48f277b2b5c22f49af5",
+      "key": "spacex|||software engineer starlink high throughput networking",
+      "location": "redmond wa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b10c48f7b95ec2d6bf96409",
+      "key": "spacex|||software engineer starlink transit",
+      "location": "redmond wa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b10c48e277b2b5c22f49af4",
+      "key": "spacex|||software engineer starlink aviation",
+      "location": "redmond wa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6afe0da7758942b6422b6e30",
+      "key": "spacex|||software engineer design software starship",
+      "location": "hawthorne ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b105e9c311724ec505f8cb2",
+      "key": "microsoft|||software engineer",
+      "location": "redmond wa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1058409889c88010518ee4",
+      "key": "ibm|||entry level software engineer 2027",
+      "location": "austin tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b105f4e311724ec505f8d3b",
+      "key": "amazon|||amazon dedicated cloud engineer kumo enigma",
+      "location": "arlington va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b104c110e58d1ef57a411e6",
+      "key": "cisco|||software developer embedded systems i full time canada",
+      "location": "kanata on canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0fabf5a4a88ed18814df1a",
+      "key": "qualcomm|||software engineer",
+      "location": "santa clara ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0f18b68da39f9dd1b95fb3",
+      "key": "oracle|||software developer oracle health ccl sql",
+      "location": "united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0f12a6ee8438c63c01836f",
+      "key": "bytedance|||software engineer distributed storage",
+      "location": "san jose ca united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
