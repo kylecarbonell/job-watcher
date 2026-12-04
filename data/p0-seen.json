@@ -7325,6 +7325,312 @@
       "key": "bytedance|||software engineer distributed storage",
       "location": "san jose ca united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:1e678e0a-5028-43fe-81fe-6e7dd5546922",
+      "key": "visa|||software engineer oracle erp junior level",
+      "location": "austin tx",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:6a0251b0-09ad-4bd1-8f2a-4c8944ce8d51",
+      "key": "oracle|||software engineer new grad intern undergrad full time",
+      "location": "nashville tn",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:2c0f820f-97a7-45ec-a07f-bd36b10cb00b",
+      "key": "nvidia|||ai and quant devtech engineer new grad",
+      "location": "california new york",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:268ed9d8-f151-4032-84d8-a484bce71f78",
+      "key": "nvidia|||c software engineer new grad chip design tools",
+      "location": "united states",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:e5b45d432c23343ab4942ead73e2bf62cff17490",
+      "key": "tiktok|||backend software engineer new grad creator strategy",
+      "location": "san jose ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:bc7926d99cb5c429ac309c45f022b0e3d145c11b",
+      "key": "tiktok|||frontend software engineer new grad ads interface",
+      "location": "san jose ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:364294847e36a34594dd23779da7d66497fa5e9f",
+      "key": "tiktok|||software engineer new grad ads infrastructure",
+      "location": "san jose ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:85c00c88d6be5c233e00d41a22a65a4b88bb810d",
+      "key": "tiktok|||backend software engineer new grad feed safety",
+      "location": "seattle wa",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:2c98d328fec7fe20b1430822c5c924496c08007a",
+      "key": "tiktok|||backend software engineer new grad trust safety",
+      "location": "san jose ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:27e596a7b96abd96bafdc71f4e25b9731e560621",
+      "key": "tiktok|||backend software engineer new grad emerging products ai safety",
+      "location": "san jose ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:075b3dea8f0fdcc4e521a16aba508c9e42d87fc0",
+      "key": "tiktok|||backend software engineer new grad trust safety",
+      "location": "seattle wa",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:b828178c705be5cd811ff06823aebbb696f30a18",
+      "key": "tiktok|||software engineer new grad business integrity",
+      "location": "san jose ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:90c91a2575e6525e0fdbb080ae2e9b815ae017c4",
+      "key": "tiktok|||software engineer mobile engineer new grad ads core demonstration",
+      "location": "san jose ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:2b1ed4d89ab06ed206791018e84c1d1c54f0aa81",
+      "key": "tiktok|||software engineer new grad ads measurement signal technology",
+      "location": "san jose ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:7da5ccaaf7c5276a8aac07cb1b2ea80558f251e8",
+      "key": "amazon|||software development engineer 1 inference models optimization aws neuron inference",
+      "location": "cupertino ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:ac0e8b81378f14e3412d982f2618912dd0c431ed",
+      "key": "tiktok|||research engineer new grad realtime codec optimizations video codec",
+      "location": "san diego ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:8bf582ed67d02f6e46f0c84857c6b6333242f415",
+      "key": "tiktok|||research scientist new grad",
+      "location": "seattle wa",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:82c890d5d1dc805656e7d99ec86861d90d0c4559",
+      "key": "tiktok|||research scientist new grad conversational ai",
+      "location": "san jose ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:dc38ed2ae8f9bafd2bf8626a69129f14caba35aa",
+      "key": "tiktok|||machine learning engineer new grad e commerce user growth",
+      "location": "san jose ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:03ad78fe949dcc9b56add61027ef09e5e02e3307",
+      "key": "tiktok|||research scientist new grad tiktok recommendation",
+      "location": "san jose ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:e1165eb016fa2df4a13000a316a79ddd636dc7bd",
+      "key": "tiktok|||machine learning engineer new grad performance monetization",
+      "location": "san jose ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:70c431edf09ec776b32610d048f549aaa9a4a99e",
+      "key": "tiktok|||machine learning engineer new grad search ads",
+      "location": "san jose ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:f47f34a96c84546072ebcbcce1b663e917310c50",
+      "key": "tiktok|||machine learning engineer new grad recommendation",
+      "location": "san jose ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:2c02efeab0488a387752d3f438dc3b3438815844",
+      "key": "tiktok|||research scientist new grad trust and safety",
+      "location": "san jose ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:fceea205b87754f04f32bdaff49c9f21e492adfd",
+      "key": "tiktok|||research scientist new grad recommendation",
+      "location": "san jose ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:bedc94c8ed854e48355b75ed6bb56042763e9d71",
+      "key": "tiktok|||machine learning scientist new grad trust and safety",
+      "location": "san jose ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:4224da3697f4e6dfd5f35ece772c1caf8c0a52a5",
+      "key": "tiktok|||machine learning scientist new grad recommendation",
+      "location": "san jose ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:af6d1378733a024901c2f97364efb083ff20f25d",
+      "key": "tiktok|||machine learning engineer new grad trust and safety",
+      "location": "san jose ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:9bb606714c604427ff07049558bfae230d5a5eed",
+      "key": "tiktok|||research scientist new grad trust and safety",
+      "location": "seattle wa",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:d4ef3e57a2a723e482c49f9c8dfc5d40cc85169d",
+      "key": "tiktok|||research engineer new grad multiple teams",
+      "location": "san jose ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:48cefd482f9261c23b14427555593b1bc5631f0f",
+      "key": "tiktok|||machine learning engineer new grad data search visual search",
+      "location": "san jose ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:9bbe6128049c96b9f4f789199d01696de963a616",
+      "key": "tiktok|||machine learning engineer new grad data search visual search",
+      "location": "san jose ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:9e4f114268b124c92d861361da38b5cdffacf9d6",
+      "key": "tiktok|||machine learning engineer new grad",
+      "location": "seattle wa",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:6a716e37237f431bff6359be9851ad92da7da698",
+      "key": "tiktok|||machine learning infrastructure engineer new grad ads infra",
+      "location": "san jose ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:9b0ec97b758d49b6526a5e456d8725aef55a1ab2",
+      "key": "tiktok|||product solutions and operations new grad global monetization product and technology",
+      "location": "san jose ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:0373710766ed212bf03c00e731192956f47f108a",
+      "key": "tiktok|||content product new grad tiktok local services",
+      "location": "san jose ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b11e824cb4e76ecee63c25f",
+      "key": "nvidia|||c software engineer chip design tools new college grad 2027",
+      "location": "santa clara ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b121830085aa0770a932676",
+      "key": "oracle|||february 2027 undergrad software engineer oracle cloud infrastructure oci nashville tn",
+      "location": "nashville tn united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b12169eceef8eadd2d72f41",
+      "key": "oracle|||february 2027 undergrad software engineer oracle cloud infrastructure oci nashville tn",
+      "location": "nashville tn united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b11b7833a8d78505c9be9ce",
+      "key": "oracle|||oci intern conversion undergrad software engineer full time nashville tn summer 2027",
+      "location": "nashville tn united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b11f6b1cb4e76ecee63d16a",
+      "key": "ibm|||photolithography infrastructure engineer",
+      "location": "poughkeepsie ny united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b11a389ffcc4a68edc50494",
+      "key": "amd|||software development engineer 2",
+      "location": "cambridge england united kingdom",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b11db0416fb26a9adf2cfae",
+      "key": "intel|||eda tools software engineer",
+      "location": "hillsboro or united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b11f693085aa0770a931679",
+      "key": "ibm|||entry level qa test developer",
+      "location": "poughkeepsie ny united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b11d41bd9699dd7c0d8f220",
+      "key": "bytedance|||software engineer multiple positions",
+      "location": "san jose ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b11d40fceef8eadd2d702ff",
+      "key": "bytedance|||backend and infra software engineer graduate dev infra us 2027 start",
+      "location": "san jose ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b11997ba7230599b17d9416",
+      "key": "google|||platform customer engineer smb google cloud",
+      "location": "atlanta ga united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b11b4e91ea92104b5f84d96",
+      "key": "oracle|||oci intern conversion undergrad software engineer full time nashville tn summer 2027",
+      "location": "nashville tn united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1193fd1ea92104b5f82568",
+      "key": "servicenow|||software engineer agent eval platform",
+      "location": "mountain view ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6af4afb92278454e18c378ce",
+      "key": "amazon|||adc engineer i amazon dedicated cloud engineering support engineering",
+      "location": "seattle wa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1239dfd9699dd7c0d9286a",
+      "key": "nvidia|||developer technology engineer compute compression and data processing new college grad 2027",
+      "location": "santa clara ca united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
