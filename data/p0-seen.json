@@ -7631,6 +7631,18 @@
       "key": "nvidia|||developer technology engineer compute compression and data processing new college grad 2027",
       "location": "santa clara ca united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:2ce4487a043569126265632db9fcc245fa739151",
+      "key": "tiktok|||software engineer new grad ads signal measurement",
+      "location": "san jose ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b12ead81d0a5ca530b3ea5a",
+      "key": "google|||customer engineer scaled smb artificial intelligence german spanish",
+      "location": "dublin ireland",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
