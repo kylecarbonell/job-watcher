@@ -80735,6 +80735,84 @@
       "key": "live nation middle east|||product management festiverse college associate",
       "location": "new york ny united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6a930c8bd18f75674827d457",
+      "key": "bae systems|||eng i sw",
+      "location": "nashua nh united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b145860762b44279960cd43",
+      "key": "bae systems|||eng ii sys",
+      "location": "cedar rapids ia united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b145160b9c61e97cf3d2a03",
+      "key": "bae systems|||eng i sys",
+      "location": "boulder co united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b14514119a2251d9057ff4f",
+      "key": "bae systems|||eng i sw",
+      "location": "nashua nh united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b14511f05340fd786c52f2d",
+      "key": "bae systems|||eng i sw",
+      "location": "nashua nh united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1263f859467c9f3c09ac8b",
+      "key": "rhoback|||associate frontend developer ui ux",
+      "location": "charlottesville va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6af8b4c142ae65e2c8f3e05d",
+      "key": "book of the month|||associate product engineer",
+      "location": "new york ny united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b13406764a918e3999f9dbb",
+      "key": "caci international inc|||early career nasa spacecraft flight software development engineer",
+      "location": "houston tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b14426394d171c12f0e4701",
+      "key": "paypal|||software engineer backend python",
+      "location": "austin tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b140b1d94d171c12f0e3c53",
+      "key": "l3harris technologies|||associate integration test engineer 1 job details l3hhcm20",
+      "location": "colorado springs co united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6ac81ef3a444ac5d36f87ca3",
+      "key": "simpson strong tie|||associate equipment software engineer early career new graduate",
+      "location": "fulton mo united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b145c0b7a738ffbabad6002",
+      "key": "l l bean|||temporary assistant product developer",
+      "location": "freeport me united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b140b17b9c61e97cf3d1cc2",
+      "key": "l3harris technologies|||senior associate product management job details l3hhcm20",
+      "location": "rochester ny united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
