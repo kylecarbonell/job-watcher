@@ -7643,6 +7643,30 @@
       "key": "google|||customer engineer scaled smb artificial intelligence german spanish",
       "location": "dublin ireland",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b131e3a7a4d7d5d6e91c9ff",
+      "key": "amazon|||amazon dedicated cloud engineer pyxis",
+      "location": "arlington va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b131d9f1d0a5ca530b40c5a",
+      "key": "microsoft|||software engineer ctj poly",
+      "location": "annapolis junction md united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b13393a1d0a5ca530b41dc1",
+      "key": "amazon web services aws|||amazon dedicated cloud engineer pyxis",
+      "location": "arlington va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b130acd64a918e3999f7c03",
+      "key": "cisco|||software developer embedded systems i co op canada",
+      "location": "kanata on canada",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
