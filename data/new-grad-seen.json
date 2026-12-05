@@ -80663,6 +80663,78 @@
       "key": "live nation entertainment|||product management festiverse college associate",
       "location": "new york ny united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:fe95295ca58ed936f8a854e163464d19b238314f",
+      "key": "h e b|||software engineer 1",
+      "location": "austin tx san antonio tx",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b015e2aa512f514bbde2e57",
+      "key": "whiteoptics llc|||specialist growth transformation software engineering build program job details acuity inc",
+      "location": "atlanta ga united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b13f46db9c61e97cf3d197c",
+      "key": "astrix|||quality assurance specialist",
+      "location": "dayton oh united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b13e08319a2251d9057ec3b",
+      "key": "paypal|||software engineer backend python",
+      "location": "new york ny united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b13e70919a2251d9057ed06",
+      "key": "game companies|||qa tester",
+      "location": "el segundo ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b13aae905340fd786c51101",
+      "key": "amazon web services aws|||amazon dedicated cloud engineer pyxis",
+      "location": "herndon va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b130fcc8871bada0e27f1ab",
+      "key": "citi|||digital android software engineer",
+      "location": "irving tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1342261d0a5ca530b4246f",
+      "key": "boeing|||software quality engineer associate mid level or senior",
+      "location": "berkeley missouri united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b13929d19a2251d9057dd5b",
+      "key": "leidos|||software engineer",
+      "location": "united kingdom",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b13b4c405340fd786c513b6",
+      "key": "dunlop tires north america inc|||product management specialist 24307",
+      "location": "rancho cucamonga ca united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b1335811d0a5ca530b41c60",
+      "key": "venmo|||product manager",
+      "location": "san jose ca united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b13ffa005340fd786c520da",
+      "key": "live nation middle east|||product management festiverse college associate",
+      "location": "new york ny united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
