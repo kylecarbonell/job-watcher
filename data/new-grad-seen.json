@@ -80447,6 +80447,222 @@
       "key": "kawartha dairy ltd|||retail analysis summer student",
       "location": "bobcaygeon ontario canada",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:c161d14b-1b79-4769-b991-4a635b9c442d",
+      "key": "affirm|||software engineer 1 backend",
+      "location": "remote in canada",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:c73832c2-dbf3-49aa-b1df-463ac0f69338",
+      "key": "affirm|||software engineer 1 backend",
+      "location": "remote in usa",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:7154abf7-9403-4b4f-b702-044e3be867da",
+      "key": "h e b|||software engineer 1",
+      "location": "austin tx san antonio tx",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:f29ad5c1-7ba3-4ef5-8641-9a8f9376305a",
+      "key": "nike|||software engineer 1 cp i",
+      "location": "beaverton or",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:ad9c8ead-a3f6-4eaf-81ab-43f550379e7b",
+      "key": "general motors|||software engineer av hil platform and services early career",
+      "location": "sunnyvale ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:b563ac98-24c2-4f6d-b815-032c2d78ba6e",
+      "key": "dexcom|||software development engineer 1",
+      "location": "california",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:13b3dca0-cc47-4910-95b4-b967d46c65c3",
+      "key": "applied materials|||software engineer new grad bs ms degree",
+      "location": "santa clara ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:06efdeec6ba23b7b01e56edac79658c8453b2302",
+      "key": "garmin|||software engineer 1 aviation database",
+      "location": "olathe ks",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:6928373d-a803-4768-8002-eccfe408b430",
+      "key": "invesco|||early career analyst real estate data science",
+      "location": "dallas tx",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:8b26914b-b550-4115-ab08-b1eb46a84c0e",
+      "key": "invesco|||early career analyst real estate data science",
+      "location": "dallas tx",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b13675d77e3753873e1e584",
+      "key": "venmo|||software engineer backend python",
+      "location": "austin tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b135fe01d0a5ca530b43718",
+      "key": "venmo|||software engineer backend python",
+      "location": "austin tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b136941de6c72603b512263",
+      "key": "nexon america|||qa tester",
+      "location": "el segundo ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b13393a1d0a5ca530b41dc1",
+      "key": "amazon web services aws|||amazon dedicated cloud engineer pyxis",
+      "location": "arlington va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b11b230a7230599b17db6e0",
+      "key": "parsons corporation|||software developer",
+      "location": "fort meade md united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b12d110b7f88d2004a8a285",
+      "key": "missionperform|||developer full stack student",
+      "location": "mississauga on canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b134ba519a2251d9057c837",
+      "key": "auria space|||software analyst ra an",
+      "location": "colorado springs co united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b134a8219a2251d9057c6f4",
+      "key": "tp link systems inc|||junior embedded software engineer linux networking",
+      "location": "irvine ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b134284593d8542eff55df2",
+      "key": "ibm|||associate application developer ibm tech red hat 2027",
+      "location": "baton rouge louisiana united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1346771d0a5ca530b427ac",
+      "key": "bae systems|||eng sr sw",
+      "location": "mclean va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1342f68871bada0e281273",
+      "key": "caci international inc|||early career nasa spacecraft flight software development engineer",
+      "location": "houston tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1341d7593d8542eff55d80",
+      "key": "dexcom|||sw development engineer 1",
+      "location": "california united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b133edc593d8542eff55af2",
+      "key": "icatalyst inc|||software developer i",
+      "location": "mclean va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b133e2364a918e3999f9be2",
+      "key": "skyworks solutions inc|||test engineer 1",
+      "location": "austin tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b133bc027e95e21ac7184ad",
+      "key": "delta controls|||software qa specialist coop",
+      "location": "surrey british columbia canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b133cd7593d8542eff55944",
+      "key": "comcast|||software engineer 1",
+      "location": "new york ny united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b133fa78871bada0e280f90",
+      "key": "skyworks solutions inc|||test engineer 1",
+      "location": "austin tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1377d6de6c72603b5124fc",
+      "key": "tandem diabetes care|||software test engineer i systems test",
+      "location": "san diego ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b134a6e1d0a5ca530b42bbd",
+      "key": "state of arizona|||c net entry intermediate developer",
+      "location": "arizona united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1365d477e3753873e1e50a",
+      "key": "tp link systems inc|||junior embedded software engineer linux networking",
+      "location": "irvine ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b135e178871bada0e28233f",
+      "key": "rtx|||hwil software engineer i",
+      "location": "tucson az united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b134e7b8871bada0e281ca3",
+      "key": "dexcom|||sw development engineer 1",
+      "location": "california united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b133fc68871bada0e280fab",
+      "key": "toyota material handling|||product design experience co op",
+      "location": "columbus in united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b13414927e95e21ac71890c",
+      "key": "diamond wipes international|||product development coordinator",
+      "location": "chino ca united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b1336b564a918e3999f975e",
+      "key": "paypal|||product manager",
+      "location": "san jose ca united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b13695f05340fd786c5048f",
+      "key": "live nation entertainment|||product management festiverse college associate",
+      "location": "new york ny united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
