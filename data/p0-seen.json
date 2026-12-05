@@ -7667,6 +7667,18 @@
       "key": "cisco|||software developer embedded systems i co op canada",
       "location": "kanata on canada",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b134284593d8542eff55df2",
+      "key": "ibm|||associate application developer ibm tech red hat 2027",
+      "location": "baton rouge louisiana united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b13aae905340fd786c51101",
+      "key": "amazon web services aws|||amazon dedicated cloud engineer pyxis",
+      "location": "herndon va united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
