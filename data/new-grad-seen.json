@@ -80855,6 +80855,30 @@
       "key": "the bowen group a gtsc company|||cno analyst programmer junior ae26121215aw0",
       "location": "annapolis junction md united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b148cf1741fcdbeaa471e2b",
+      "key": "microsoft|||software engineer ctj poly",
+      "location": "reston va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b156c2f741fcdbeaa472e2d",
+      "key": "microsoft|||software engineer ctj poly",
+      "location": "annapolis junction md united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b15906aa46132e54641ab66",
+      "key": "state of arkansas|||quality assurance specialist",
+      "location": "jonesboro ar united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b0997bd5f0c27a3a3cebf64",
+      "key": "deweylearn|||product manager",
+      "location": "united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
