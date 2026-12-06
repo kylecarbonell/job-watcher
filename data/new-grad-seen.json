@@ -80813,6 +80813,30 @@
       "key": "l3harris technologies|||senior associate product management job details l3hhcm20",
       "location": "rochester ny united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6a3e6aa48bfad862bc99f961",
+      "key": "neuralink|||embedded software engineer implant embedded systems",
+      "location": "austin tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b146e00b9ba3f5e952ff832",
+      "key": "bae systems|||eng ii sys",
+      "location": "cedar rapids ia united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b14af66b9ba3f5e952ffe38",
+      "key": "simco llc|||junior application developer",
+      "location": "carlsbad nm united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b14af117a738ffbabad6886",
+      "key": "naval nuclear laboratory fmp|||entry level computer engineer software developer",
+      "location": "niskayuna ny united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
