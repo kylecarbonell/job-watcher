@@ -80837,6 +80837,24 @@
       "key": "naval nuclear laboratory fmp|||entry level computer engineer software developer",
       "location": "niskayuna ny united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b14f5ea8417a14ef1863344",
+      "key": "invisible technologies|||workflows and integrations swe",
+      "location": "united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b10967247161f4e18f5d616",
+      "key": "meta|||software engineer systems",
+      "location": "bellevue wa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b14d657741fcdbeaa4724b0",
+      "key": "the bowen group a gtsc company|||cno analyst programmer junior ae26121215aw0",
+      "location": "annapolis junction md united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
