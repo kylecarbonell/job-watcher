@@ -7679,6 +7679,12 @@
       "key": "amazon web services aws|||amazon dedicated cloud engineer pyxis",
       "location": "herndon va united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b10967247161f4e18f5d616",
+      "key": "meta|||software engineer systems",
+      "location": "bellevue wa united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
