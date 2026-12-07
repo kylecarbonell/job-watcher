@@ -80879,6 +80879,30 @@
       "key": "deweylearn|||product manager",
       "location": "united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b15e5119f42096f7bd8c024",
+      "key": "accenture|||microsoft dynamics 365 crm engineer 6643683 hybrid columbus oh",
+      "location": "columbus oh united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b15dcab6bbb371406ba740c",
+      "key": "microsoft|||software engineer ctj poly",
+      "location": "annapolis junction md united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b14af7cb9ba3f5e952ffe4d",
+      "key": "naval nuclear laboratory fmp|||entry level computer engineer software developer",
+      "location": "niskayuna ny united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b15a48ab9ba3f5e95301307",
+      "key": "bestgate engineering|||cleared junior software engineer linux applications",
+      "location": "hanover md united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
