@@ -80903,6 +80903,60 @@
       "key": "bestgate engineering|||cleared junior software engineer linux applications",
       "location": "hanover md united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:01be2107-628e-452c-8aaa-2e2adf5e2556",
+      "key": "wood consulting services|||software engineer 0",
+      "location": "fort meade md",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b160da9762b44279960fe5f",
+      "key": "ey|||service delivery center workflow platform frontend engineer analyst",
+      "location": "alpharetta ga united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b163c87a0ce988b34cf4717",
+      "key": "hewlett packard enterprise|||cloud software developer",
+      "location": "sunnyvale ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1617b2762b44279960ff8d",
+      "key": "hewlett packard enterprise|||cloud software developer",
+      "location": "sunnyvale ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b16423c6bbb371406ba899b",
+      "key": "shield|||engineer i software integration new grad 6214",
+      "location": "arlington va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b15f9d76bbb371406ba7735",
+      "key": "vals ai|||platform engineer early career",
+      "location": "san francisco ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b160076762b44279960fcbb",
+      "key": "u s bank|||mainframe software engineer apprentice",
+      "location": "hopkins mn united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1604ab6bbb371406ba780b",
+      "key": "capgemini|||software engineer job details capgemini",
+      "location": "dallas tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b15b49a7a738ffbabad8462",
+      "key": "rockwell automation|||co op embedded software engineer jun dec 2027",
+      "location": "mayfield heights ohio united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
