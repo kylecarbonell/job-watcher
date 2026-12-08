@@ -7769,6 +7769,60 @@
       "key": "microsoft|||physical design engineer cad",
       "location": "hillsboro or united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:bc2a23b78b5a1de222eb2e90f62ba85f14e78f6f",
+      "key": "stripe|||software engineer new grad",
+      "location": "london uk",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b187fb7cba916cb1a637f35",
+      "key": "microsoft|||software engineer ctj poly",
+      "location": "redmond wa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b186245125a56f8b6ca2b28",
+      "key": "oracle|||cloud launch solution engineer cose",
+      "location": "nashville tn united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1763b5d3076a5cf9a9c1a3",
+      "key": "qualcomm|||engineer full stack platform development",
+      "location": "san diego ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b176636b9f85466568f5fd8",
+      "key": "microsoft|||software engineer",
+      "location": "london england united kingdom",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b12e5d864a918e3999f6131",
+      "key": "ibm|||application developer zos",
+      "location": "no city oregon united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b12d945593d8542eff513e5",
+      "key": "ibm|||application developer cloud fullstack",
+      "location": "paramus nj united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b12e5e81d0a5ca530b3e783",
+      "key": "ibm|||application developer zos",
+      "location": "brookhaven ga united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1848312577beec1bc153b0",
+      "key": "amazon|||quality assurance engineer i amz24481 7",
+      "location": "austin tx united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
