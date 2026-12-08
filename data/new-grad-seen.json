@@ -81779,6 +81779,576 @@
       "key": "dollar tree stores|||assortment planner",
       "location": "chesapeake va united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:3ed8f7f6-65d3-4b64-bc65-8563f8e61060",
+      "key": "nike|||software engineer 1",
+      "location": "beaverton or",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:69ff8bb0-22cb-4a14-b056-894f207e582d",
+      "key": "relativity space|||software engineer 1 factory platform",
+      "location": "long beach ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:5e6ab355b040aca7cb8c65e0a4be42320606206c",
+      "key": "northmarq|||junior full stack engineer",
+      "location": "bloomington mn",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:fba4216602c760dfaa6a72123618aff4b6a42778",
+      "key": "clearwater analytics|||associate software development engineer 1",
+      "location": "london uk",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:bc2a23b78b5a1de222eb2e90f62ba85f14e78f6f",
+      "key": "stripe|||software engineer new grad",
+      "location": "london uk",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:7060adfe294a34f24ac6b104385d9e30281122fa",
+      "key": "crowe|||machine learning software engineer 1",
+      "location": "36 locationslexington ky boston ma indianapolis in houston tx louisville ky knoxville tn nashville tn washington washington san francisco austin tx cleveland oh los angeles tampa fl san jose ca livingston nj grand rapids mi miami fl dallas tx the woodlands tx plano tx boca raton fl chicago il tallahassee fl charlotte nc oakbrook terrace il burlington vt sacramento ca columbus oh hartford ct springfield il new york denver co fort wayne in south bend in sarasota fl costa mesa ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:44d70b0a-7b5a-4640-94eb-d96e7d3a7769",
+      "key": "thorlabs|||analytics engineer 1",
+      "location": "lafayette co newton nj",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1849cbcba916cb1a6358b7",
+      "key": "nova biomedical|||software engineer i",
+      "location": "waltham ma united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b183febcba916cb1a63531f",
+      "key": "tata consultancy services|||forward deployed engineer",
+      "location": "edison nj united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b183f589ba6f7c1231d323f",
+      "key": "peraton|||software engineering associate herndon va",
+      "location": "herndon va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b183f51125a56f8b6ca11e7",
+      "key": "horace mann|||software engineer i",
+      "location": "united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b183cb8cba916cb1a63507c",
+      "key": "dell technologies|||isg software engineer 1",
+      "location": "hopkinton ma united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6adf9541c5c64fa3d9cbd332",
+      "key": "boeing|||associate software engineer",
+      "location": "omaha ne united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1763b5d3076a5cf9a9c1a3",
+      "key": "qualcomm|||engineer full stack platform development",
+      "location": "san diego ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b18336d2577beec1bc143e5",
+      "key": "raytheon|||software engineer i onsite",
+      "location": "tucson az united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b182d7937079c74d558ac74",
+      "key": "relativity space|||infrastructure engineer i",
+      "location": "stennis space center ms united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b176636b9f85466568f5fd8",
+      "key": "microsoft|||software engineer",
+      "location": "london england united kingdom",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b181f8ef28a70c909495665",
+      "key": "quest diagnostics|||lims lis software engineer",
+      "location": "baltimore md united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b182b1af28a70c909495d31",
+      "key": "bae systems|||eng ii sys",
+      "location": "rockville md united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b182a66f28a70c909495cdf",
+      "key": "bae systems|||eng i sw",
+      "location": "broomfield co united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b182a18a9b2dca430aefc97",
+      "key": "bae systems|||eng i sw",
+      "location": "broomfield co united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b12e5d864a918e3999f6131",
+      "key": "ibm|||application developer zos",
+      "location": "no city oregon united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b182273f28a70c9094957d6",
+      "key": "military spouse jobs|||junior software developer st louis mo",
+      "location": "st louis mo united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1821e8a9b2dca430aef746",
+      "key": "dmc engineering|||entry level software engineer",
+      "location": "chicago il united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b12d945593d8542eff513e5",
+      "key": "ibm|||application developer cloud fullstack",
+      "location": "paramus nj united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b059e04707ad7f350539159",
+      "key": "proton|||product engineer linux",
+      "location": "london england united kingdom",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1808dad3076a5cf9a9efce",
+      "key": "tpp|||graduate software developer",
+      "location": "horsforth england united kingdom",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1808d3f28a70c909494cc3",
+      "key": "tpp|||graduate analyst",
+      "location": "horsforth england united kingdom",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b12e5e81d0a5ca530b3e783",
+      "key": "ibm|||application developer zos",
+      "location": "brookhaven ga united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b17fd4e75229156218a063a",
+      "key": "office for national statistics|||quality assurance test analyst",
+      "location": "titchfield england united kingdom",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b019572f6ef85c61a50f7c4",
+      "key": "thales|||2027 software engineering graduate",
+      "location": "glasgow lanarkshire united kingdom",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b17a8c737079c74d5588355",
+      "key": "uber|||software engineer i av labs platform",
+      "location": "sunnyvale ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6a55b757ec54dd532d81277a",
+      "key": "decagon|||software engineer product",
+      "location": "london england united kingdom",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6adf8f26065c4e77efaf8dc2",
+      "key": "philadelphia corporation for aging|||junior software developer",
+      "location": "philadelphia pa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b17ffafd3076a5cf9a9ee0e",
+      "key": "national grid|||graduate development engineer portfolio strategy development warwick job details natgridprod",
+      "location": "warwick england united kingdom",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b18096d75229156218a09e7",
+      "key": "spatial front inc|||associate software developer soon to be or recent graduates",
+      "location": "crystal city va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1835816e492f1d10aa6cc8",
+      "key": "stryker|||embedded software test engineer",
+      "location": "portage mi united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b183db79ba6f7c1231d308b",
+      "key": "brokerlink|||rating systems programmer analyst",
+      "location": "montreal quebec canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b183505a54f2b9c74e64d84",
+      "key": "rtx|||software engineer i onsite",
+      "location": "cedar rapids ia united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b183935125a56f8b6ca0ced",
+      "key": "medtronic|||design assurance engineer i pvh 12 month ftc",
+      "location": "galway county galway ireland",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b17f40cd3076a5cf9a9eac1",
+      "key": "j t|||software engineer active ts sci with full scope polygraph",
+      "location": "fort george g meade md",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b172bb3846376c5e53c9065",
+      "key": "bae systems|||eng i sw",
+      "location": "fairborn oh united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b17e95ab018f2dbc2169bd0",
+      "key": "leidos|||junior python developer",
+      "location": "chantilly va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b18418d125a56f8b6ca13b9",
+      "key": "lockheed martin|||software engineer e2",
+      "location": "palmdale ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1848312577beec1bc153b0",
+      "key": "amazon|||quality assurance engineer i amz24481 7",
+      "location": "austin tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b132d6b1d0a5ca530b417bb",
+      "key": "global app testing|||remote app website tester open in several us states flexible hours",
+      "location": "az united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b1856b16e492f1d10aa8669",
+      "key": "molex|||associate product line manager",
+      "location": "lisle il united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b1848616e492f1d10aa793c",
+      "key": "molex|||associate product line manager",
+      "location": "eden prairie mn united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b1833eb6e492f1d10aa69fa",
+      "key": "sportradar|||casino meta tagger",
+      "location": "london england united kingdom",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b183060d3076a5cf9aa03dd",
+      "key": "62ml|||product account coordinator",
+      "location": "houston tx united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6a6897f099b26f0159ee4efd",
+      "key": "acosta|||product demonstrator part time",
+      "location": "dallas tx united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6a67d21cd0fb4c3df393edf7",
+      "key": "acosta|||product demonstrator part time",
+      "location": "pleasantville nj united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6a67a0d62bda4d2842854cdc",
+      "key": "acosta|||product demonstrator part time",
+      "location": "jackson mi united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6a660de88d536034496091ca",
+      "key": "acosta|||product demonstrator part time",
+      "location": "dothan al united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6a655d50e8d8d22e3292e781",
+      "key": "acosta|||product demonstrator part time",
+      "location": "columbia mo united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6a661c68e8d8d22e3292f907",
+      "key": "acosta|||product demonstrator part time",
+      "location": "springfield mo united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6a65d3b05c7e2d715ebb2792",
+      "key": "acosta|||product demonstrator part time",
+      "location": "winterville nc united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6a6813362bda4d28428570c0",
+      "key": "acosta|||product demonstrator part time",
+      "location": "chesapeake va united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6a6523620c8e2b4f36dd328e",
+      "key": "acosta|||product demonstrator part time",
+      "location": "st louis mo united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6a6682e787cef057612d019d",
+      "key": "acosta|||product demonstrator part time",
+      "location": "tarentum pa united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6a68241f0a8b0836d6c08148",
+      "key": "acosta|||product demonstrator part time",
+      "location": "elgin il united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6a66ec2587cef057612d0c22",
+      "key": "acosta|||product demonstrator part time",
+      "location": "jonesboro ar united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6a694cd136d36c1ff29993f3",
+      "key": "acosta|||product demonstrator part time",
+      "location": "wichita ks united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6a661c6ee8d8d22e3292f909",
+      "key": "acosta|||product demonstrator part time",
+      "location": "apple valley mn united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6a65981b979290281c7084a0",
+      "key": "acosta|||product demonstrator part time",
+      "location": "philadelphia pa united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6a677fed5d2a117fb9ceba6b",
+      "key": "acosta|||product demonstrator part time",
+      "location": "raleigh nc united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6a65325f8d53603449607b20",
+      "key": "acosta|||product demonstrator part time",
+      "location": "orlando fl united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6a65d3af8d53603449608bae",
+      "key": "acosta|||product demonstrator part time",
+      "location": "tulsa ok united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6a6648d58d5360344960977c",
+      "key": "acosta|||product demonstrator part time",
+      "location": "pueblo co united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6a67f2992bda4d2842856736",
+      "key": "acosta|||product demonstrator part time",
+      "location": "eau claire wi united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6a66576b979290281c709694",
+      "key": "acosta|||product demonstrator part time",
+      "location": "joliet il united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6a65144387cef057612cdd82",
+      "key": "acosta|||product demonstrator part time",
+      "location": "shakopee mn united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6a66ec2c87cef057612d0c23",
+      "key": "acosta|||product demonstrator part time",
+      "location": "phoenix az united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6a6540e087cef057612ce39d",
+      "key": "acosta|||product demonstrator part time",
+      "location": "quincy il united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6a65410487cef057612ce39e",
+      "key": "acosta|||product demonstrator part time",
+      "location": "saint clairsville oh united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6a657a7087cef057612ce8f7",
+      "key": "acosta|||product demonstrator part time",
+      "location": "rapid city sd united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6a66911f87cef057612d031b",
+      "key": "acosta|||product demonstrator part time",
+      "location": "concord nh united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6a682420b9adcd752800de85",
+      "key": "acosta|||product demonstrator part time",
+      "location": "surprise az united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6a6834cfef09852f833e7a13",
+      "key": "acosta|||product demonstrator part time",
+      "location": "clarksville tn united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6a695ceb05bae84301b5bc75",
+      "key": "acosta|||product demonstrator part time",
+      "location": "san antonio tx united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6a67e2d1872eb74f9eadba6f",
+      "key": "acosta|||product demonstrator part time",
+      "location": "las vegas nv united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6a654f6e5c7e2d715ebb1b2d",
+      "key": "acosta|||product demonstrator part time",
+      "location": "lathrop ca united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6a6540e5979290281c707c45",
+      "key": "acosta|||product demonstrator part time",
+      "location": "mobile al united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6a670c1b979290281c70a8e3",
+      "key": "acosta|||product demonstrator part time",
+      "location": "jacksonville fl united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6a676f203b5e6b116a54eb06",
+      "key": "acosta|||product demonstrator part time",
+      "location": "tulsa ok united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6a6648cc87cef057612cfbf9",
+      "key": "acosta|||product demonstrator part time",
+      "location": "murfreesboro tn united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6a671c9c5d2a117fb9cea817",
+      "key": "acosta|||product demonstrator part time",
+      "location": "saint cloud mn united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6a676f042bda4d2842853d8d",
+      "key": "acosta|||product demonstrator part time",
+      "location": "chesapeake va united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6a67e2e6d0fb4c3df393f64e",
+      "key": "acosta|||product demonstrator part time",
+      "location": "north charleston sc united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6a6823f850dec41e3527e4dd",
+      "key": "acosta|||product demonstrator part time",
+      "location": "asheville nc united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6a6834c2d31a503dccb3ae04",
+      "key": "acosta|||product demonstrator part time",
+      "location": "valdosta ga united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6a6540f25c7e2d715ebb1a6d",
+      "key": "acosta|||product demonstrator part time",
+      "location": "el monte ca united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6a6682c687cef057612d019c",
+      "key": "acosta|||product demonstrator part time",
+      "location": "west mifflin pa united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6a68241450dec41e3527e4e2",
+      "key": "acosta|||product demonstrator part time",
+      "location": "jackson tn united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6a68240fb9adcd752800de83",
+      "key": "acosta|||product demonstrator part time",
+      "location": "holland mi united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
