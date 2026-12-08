@@ -7703,6 +7703,42 @@
       "key": "microsoft|||software engineer ctj poly",
       "location": "annapolis junction md united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:300b522b5b80c0e4615b6f03da68c0357b565cc4",
+      "key": "visa|||software engineer oracle erp junior level",
+      "location": "austin tx",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:4a88a9f7-ee23-4b1d-a2d1-6a617ad1d074",
+      "key": "adobe|||research scientist new grad",
+      "location": "san jose ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1717720e5f00f17d06b090",
+      "key": "apple|||home energy software engineer",
+      "location": "cupertino ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b16d9a41b008128d0cd2e9e",
+      "key": "mongodb|||associate solutions architect",
+      "location": "austin tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b16e7a3a0ce988b34cf7ea5",
+      "key": "amd|||senior software development engineer",
+      "location": "cambridge england united kingdom",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b172e5c846376c5e53c9279",
+      "key": "microsoft|||product manager coreai",
+      "location": "redmond wa united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
