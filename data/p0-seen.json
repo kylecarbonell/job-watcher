@@ -7739,6 +7739,36 @@
       "key": "microsoft|||product manager coreai",
       "location": "redmond wa united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b17a8c737079c74d5588355",
+      "key": "uber|||software engineer i av labs platform",
+      "location": "sunnyvale ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b178a7dde7588c096cb33b2",
+      "key": "bytedance|||software engineer seed model infrastructures sre",
+      "location": "seattle wa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b17552037079c74d55867ae",
+      "key": "spacex|||application software engineer",
+      "location": "redmond wa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b17551a846376c5e53cadcb",
+      "key": "spacex|||full stack engineer application software",
+      "location": "redmond wa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b179f11752291562189ebbd",
+      "key": "microsoft|||physical design engineer cad",
+      "location": "hillsboro or united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
