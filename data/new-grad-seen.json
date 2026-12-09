@@ -82781,6 +82781,78 @@
       "key": "fannie mae|||single family product management associate",
       "location": "united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:3844929cb8ad5d23ef68297dd56b1da181afe6d3",
+      "key": "dell technologies|||software engineer 1",
+      "location": "hopkinton ma",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:4dbc90e59eed63314a03c5292e3309d06a315edb",
+      "key": "intuitive research and technology corporation|||entry level software engineer",
+      "location": "huntsville al",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:5554771cdf938322c3efc6b33b6fc8fdb049fe7c",
+      "key": "trinzic|||junior software engineer",
+      "location": "beavercreek oh",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:dabdeec7-dde4-4756-a9c7-09cb4fc1d3e2",
+      "key": "mantech|||junior data analyst",
+      "location": "sterling va",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:d49f97a2-9179-4197-a2b9-293cc3b92c92",
+      "key": "aaa club alliance|||entry level data scientist",
+      "location": "costa mesa ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b12e5f664a918e3999f6149",
+      "key": "ibm|||application developer zos",
+      "location": "san francisco ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b12dabc5be91c60e8da2dcf",
+      "key": "ibm|||application developer cloud fullstack",
+      "location": "paramus nj united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b12d1587a4d7d5d6e9192e4",
+      "key": "ibm|||application architect hybrid cloud manage",
+      "location": "tempe az united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b12df7e64a918e3999f5c1c",
+      "key": "ibm|||application developer experience front end",
+      "location": "dallas tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b12eca31d0a5ca530b3ebc1",
+      "key": "intuit|||software developer 1",
+      "location": "toronto on canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6abfd7570e027c0f3b39e2d1",
+      "key": "study com|||associate software engineer new grad",
+      "location": "mountain view ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b11c3b7a7230599b17dc137",
+      "key": "bae systems|||eng i sw",
+      "location": "broomfield co united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
