@@ -7823,6 +7823,30 @@
       "key": "amazon|||quality assurance engineer i amz24481 7",
       "location": "austin tx united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:b9f55211-e683-47a0-b39c-14212b3cfd7d",
+      "key": "bytedance|||research scientist new grad multiple teams",
+      "location": "san jose ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1888a9125a56f8b6ca4367",
+      "key": "cisco|||software quality assurance engineer i full time united states",
+      "location": "research triangle park nc united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b186205cba916cb1a636cfc",
+      "key": "oracle|||cloud launch solution engineer cose",
+      "location": "nashville tn united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1888972577beec1bc1807b",
+      "key": "cisco|||software developer embedded systems i co op canada",
+      "location": "kanata on canada",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
