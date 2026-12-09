@@ -7847,6 +7847,42 @@
       "key": "cisco|||software developer embedded systems i co op canada",
       "location": "kanata on canada",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:15b87fd4cb2dd9d12d674284f7d43445285f6d9d",
+      "key": "adobe|||research scientist new grad",
+      "location": "san jose ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b17a08ed3076a5cf9a9d434",
+      "key": "microsoft|||software engineer ctj poly",
+      "location": "reston va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b12e5f664a918e3999f6149",
+      "key": "ibm|||application developer zos",
+      "location": "san francisco ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b12dabc5be91c60e8da2dcf",
+      "key": "ibm|||application developer cloud fullstack",
+      "location": "paramus nj united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b12d1587a4d7d5d6e9192e4",
+      "key": "ibm|||application architect hybrid cloud manage",
+      "location": "tempe az united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b12df7e64a918e3999f5c1c",
+      "key": "ibm|||application developer experience front end",
+      "location": "dallas tx united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
