@@ -7883,6 +7883,72 @@
       "key": "ibm|||application developer experience front end",
       "location": "dallas tx united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:358a0331-c9a9-4924-9308-963a6a2eafed",
+      "key": "oracle|||application software engineer 1",
+      "location": "united states",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:9f14147b-5770-4e13-bb8a-1cb0477dbc57",
+      "key": "amazon|||forward deployed engineer software engineer early career",
+      "location": "seattle wa arlington county arlington va",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1a13ec3323ac5e829eb90c",
+      "key": "oracle|||application software engineer 1",
+      "location": "united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1a1a23857c8513ea4d35a8",
+      "key": "amazon|||forward deployed engineer aws sde early career us 2027",
+      "location": "boston ma united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1a098d04b7a4c0cd6a213f",
+      "key": "microsoft|||firmware engineer schie",
+      "location": "redmond wa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1a1f1f857c8513ea4d38c4",
+      "key": "apple|||home energy software engineer",
+      "location": "cupertino ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1a2066cb7d2a9b3f64db50",
+      "key": "amazon|||software development engineer apprentice military veterans",
+      "location": "santa clara ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1a0965a6d9897b41ee958d",
+      "key": "servicenow|||software engineer software",
+      "location": "mountain view ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6af4d7cb9144106c56a21f01",
+      "key": "spacex|||software engineer starship",
+      "location": "hawthorne ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1a2783cb7d2a9b3f64df46",
+      "key": "amazon|||forward deployed engineer aws sde early career us 2027",
+      "location": "boston ma united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1a18ac251d77672327d9b1",
+      "key": "amazon|||forward deployed engineer aws sde early career us 2027",
+      "location": "east palo alto ca united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
