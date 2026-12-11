@@ -8033,6 +8033,36 @@
       "key": "intel|||design verification engineer",
       "location": "santa clara ca united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1bef902e69ff207dfb992e",
+      "key": "bytedance|||backend and infra software engineer graduate dev infra us 2027 start",
+      "location": "san jose ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6aff4fcf97dcc4fc8dcaad72",
+      "key": "oracle|||cloud solution engineer federal civilian",
+      "location": "reston va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1a25b73f510bd6ac4e8646",
+      "key": "oracle|||application software engineer 1",
+      "location": "united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1bd8cb75a7562d0085aa8c",
+      "key": "amazon|||forward deployed engineer aws sde early career us 2027",
+      "location": "new york ny united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1b8292b035ba903038760e",
+      "key": "amazon|||forward deployed engineer aws sde early career us 2027",
+      "location": "seattle wa united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
