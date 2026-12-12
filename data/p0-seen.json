@@ -8063,6 +8063,48 @@
       "key": "amazon|||forward deployed engineer aws sde early career us 2027",
       "location": "seattle wa united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:59caea59-bda5-463f-87d3-5482d5221d4f",
+      "key": "oracle|||application software engineer new grad intern",
+      "location": "united states",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1cbbb275a7562d0085de93",
+      "key": "oracle|||software engineer core infrastructure",
+      "location": "nashville tn united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1c8738f37a0e9d31bf7e74",
+      "key": "spacex|||new graduate engineer software starshield",
+      "location": "hawthorne ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1c60ccc556152b40921e68",
+      "key": "cisco|||firmware engineer ii co op united states",
+      "location": "maynard ma united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1c8d6fca2a1f46a59453e3",
+      "key": "oracle|||software engineer core infrastructure engineer",
+      "location": "nashville tn united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1c58235ce7b69084d9d62c",
+      "key": "microsoft|||software engineer ctj ts sci",
+      "location": "reston va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b1ce52d2e69ff207dfbcfbb",
+      "key": "microsoft|||product manager coreai",
+      "location": "redmond wa united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
