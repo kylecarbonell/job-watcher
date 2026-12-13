@@ -84737,6 +84737,108 @@
       "key": "microsoft|||product manager coreai",
       "location": "redmond wa united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:539170139e47f28185a12ba01868ae264bc68025",
+      "key": "ande|||software engineer early career ai",
+      "location": "new york",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:b268d35eb14a978de9d003b5eb1431193568b859",
+      "key": "intuit|||software engineer 1",
+      "location": "5 locationscharlotte nc new york mountain view ca atlanta ga san diego ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1db54fc556152b4092453a",
+      "key": "cognizant|||full stack software developer",
+      "location": "toronto on canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0fde816aaa284d4e1fde16",
+      "key": "olympus corporation|||software implementation engineer i job details olympus corporation of the americas",
+      "location": "seattle wa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1d770c4818b9566e31bfec",
+      "key": "microsoft|||software engineer ctj ts sci",
+      "location": "reston va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1d5d245ce7b69084d9fd32",
+      "key": "bytedance|||software engineer seed model infrastructures sre",
+      "location": "san jose ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1d09f049b4975ff6be04d3",
+      "key": "five star bank|||summer associate information technology",
+      "location": "rochester ny united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b00888a0f536e0ba7274c59",
+      "key": "oracle|||spring 2027 start undergrad software engineer oracle cloud infrastructure oci nashville tn",
+      "location": "nashville tn united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6a5f814a8c7fd835513b9419",
+      "key": "auradine|||design verification engineer",
+      "location": "santa clara ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1c2bc5f37a0e9d31bf639a",
+      "key": "cognizant|||full stack software developer",
+      "location": "plano tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1c2b99f37a0e9d31bf6387",
+      "key": "cognizant|||full stack software developer",
+      "location": "plano tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:69d6935952a5bf5800129934",
+      "key": "siemens healthineers|||software engineer devops net azure",
+      "location": "hes",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1d4fd1c556152b40923f5c",
+      "key": "intezra inc|||ios mobile capability developer",
+      "location": "columbia md united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1d4fc3be37db81c2bca01c",
+      "key": "intezra inc|||infrastructure engineer",
+      "location": "columbia md united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1ae2c7c431073053252826",
+      "key": "general atomics aeronautical systems|||software developer i",
+      "location": "poway ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b12711c085aa0770a934276",
+      "key": "mainstay medical|||associate product manager",
+      "location": "san diego ca united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b1d286749b4975ff6be083c",
+      "key": "van marcke trade supply usa|||product purchasing assistant",
+      "location": "phoenix az united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
