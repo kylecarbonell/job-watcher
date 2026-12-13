@@ -84839,6 +84839,66 @@
       "key": "van marcke trade supply usa|||product purchasing assistant",
       "location": "phoenix az united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6a4342c54461bf091787b953",
+      "key": "stealth solutions inc|||salesforce developer junior mid level senior",
+      "location": "united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1c2bacf37a0e9d31bf638f",
+      "key": "cognizant|||full stack software developer",
+      "location": "plano tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1c2bf890b92e4d0cd5632f",
+      "key": "cognizant|||full stack software developer",
+      "location": "plano tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1db54049b4975ff6be1070",
+      "key": "cognizant|||full stack software developer",
+      "location": "toronto on canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1c2bbbbe37db81c2bc6d42",
+      "key": "cognizant|||full stack software developer",
+      "location": "plano tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1c2a8b5ce7b69084d9c948",
+      "key": "studentnest inc|||python java coding trainer",
+      "location": "stockton ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1e121475a7562d0085f96c",
+      "key": "game companies|||software engineer identity and access management",
+      "location": "san mateo ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1ca3e190b92e4d0cd583f7",
+      "key": "northrop grumman|||2027 associate software engineer software engineer manhattan beach ca aht",
+      "location": "manhattan beach ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1a25b2acbb325ef7207ee1",
+      "key": "oracle|||application software engineer 1",
+      "location": "united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b1de16390b92e4d0cd59f01",
+      "key": "s p global|||product analyst loan pricing",
+      "location": "dallas tx united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
