@@ -8105,6 +8105,30 @@
       "key": "microsoft|||product manager coreai",
       "location": "redmond wa united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1d770c4818b9566e31bfec",
+      "key": "microsoft|||software engineer ctj ts sci",
+      "location": "reston va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1d5d245ce7b69084d9fd32",
+      "key": "bytedance|||software engineer seed model infrastructures sre",
+      "location": "san jose ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b00888a0f536e0ba7274c59",
+      "key": "oracle|||spring 2027 start undergrad software engineer oracle cloud infrastructure oci nashville tn",
+      "location": "nashville tn united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1c8d6dca2a1f46a59453e0",
+      "key": "oracle|||software engineer core infrastructure engineer",
+      "location": "nashville tn united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
