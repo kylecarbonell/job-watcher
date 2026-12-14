@@ -8129,6 +8129,24 @@
       "key": "oracle|||software engineer core infrastructure engineer",
       "location": "nashville tn united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1ecabd90b92e4d0cd5ac68",
+      "key": "bytedance|||software engineer distributed storage",
+      "location": "san jose ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1f33515ce7b69084da1798",
+      "key": "microsoft|||software engineer ctj ts sci",
+      "location": "reston va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1efb4549b4975ff6be228c",
+      "key": "microsoft|||firmware engineer schie",
+      "location": "redmond wa united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
