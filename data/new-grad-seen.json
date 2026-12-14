@@ -84899,6 +84899,78 @@
       "key": "s p global|||product analyst loan pricing",
       "location": "dallas tx united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1f5a658765b02ed79bb324",
+      "key": "smateso gmbh|||softwareentwickler",
+      "location": "united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1f376975a7562d00860a4b",
+      "key": "civil aviation authority|||graduate software engineering",
+      "location": "gatwick england united kingdom",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6ae66c1977c09cb3bd4b5c8e",
+      "key": "corgi|||growth engineer",
+      "location": "new york ny united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1ecabd90b92e4d0cd5ac68",
+      "key": "bytedance|||software engineer distributed storage",
+      "location": "san jose ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1e9b348765b02ed79ba66d",
+      "key": "wolverine trading|||entry level c software engineer",
+      "location": "chicago il united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1f33515ce7b69084da1798",
+      "key": "microsoft|||software engineer ctj ts sci",
+      "location": "reston va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1efb4549b4975ff6be228c",
+      "key": "microsoft|||firmware engineer schie",
+      "location": "redmond wa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1a13f87bf664e5f2a2cc9f",
+      "key": "oracle|||application software engineer 1",
+      "location": "united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1b5804e958dcd0348895db",
+      "key": "boeing|||software quality engineer associate mid level or senior",
+      "location": "berkeley missouri united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b1f1a088765b02ed79bae1e",
+      "key": "girl scouts heart of new jersey|||product programs specialist",
+      "location": "essex county nj united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b1f0f9ef37a0e9d31bfae88",
+      "key": "htc health|||product development assistant",
+      "location": "runcorn england united kingdom",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b1f3d0690b92e4d0cd5b328",
+      "key": "altice usa|||product builder i job details optimum",
+      "location": "bethpage ny united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
