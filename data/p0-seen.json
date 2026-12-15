@@ -8147,6 +8147,48 @@
       "key": "microsoft|||firmware engineer schie",
       "location": "redmond wa united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:e1fe1411-9600-4d23-813e-e09078e26430",
+      "key": "nvidia|||research scientist new grad fundamental generative ai",
+      "location": "canada santa clara ca united states",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b207f4ccc9b43b09beb5d95",
+      "key": "robinhood|||android engineer crypto core trading",
+      "location": "menlo park ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2038938c0267a4944633ba",
+      "key": "bytedance|||backend software engineer multiple positions",
+      "location": "seattle wa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b20386f5db7d5b78193b2ec",
+      "key": "bytedance|||software engineer multiple positions",
+      "location": "san jose ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2038640f54700d3388df9d",
+      "key": "bytedance|||software engineer seed model infrastructures sre",
+      "location": "san jose ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1fe40722255db1d5b290ec",
+      "key": "bytedance|||software engineer distributed storage",
+      "location": "san jose ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1fb0b6a3e8a71b2c7dd6b7",
+      "key": "ibm|||confluent entry level software engineer 2027 bellevue",
+      "location": "bellevue wa united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
