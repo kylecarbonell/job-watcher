@@ -8189,6 +8189,60 @@
       "key": "ibm|||confluent entry level software engineer 2027 bellevue",
       "location": "bellevue wa united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:73e0abf2-e8c5-41e3-9df6-a2cd24685dde",
+      "key": "roblox|||software engineer early career rendering",
+      "location": "vancouver bc canada",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:85b3069a-0910-40a1-9e8b-8406c0a0ae93",
+      "key": "roblox|||software engineer early career",
+      "location": "san mateo ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:3e6e18ec-8bfa-495a-b5b8-03e9a3929336",
+      "key": "roblox|||frontend software engineer early career",
+      "location": "san mateo ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:e4f058b6-ac42-4067-8b56-653048329985",
+      "key": "roblox|||machine learning engineer early career",
+      "location": "san mateo ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:085c6f87-3167-4639-be79-87b477b6c116",
+      "key": "adobe|||2027 university graduate research scientist engineer",
+      "location": "san jose ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:4cb67539c1df13d794196c329d8d11bd142bdfb2",
+      "key": "nvidia|||research scientist phd new grad autonomous systems and physical ai research",
+      "location": "santa clara ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2173293e9ec7da8310a734",
+      "key": "spacex|||software engineer ground network systems starlink",
+      "location": "redmond wa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b20a0e80f54700d3388fec1",
+      "key": "microsoft|||software engineer ctj poly",
+      "location": "redmond wa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1a25b2acbb325ef7207ee1",
+      "key": "oracle|||application software engineer 1",
+      "location": "united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
