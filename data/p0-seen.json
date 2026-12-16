@@ -8243,6 +8243,30 @@
       "key": "oracle|||application software engineer 1",
       "location": "united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:786dae1221686f358b194546fc219199b53a4bb6",
+      "key": "adobe|||2027 university graduate research scientist engineer",
+      "location": "san jose ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b21e8d83e9ec7da8310f4dd",
+      "key": "atlassian|||backend software engineer",
+      "location": "california united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b21f2631622c669628ff970",
+      "key": "amazon|||applied scientist amazon cryptographic libraries amazon cryptographic libraries",
+      "location": "boston ma united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b21dbb07f1a1669054d3d3a",
+      "key": "apple|||ar vr software engineer spatial system ui vision products software",
+      "location": "boulder co united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
