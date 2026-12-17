@@ -86951,6 +86951,162 @@
       "key": "hewlett packard enterprise|||aiops product manager graduate",
       "location": "sunnyvale ca united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:81fd4aa4-8dc3-46fd-986a-9b247deedee5",
+      "key": "gauntlet networks|||software engineer early career",
+      "location": "5 locationssf los angeles remote in usa new york remote in canada",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:cbc05c8048052ddc704d6359a68574de8aca4e74",
+      "key": "nordson|||software engineer 1",
+      "location": "carlsbad ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:e0d0e400-6440-40b4-b3b1-4965dc952828",
+      "key": "clear|||data engineer 1",
+      "location": "new york",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:62d49226-0c5c-4ab5-857d-c5e7ff831bfd",
+      "key": "adobe|||research scientist new grad",
+      "location": "san jose ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:3b85ef6c-bdd6-4045-8757-4e2db91fdac4",
+      "key": "allianz|||junior product specialist",
+      "location": "owings mills md",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b21d4227f1a1669054d39f8",
+      "key": "lockheed martin|||software engineer",
+      "location": "orlando fl united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1b06864bab701e690cac3c",
+      "key": "lockheed martin|||software engineer e2",
+      "location": "hurlburt field fl united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b240246426e365208322f28",
+      "key": "gauntlet|||software engineer early career",
+      "location": "united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2401cdd32cd76f641e4f24",
+      "key": "oddball|||front end accessibility engineer",
+      "location": "united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b23fc9a426e365208322c7f",
+      "key": "tata consultancy services|||forward deployed engineer",
+      "location": "minneapolis mn united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b23fba9e1324869ae9fbd74",
+      "key": "tata consultancy services|||forward deployed engineer",
+      "location": "tampa fl united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:HelloFresh|[WMS Software Developer [OPERATIONS TECHNOLOGY]](https://jobright.ai/jobs/info/6b23faeed32cd76f641e4c25?utm_campaign=Software%20Engineering&utm_source=1103)|New York, NY, United States",
+      "key": "hellofresh|||wms software developer operations technology https jobright ai jobs info 6b23faeed32cd76f641e4c25 utm campaign software 20engineering utm source 1103",
+      "location": "new york ny united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:HelloFresh|[WMS Software Engineer [OPERATIONS TECHNOLOGY]](https://jobright.ai/jobs/info/6b23fae679cb96bfd8bef2c6?utm_campaign=Software%20Engineering&utm_source=1103)|Goodyear, AZ, United States",
+      "key": "hellofresh|||wms software engineer operations technology https jobright ai jobs info 6b23fae679cb96bfd8bef2c6 utm campaign software 20engineering utm source 1103",
+      "location": "goodyear az united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b23dc48155d4348d2e2a600",
+      "key": "cognizant|||full stack software developer",
+      "location": "new york ny united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b23f2dbd32cd76f641e48c2",
+      "key": "bae systems|||software engineer i",
+      "location": "fort wayne in united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b23eb97e1324869ae9fb789",
+      "key": "torentify|||software engineer",
+      "location": "rochester mn united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b23e8ca79cb96bfd8beebdb",
+      "key": "resideo|||firmware engineer i",
+      "location": "golden valley mn united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b23d6ec426e3652083220d4",
+      "key": "zscaler|||software development engineer",
+      "location": "santa clara ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b23d5ec79cb96bfd8bee6a5",
+      "key": "nyc department of health and mental hygiene|||it application development research assistant bureau of it application and platform engineering",
+      "location": "queens",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6a7a5113a26ccc369f83dc9e",
+      "key": "tiktok usds joint venture|||software engineer graduate e commerce 2027 start",
+      "location": "san jose ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b240b3e155d4348d2e2b60a",
+      "key": "bae systems inc|||software engineer i",
+      "location": "fort wayne in 46809 united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6afe3e31f3e7976cc610d563",
+      "key": "general atomics|||software developer",
+      "location": "poway ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b23e9ef79cb96bfd8beec12",
+      "key": "thomson reuters|||software engineer i",
+      "location": "eagan mn united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b240b8c426e36520832337f",
+      "key": "john b sanfilippo son inc|||associate product manager private brands",
+      "location": "elgin il united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b23ff6b426e365208322d8f",
+      "key": "nestle|||associate product development",
+      "location": "solon oh united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b23e8c6426e365208322587",
+      "key": "mastercard|||specialist product development management payment optimization",
+      "location": "new york ny united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
