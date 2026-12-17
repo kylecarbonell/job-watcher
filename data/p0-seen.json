@@ -8339,6 +8339,42 @@
       "key": "ibm|||entry level product management 2027",
       "location": "poughkeepsie ny united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:54953853ccb6a98e4416b19809f70936cf88904b",
+      "key": "amazon|||data engineer early career",
+      "location": "toronto on canada",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2441b4e1324869ae9fe5bd",
+      "key": "amazon|||software development engineer soc hal",
+      "location": "cupertino ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b24413279cb96bfd8bf196f",
+      "key": "microsoft|||software engineer idna",
+      "location": "redmond wa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b243da84f423626a864d81b",
+      "key": "spacex|||software engineer starshield si",
+      "location": "washington washington united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b24259879cb96bfd8bf0b8f",
+      "key": "amazon|||formal verification engineer",
+      "location": "cupertino ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2439b8426e365208324f9b",
+      "key": "nvidia|||software verification engineer new college grad 2027",
+      "location": "westford ma united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
