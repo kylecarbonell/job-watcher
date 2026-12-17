@@ -8291,6 +8291,24 @@
       "key": "microsoft|||software engineer ctj poly",
       "location": "redmond wa united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2314c7714c4b0694cf1dbb",
+      "key": "ibm|||confluent entry level software engineer",
+      "location": "toronto on canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b22db2d665b591caac3d871",
+      "key": "spacex|||new graduate engineer software starfall",
+      "location": "hawthorne ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b22fdeed650a1260a429a8d",
+      "key": "robinhood|||associate product manager",
+      "location": "new york ny united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
