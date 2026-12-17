@@ -8315,6 +8315,30 @@
       "key": "robinhood|||software engineer",
       "location": "menlo park ca united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:62d49226-0c5c-4ab5-857d-c5e7ff831bfd",
+      "key": "adobe|||research scientist new grad",
+      "location": "san jose ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2410f5426e3652083237ff",
+      "key": "bytedance|||software engineer seed model infrastructures sre",
+      "location": "san jose ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b241aa3426e365208323f80",
+      "key": "ibm|||entry level software developer tucson az",
+      "location": "tucson az united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b241790d32cd76f641e5ee7",
+      "key": "ibm|||entry level product management 2027",
+      "location": "poughkeepsie ny united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
