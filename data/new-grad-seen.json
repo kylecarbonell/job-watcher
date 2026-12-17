@@ -86879,6 +86879,78 @@
       "key": "lpl financial|||product analyst contracting",
       "location": "fort mill sc united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:87946142-e726-4425-9df1-b131bf574a1c",
+      "key": "fogsphere|||junior software engineer with site reliability engineering influences",
+      "location": "london uk",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:cd9d19c7-f330-48bf-9f7d-7595a948d952",
+      "key": "nationsbenefits|||data engineer 1",
+      "location": "plantation fl",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2393244f423626a8649aa2",
+      "key": "odyssey space research llc|||ltv flight and ground software engineer",
+      "location": "boulder co united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2333f8714c4b0694cf2eff",
+      "key": "bytoa|||full stack software engineer all levels",
+      "location": "annapolis junction md united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b238013d32cd76f641e3342",
+      "key": "collins aerospace|||embedded software engineer onsite",
+      "location": "cedar rapids ia united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b235e8ee1324869ae9f9c44",
+      "key": "northrop grumman|||associate software engineer software engineer manhattan beach ca aht",
+      "location": "manhattan beach ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b230b63714c4b0694cf15c1",
+      "key": "hewlett packard enterprise|||embedded software developer entry",
+      "location": "spring tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1c2bb85ce7b69084d9c9e9",
+      "key": "cognizant|||full stack software developer",
+      "location": "plano tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1c2b98be37db81c2bc6d2f",
+      "key": "cognizant|||full stack software developer",
+      "location": "plano tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b236b14d32cd76f641e2fbb",
+      "key": "huntington national bank|||remote product specialist corporate ops transformation",
+      "location": "detroit mi united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b236b1c426e365208320eb6",
+      "key": "huntington national bank|||remote product specialist corporate ops transformation",
+      "location": "minnetonka mn united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b23143d93b485be5434460b",
+      "key": "hewlett packard enterprise|||aiops product manager graduate",
+      "location": "sunnyvale ca united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
