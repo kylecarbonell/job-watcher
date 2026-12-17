@@ -87107,6 +87107,234 @@
       "key": "mastercard|||specialist product development management payment optimization",
       "location": "new york ny united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:9ad96b8f-7cff-412b-8ac0-8cc952fa542f",
+      "key": "exl|||junior software developer",
+      "location": "remote in usa",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:70f915b6-6bbc-41e0-b080-0c87d71f27b3",
+      "key": "nike|||software engineer 1",
+      "location": "beaverton or",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:9a59975b-cd42-4af1-bd66-a32948e47183",
+      "key": "ciena|||software engineer new grad",
+      "location": "edinburgh uk",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:fbef019f86b8e02ca07c897ce995cec320c2c8c9",
+      "key": "machina cognita technologies|||junior software engineer",
+      "location": "carlsbad ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:54953853ccb6a98e4416b19809f70936cf88904b",
+      "key": "amazon|||data engineer early career",
+      "location": "toronto on canada",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2447aa79cb96bfd8bf1cdf",
+      "key": "databank|||jr critical infrastructure engineer",
+      "location": "new york ny united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2441b4e1324869ae9fe5bd",
+      "key": "amazon|||software development engineer soc hal",
+      "location": "cupertino ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b24413279cb96bfd8bf196f",
+      "key": "microsoft|||software engineer idna",
+      "location": "redmond wa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b243da84f423626a864d81b",
+      "key": "spacex|||software engineer starshield si",
+      "location": "washington washington united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2439e2155d4348d2e2d2d2",
+      "key": "appian|||solution engineering analyst dec 2026 grads",
+      "location": "mclean va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b24386679cb96bfd8bf15bc",
+      "key": "eaton|||software engineer i fort wayne in",
+      "location": "fort wayne in united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b243825155d4348d2e2d245",
+      "key": "philadelphia housing authority|||jr software developer",
+      "location": "philadelphia pa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b243636e1324869ae9fe0eb",
+      "key": "westmont college|||associate crm developer and business analyst",
+      "location": "santa barbara ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2431564f423626a864d31b",
+      "key": "state of missouri|||java applications developer 5 6 033",
+      "location": "jefferson city mo united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b24303879cb96bfd8bf124e",
+      "key": "boeing|||associate software engineer",
+      "location": "albuquerque nm united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2430d079cb96bfd8bf12a0",
+      "key": "lenovo|||solutions engineer associate lenovo spark program",
+      "location": "atlanta ga united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b24259879cb96bfd8bf0b8f",
+      "key": "amazon|||formal verification engineer",
+      "location": "cupertino ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2424ec426e36520832440a",
+      "key": "military spouse jobs|||software engineer i fort wayne in",
+      "location": "fort wayne in united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2424ca79cb96bfd8bf0adc",
+      "key": "kiewit|||scheduler kiewit infrastructure engineers",
+      "location": "lone tree co united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b241aa3426e365208323f80",
+      "key": "ibm|||entry level software developer tucson az",
+      "location": "tucson az united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b241873155d4348d2e2c248",
+      "key": "military spouse jobs|||software engineer i fort wayne in",
+      "location": "fort wayne in united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2423fdd32cd76f641e63f9",
+      "key": "mary washington healthcare|||is epic analyst i clindoc stork",
+      "location": "united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b241345155d4348d2e2beb4",
+      "key": "lockheed martin|||software engineer associate early career",
+      "location": "owego ny united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2410f5426e3652083237ff",
+      "key": "bytedance|||software engineer seed model infrastructures sre",
+      "location": "san jose ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2447bce1324869ae9fe8c0",
+      "key": "chromalloy|||quality assurance associate qa engineer",
+      "location": "newnan ga united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b243739d32cd76f641e6eec",
+      "key": "symbotic|||new grad software engineer integrated testing",
+      "location": "wilmington massachusetts united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b242f1b155d4348d2e2ce4b",
+      "key": "isola group|||quality assurance tester specialist 2nd shift ridgeway",
+      "location": "ridgeway sc united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2421e4d32cd76f641e62ce",
+      "key": "game companies|||video game tester mtl studio",
+      "location": "montreal qc canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2440b54f423626a864d9b8",
+      "key": "ensemble health partners|||quality assurance specialist",
+      "location": "united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b230a29714c4b0694cf1510",
+      "key": "hewlett packard enterprise|||embedded software developer entry",
+      "location": "spring tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2439b8426e365208324f9b",
+      "key": "nvidia|||software verification engineer new college grad 2027",
+      "location": "westford ma united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b2416c6e1324869ae9fd018",
+      "key": "mutual of omaha|||business systems analyst digital marketing",
+      "location": "omaha ne united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6af6e88be3d8d612bf41f1fc",
+      "key": "applied materials|||service product line manager new college grad master s santa clara ca",
+      "location": "santa clara ca united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b2415f1d32cd76f641e5e23",
+      "key": "nassau candy distributors inc|||product development associate",
+      "location": "hicksville ny united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b2411b2426e365208323933",
+      "key": "wrist ship supply|||category coordinator",
+      "location": "houston tx united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b241790d32cd76f641e5ee7",
+      "key": "ibm|||entry level product management 2027",
+      "location": "poughkeepsie ny united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b2416a3e1324869ae9fd007",
+      "key": "mutual of omaha|||business systems analyst digital marketing",
+      "location": "omaha ne united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b242498d32cd76f641e644a",
+      "key": "dollar tree stores|||assortment planner",
+      "location": "chesapeake va united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
