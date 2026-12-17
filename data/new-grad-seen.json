@@ -86729,6 +86729,156 @@
       "key": "mutual of omaha|||business systems analyst digital marketing",
       "location": "omaha ne united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:6d0c5ff2-e1ad-4ea1-b1b4-2cdcc9a4a75d",
+      "key": "republic services|||full stack engineer 1",
+      "location": "remote in usa",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:f581cd60-2d68-40a0-b174-c6090e5ea7cb",
+      "key": "coorstek|||data engineer 1",
+      "location": "golden co",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6afe48638cffea7c97c91d95",
+      "key": "kairos power|||firmware development engineer",
+      "location": "alameda ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b234dbd043563b6e02ddee3",
+      "key": "general atomics aeronautical systems|||software developer",
+      "location": "poway ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b233551a6f00505d4e66f44",
+      "key": "launchtech|||cloud engineer",
+      "location": "colorado springs co united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b233202a6f00505d4e66dc9",
+      "key": "ey|||forward deployed engineer model engineering staff 2 consulting open location",
+      "location": "charleston wv united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b232b2fa6f00505d4e66803",
+      "key": "austin brockenbrough associates llc|||software engineer full stack",
+      "location": "new york ny united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b232324714c4b0694cf2595",
+      "key": "northrop grumman|||2027 associate software engineer software engineer",
+      "location": "melbourne fl united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b231d771088b4cc18e47549",
+      "key": "robinhood|||software engineer",
+      "location": "menlo park ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2314c7714c4b0694cf1dbb",
+      "key": "ibm|||confluent entry level software engineer",
+      "location": "toronto on canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b231e34a6f00505d4e662ca",
+      "key": "medtronic|||software development engineer i in test sdet onsite",
+      "location": "fridley mn united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2354fd4f423626a8648ebf",
+      "key": "dev10|||entry level software developer",
+      "location": "chicago il united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2353f8155d4348d2e28bf5",
+      "key": "dev10|||entry level software developer",
+      "location": "dallas tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b233c5e665b591caac41141",
+      "key": "dev10|||entry level software developer",
+      "location": "atlanta ga united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2333f6d650a1260a42ba73",
+      "key": "bytoa|||full stack software engineer all levels",
+      "location": "annapolis junction md united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2333e9a6f00505d4e66ee2",
+      "key": "bytoa|||cloud software engineer all levels",
+      "location": "annapolis junction md united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b235e75d32cd76f641e2b71",
+      "key": "litera|||associate software engineer",
+      "location": "denver co united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b235e9ae1324869ae9f9c4b",
+      "key": "northrop grumman|||associate software engineer software engineer manhattan beach ca aht",
+      "location": "manhattan beach ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2330f2a6f00505d4e66d1a",
+      "key": "medtronic|||software development engineer i in test sdet onsite",
+      "location": "fridley mn united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b233164d650a1260a42b90d",
+      "key": "mcdonald s|||software engineer i",
+      "location": "chicago il united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b231414665b591caac3fd52",
+      "key": "hewlett packard enterprise|||embedded software developer entry",
+      "location": "spring texas united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1c2bf05ce7b69084d9c9f4",
+      "key": "cognizant|||full stack software developer",
+      "location": "plano tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1c2bb9be37db81c2bc6d40",
+      "key": "cognizant|||full stack software developer",
+      "location": "plano tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b2325afa6f00505d4e665a5",
+      "key": "reformation|||product development assistant domestic",
+      "location": "vernon california united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b2318ef665b591caac40091",
+      "key": "lpl financial|||product analyst contracting",
+      "location": "fort mill sc united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
