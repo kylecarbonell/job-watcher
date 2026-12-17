@@ -8309,6 +8309,12 @@
       "key": "robinhood|||associate product manager",
       "location": "new york ny united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b231d771088b4cc18e47549",
+      "key": "robinhood|||software engineer",
+      "location": "menlo park ca united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
