@@ -87335,6 +87335,120 @@
       "key": "dollar tree stores|||assortment planner",
       "location": "chesapeake va united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:689ad122-ae50-4900-b5d1-2256e25eb65a",
+      "key": "amentum|||software engineer 1",
+      "location": "hanover md",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:c90f3cf92f1b6d4c4b4bebcbd718193eedaf6e97",
+      "key": "garmin|||software engineer 1",
+      "location": "yarmouth me",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:f189353b635910dd2fe3e878784c67e60fcc73c6",
+      "key": "applied intuition|||software engineer new grad december 2026",
+      "location": "ann arbor mi sunnyvale ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:980ed502-f363-42b2-8a4e-e89f41783125",
+      "key": "tyson foods|||data engineer 1",
+      "location": "springdale ar",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b247181e1324869ae9fff49",
+      "key": "instalily ai|||software engineer i general toronto",
+      "location": "new york ny united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1c2bd12e69ff207dfba6b6",
+      "key": "cognizant|||full stack software developer",
+      "location": "plano tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b244cb34f423626a864e322",
+      "key": "cognizant|||full stack software developer",
+      "location": "plano tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2456d3d32cd76f641e8011",
+      "key": "government of alberta|||junior integration developer",
+      "location": "alberta canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b245414d32cd76f641e7ebf",
+      "key": "twitch|||software engineer i creator monetization",
+      "location": "san francisco ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b245e304f423626a864e99f",
+      "key": "champ|||software engineer i",
+      "location": "cleveland oh united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b245de5426e3652083261fb",
+      "key": "amazon|||software engineer i creator monetization",
+      "location": "san francisco ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b245cf179cb96bfd8bf289c",
+      "key": "general atomics|||software developer",
+      "location": "poway ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b246dbc426e365208326b03",
+      "key": "epsilon systems solutions inc|||software engineer i taf",
+      "location": "san diego ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b246ad84f423626a864f0d6",
+      "key": "ge vernova|||ge vernova nuclear instrumentation controls embedded software engineer",
+      "location": "wilmington nc united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b245823d32cd76f641e80cb",
+      "key": "empower|||assoc engineer software",
+      "location": "united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2454a2d32cd76f641e7f02",
+      "key": "amentum|||software engineer 1",
+      "location": "hanover md united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b24696479cb96bfd8bf301e",
+      "key": "catalyst nutraceuticals|||product development specialist",
+      "location": "buford ga united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b2452dc4f423626a864e588",
+      "key": "payment source|||associate product manager",
+      "location": "canada",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b244e564f423626a864e41d",
+      "key": "alcool nb liquor|||product data coordinator",
+      "location": "fredericton nb canada",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
