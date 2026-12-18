@@ -8399,6 +8399,18 @@
       "key": "bytedance|||backend and infra software engineer graduate dev infra us 2027 start",
       "location": "san jose ca united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b25439b14df4cb6e63c2f33",
+      "key": "google|||ads solutions engineer gtech agency and partner engineering",
+      "location": "chicago il united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2560fc095adb91852844e2",
+      "key": "ibm|||android mobile app developer",
+      "location": "bedford ns canada",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
