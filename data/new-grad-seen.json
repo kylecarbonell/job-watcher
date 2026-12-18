@@ -87641,6 +87641,90 @@
       "key": "s p global|||product analyst fixed income pricing",
       "location": "new york ny united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:a995a0300d8552c0416ad49813fb852d357481b7",
+      "key": "garmin|||software engineer 1",
+      "location": "salem or",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:af5c1eb0-74a2-4403-900b-1d958a42a958",
+      "key": "sharkninja|||applied ai analytics new grad",
+      "location": "london uk",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:a1d05db63055ed59ebecd90db1b75bcd5c1c5535",
+      "key": "avanade|||data engineer new grad",
+      "location": "toronto on canada",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:bec81c34017740d6c486a14bdadf888e6e89c54d",
+      "key": "hitachi|||junior condition monitoring analytics engineer",
+      "location": "london uk",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2560fc095adb91852844e2",
+      "key": "ibm|||android mobile app developer",
+      "location": "bedford ns canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b253b0d14df4cb6e63c2cc0",
+      "key": "bny|||associate full stack engineer",
+      "location": "new york ny united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b254fd48adab3bec5608117",
+      "key": "flatiron health|||software engineeer",
+      "location": "london england united kingdom",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1a0473ba4cadcc5a6afdc7",
+      "key": "bae systems|||entry level software engineer",
+      "location": "wayne nj united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b25439b14df4cb6e63c2f33",
+      "key": "google|||ads solutions engineer gtech agency and partner engineering",
+      "location": "chicago il united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2563cd14df4cb6e63c3e39",
+      "key": "seagate technology|||test infrastructure software engineer early career",
+      "location": "shakopee mn united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b256236095adb91852845e7",
+      "key": "mastercard|||software engineer i",
+      "location": "o fallon mo united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1c2be149b4975ff6bdd8be",
+      "key": "cognizant|||full stack software developer",
+      "location": "plano tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b2547cf14df4cb6e63c311d",
+      "key": "pulsar products|||associate product manager retail and cruise merchandise",
+      "location": "cleveland oh united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b25486a6b78cb6383703d95",
+      "key": "medtronic|||associate product manager carotid portfolio onsite in irvine ca",
+      "location": "irvine ca united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
