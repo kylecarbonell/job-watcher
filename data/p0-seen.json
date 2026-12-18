@@ -8411,6 +8411,24 @@
       "key": "ibm|||android mobile app developer",
       "location": "bedford ns canada",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:3f2fd482-75b3-4a39-b1b8-d7e3568107e5",
+      "key": "amazon|||software development engineer early career robotics",
+      "location": "toronto on canada",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2588dfb389ac6326ac1ae0",
+      "key": "ibm|||confluent entry level software engineer",
+      "location": "toronto on canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2585c96b78cb6383705ef7",
+      "key": "ibm|||confluent entry level software engineer",
+      "location": "toronto on canada",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
