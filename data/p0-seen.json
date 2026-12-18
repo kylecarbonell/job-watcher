@@ -8375,6 +8375,12 @@
       "key": "nvidia|||software verification engineer new college grad 2027",
       "location": "westford ma united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b245de5426e3652083261fb",
+      "key": "amazon|||software engineer i creator monetization",
+      "location": "san francisco ca united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
