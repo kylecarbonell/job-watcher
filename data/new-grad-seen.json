@@ -87449,6 +87449,114 @@
       "key": "alcool nb liquor|||product data coordinator",
       "location": "fredericton nb canada",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:4f326c9c-6ba6-49ce-8255-2d9903e43c84",
+      "key": "instalily|||software engineer 1",
+      "location": "toronto on canada",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:41f08c26556f26f8d7f590615a2561e865c9a391",
+      "key": "scale ai|||software engineer new grad public sector",
+      "location": "san francisco",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:8f25ff928660d718bcbbc6067623b59edbcb3f7f",
+      "key": "garmin|||software engineer 1 aviation backend web",
+      "location": "olathe ks",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:7d9d4524e6d051ee1891fd8e5334fd5491c45f7e",
+      "key": "garmin|||software engineer 1 connect iq applications",
+      "location": "olathe ks",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:01c32f6579e5431d1fd9e8d0dc5434f4c0c60ffb",
+      "key": "clear|||data engineer 1",
+      "location": "new york",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:1ab1ec80feda6109f641790a95939cf6e97e2e22",
+      "key": "petsafe brands|||data engineer 1",
+      "location": "knoxville tn",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b24b1b7e9b6ffdcf7686ded",
+      "key": "exponent|||software engineer",
+      "location": "new york ny united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b249d73dd3113ef3f1a8121",
+      "key": "b4corp|||812360 software engineer 315 000 00",
+      "location": "mclean va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b249502426e36520832789e",
+      "key": "dds wireless|||junior software engineer",
+      "location": "vancouver bc canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6ae66c20eab1f967309838dd",
+      "key": "corgi|||full stack engineer new product line",
+      "location": "new york ny united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b17cdd2752291562189f8be",
+      "key": "infosys|||java backend developer",
+      "location": "salt lake city ut united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b245c90d32cd76f641e81ba",
+      "key": "general atomics aeronautical systems|||software developer",
+      "location": "poway ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b247f554f423626a864f7ea",
+      "key": "epsilon systems solutions inc|||software engineer i taf",
+      "location": "san diego ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b24bf97dede5efba584d15a",
+      "key": "usaa|||entry level full stack software engineer",
+      "location": "san antonio tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b24a454e1324869aea00f09",
+      "key": "dev10|||entry level software developer",
+      "location": "newark nj united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b24883e155d4348d2e2f948",
+      "key": "av|||junior software quality engineer",
+      "location": "san diego ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b249ff621509f88a37db788",
+      "key": "nordson corporation|||software engineer i",
+      "location": "carlsbad ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b24b54de1324869aea010f3",
+      "key": "the windward school|||online research assistant",
+      "location": "united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
