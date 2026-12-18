@@ -87557,6 +87557,90 @@
       "key": "the windward school|||online research assistant",
       "location": "united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:b5ff83433fcdba6abe74dc64d02b2387bc649afc",
+      "key": "minimed|||software engineer 1 mobile apps",
+      "location": "san diego ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:2a2a3500a499052fdba70aabef969b78695e2c5a",
+      "key": "machina cognita technologies|||junior software engineer",
+      "location": "northern virginia va",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:513ee687fcabca6b000741156a2375f5520c9e3b",
+      "key": "machina cognita technologies|||junior software engineer",
+      "location": "lafayette in",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:8e85ff6c685c498db871524c634dc31f99d0b72f",
+      "key": "oracle|||software engineer new grad intern",
+      "location": "nashville tn",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:0714ff177cf60304496c9f32a5c31d430ddc6c4a",
+      "key": "composio|||fullstack engineer new grad product team",
+      "location": "san francisco",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:dd741d5cd89db6d486247dc83ed7f30cf12ab470",
+      "key": "cadence design systems|||multibody dynamics application software developer new grad adams",
+      "location": "livonia mi",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:69e93c7f3aa0c479643a8a30",
+      "key": "bullzeye equipment supply|||full stack web developer",
+      "location": "st stephen sc us",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b250e0714df4cb6e63c2374",
+      "key": "bytedance|||software engineer multiple positions",
+      "location": "san jose ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b250df9095adb9185282e97",
+      "key": "bytedance|||backend and infra software engineer graduate dev infra us 2027 start",
+      "location": "san jose ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b24f23e14df4cb6e63c1f21",
+      "key": "california correctional health care services|||enterprise quality assurance analyst assistant",
+      "location": "sacramento county united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b24efe8e8ca036cd78ea07f",
+      "key": "mantech|||junior software developer",
+      "location": "frederick md united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b250f0b095adb9185282ed3",
+      "key": "kett engineering corporation|||vehicle infotainment system tester technical skills required",
+      "location": "dearborn mi united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b24d3aec828c070f4aa1379",
+      "key": "commure|||product enablement specialist",
+      "location": "lehi ut united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b24db6be8ca036cd78e9e6b",
+      "key": "s p global|||product analyst fixed income pricing",
+      "location": "new york ny united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
