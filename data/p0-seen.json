@@ -8459,6 +8459,24 @@
       "key": "amazon|||software engineer i product engineering discovery recommendations",
       "location": "san francisco ca united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b25f0548adab3bec560ce73",
+      "key": "ibm|||associate enterprise applications specialist 2027",
+      "location": "calgary ab canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b25f04a8adab3bec560ce70",
+      "key": "ibm|||associate application developer application modernization 2027",
+      "location": "calgary ab canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b25d39e8adab3bec560c724",
+      "key": "ibm|||associate application developer java and web technologies 2027",
+      "location": "bedford ns canada",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
