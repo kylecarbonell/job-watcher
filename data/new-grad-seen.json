@@ -87959,6 +87959,162 @@
       "key": "genentech|||scientific product leader technical innovation domain",
       "location": "south san francisco ca united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:d3724099-f566-449c-b3a1-6c9c2e3fadf3",
+      "key": "gm financial|||software development engineer 1 multiple teams",
+      "location": "irving tx",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:88b11529-e9ad-4eba-967a-22c05031611a",
+      "key": "steerbridge|||junior software engineer",
+      "location": "vienna va",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:52c41999-ffe4-42cd-853e-189bd63c7e09",
+      "key": "amazon|||software development engineer new grad product knowledge store",
+      "location": "seattle wa",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:54b21254-9142-4483-9c6d-a0186697bf7f",
+      "key": "jack henry|||software engineer early career",
+      "location": "monett mo springfield mo",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:af017e1e-73b1-42d8-b550-b8c50052e8fa",
+      "key": "hedge specialty|||software engineer new grad",
+      "location": "san francisco",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:b4073114-61ce-4465-8bd7-b87c0defe022",
+      "key": "assetmark|||junior calculations software engineer",
+      "location": "austin tx",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:b74f0561-6a39-40e7-b1a2-39ed9b276808",
+      "key": "amentum|||entry level software engineer",
+      "location": "dahlgren va",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b25b83414df4cb6e63c6ead",
+      "key": "ibm|||associate quality engineer software testing automation 2027",
+      "location": "bedford ns canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b25b82714df4cb6e63c6ea4",
+      "key": "ibm|||associate application developer hybrid cloud 2027",
+      "location": "bedford ns canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b25b82714df4cb6e63c6ea6",
+      "key": "ibm|||associate oracle hcm cloud specialist 2027",
+      "location": "bedford ns canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b25c0ae6b78cb6383707e2d",
+      "key": "activision|||2027 summer co ops software development demonware vancouver",
+      "location": "vancouver bc canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b25c01014df4cb6e63c72a9",
+      "key": "california department of health care services|||medi cal eligibility data system meds developer",
+      "location": "sacramento ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b25beee8adab3bec560bfea",
+      "key": "assetmark|||junior calculations software engineer",
+      "location": "austin tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b25b5408c05d77f4126735b",
+      "key": "elior|||quality assurance technician",
+      "location": "pearl ms united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b25acb46b78cb63837070ec",
+      "key": "twitch|||software engineer i product engineering discovery recommendations",
+      "location": "san francisco ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b25af68095adb9185287092",
+      "key": "amazon|||software engineer i product engineering discovery recommendations",
+      "location": "san francisco ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b25a6128adab3bec560b121",
+      "key": "tiktok usds joint venture|||test development engineer software assurance",
+      "location": "san jose ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b25a5f98c05d77f41266c5d",
+      "key": "tiktok usds joint venture|||test development engineer software assurance",
+      "location": "washington washington united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:Nintendo|[Assoc Engineer [NTD]](https://jobright.ai/jobs/info/6b259d4f14df4cb6e63c5f19?utm_campaign=Software%20Engineering&utm_source=1103)|Redmond, WA, United States",
+      "key": "nintendo|||assoc engineer ntd https jobright ai jobs info 6b259d4f14df4cb6e63c5f19 utm campaign software 20engineering utm source 1103",
+      "location": "redmond wa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b25b4fa8c05d77f41267303",
+      "key": "roblox|||software engineer account authentication",
+      "location": "san mateo ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b25b90714df4cb6e63c6f02",
+      "key": "leidos|||junior software developer",
+      "location": "washington washington united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b25ac15095adb9185286f40",
+      "key": "hewlett packard enterprise|||technical enablement engineer",
+      "location": "greenwood village co united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b25a61e6b78cb6383706e91",
+      "key": "daimler truck north america|||junior full stack developer bsa chec",
+      "location": "fort mill sc united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b25a645b389ac6326ac2904",
+      "key": "brown university health|||applications analyst",
+      "location": "providence ri united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b25c0568adab3bec560c0b7",
+      "key": "hilton|||associate product management",
+      "location": "mclean va united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b25a17e8c05d77f41266a47",
+      "key": "roche|||scientific product leader technical innovation domain",
+      "location": "south san francisco ca united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
