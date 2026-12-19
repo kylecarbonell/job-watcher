@@ -8429,6 +8429,36 @@
       "key": "ibm|||confluent entry level software engineer",
       "location": "toronto on canada",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:52c41999-ffe4-42cd-853e-189bd63c7e09",
+      "key": "amazon|||software development engineer new grad product knowledge store",
+      "location": "seattle wa",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b25b83414df4cb6e63c6ead",
+      "key": "ibm|||associate quality engineer software testing automation 2027",
+      "location": "bedford ns canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b25b82714df4cb6e63c6ea4",
+      "key": "ibm|||associate application developer hybrid cloud 2027",
+      "location": "bedford ns canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b25b82714df4cb6e63c6ea6",
+      "key": "ibm|||associate oracle hcm cloud specialist 2027",
+      "location": "bedford ns canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b25af68095adb9185287092",
+      "key": "amazon|||software engineer i product engineering discovery recommendations",
+      "location": "san francisco ca united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
