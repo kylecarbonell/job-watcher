@@ -88115,6 +88115,120 @@
       "key": "roche|||scientific product leader technical innovation domain",
       "location": "south san francisco ca united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b241b86d32cd76f641e604d",
+      "key": "northrop grumman|||associate simulation software engineer simulation software engineer",
+      "location": "melbourne fl united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b25f0548adab3bec560ce73",
+      "key": "ibm|||associate enterprise applications specialist 2027",
+      "location": "calgary ab canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b25f04a8adab3bec560ce70",
+      "key": "ibm|||associate application developer application modernization 2027",
+      "location": "calgary ab canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b25d39e8adab3bec560c724",
+      "key": "ibm|||associate application developer java and web technologies 2027",
+      "location": "bedford ns canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2609206b78cb6383708fea",
+      "key": "cgi|||software developer entry level",
+      "location": "denver co united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1437db94d171c12f0e4378",
+      "key": "bae systems|||junior developer",
+      "location": "mclean va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b25d4f814df4cb6e63c79eb",
+      "key": "trinet|||associate front end developer",
+      "location": "dunwoody ga united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b25d06014df4cb6e63c7729",
+      "key": "trinet|||associate front end developer",
+      "location": "atlanta ga united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b25ce82b389ac6326ac3c55",
+      "key": "nintendo|||assoc engineer ntd",
+      "location": "redmond wa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b25eb078adab3bec560cc7f",
+      "key": "graf research|||desktop eda software engineer",
+      "location": "fairborn oh united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b25eb1e095adb9185288921",
+      "key": "graf research|||desktop eda software engineer",
+      "location": "atlanta ga united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b25eb0a14df4cb6e63c7ed5",
+      "key": "graf research|||desktop eda software engineer",
+      "location": "blacksburg va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b25c6ec095adb9185287e4c",
+      "key": "sunlife|||support engineer cloud",
+      "location": "north york on canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b25fddc8adab3bec560d066",
+      "key": "game companies|||software engineer i creator monetization",
+      "location": "san francisco ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2619b6095adb9185289207",
+      "key": "kett engineering corporation|||vehicle infotainment system tester technical skills required",
+      "location": "dearborn mi united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b260fecb389ac6326ac4c42",
+      "key": "square enix america|||coordinator gip md local merchandise",
+      "location": "el segundo ca united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b25d63fb389ac6326ac4026",
+      "key": "jerry|||product manager 2x yc founder mentorship",
+      "location": "palo alto ca united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b25d623095adb918528847e",
+      "key": "jerry|||product manager in training yc cofounder ceo led",
+      "location": "palo alto ca united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b25d4fa6b78cb638370855e",
+      "key": "puma group|||apprentice product line management sportstyle footwear",
+      "location": "boston ma united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
