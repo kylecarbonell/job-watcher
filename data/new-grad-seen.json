@@ -88271,6 +88271,18 @@
       "key": "optum|||associate tech product manager",
       "location": "united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2678fa6b78cb6383709e12",
+      "key": "nyc department of health and mental hygiene|||software engineer",
+      "location": "manhattan ny united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1c2bb8be37db81c2bc6d3f",
+      "key": "cognizant|||full stack software developer",
+      "location": "plano tx united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
