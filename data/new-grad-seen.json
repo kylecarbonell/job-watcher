@@ -88355,6 +88355,60 @@
       "key": "tiktok|||product manager graduate tiktok live platform trust and ecosystem 2027 start",
       "location": "san jose ca united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b27842a8adab3bec560fd1b",
+      "key": "lockheed martin|||software engineer early career",
+      "location": "littleton co united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b27e9566b78cb638370cccf",
+      "key": "bytedance|||frontend software engineer multiple positions",
+      "location": "seattle wa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b27e62c6b78cb638370cc18",
+      "key": "sap|||platform engineering specialist",
+      "location": "vancouver british columbia canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b27d3df095adb918528c50f",
+      "key": "city of new york|||it application development research assistant bureau of it application and platform engineering",
+      "location": "long island city ny united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b27d3ccb389ac6326ac7fdb",
+      "key": "city of new york|||software engineer",
+      "location": "new york ny united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b225dca3d326e3656db904e",
+      "key": "lockheed martin|||software engineer early career",
+      "location": "huntsville al united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b27efa4b389ac6326ac888d",
+      "key": "sterling bridge|||associate product analyst",
+      "location": "mequon wi united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b27e635b389ac6326ac8591",
+      "key": "sap|||product management specialist",
+      "location": "palo alto ca united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b27d3d88c05d77f4126c415",
+      "key": "city of new york|||it product specialist research assistant bureau of enterprise technology business solutions",
+      "location": "long island city ny united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
