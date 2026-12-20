@@ -88307,6 +88307,18 @@
       "key": "brilyon ventures|||associate product analyst",
       "location": "austin tx united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b27142a8adab3bec560f48b",
+      "key": "general atomics aeronautical systems|||associate software developer",
+      "location": "poway ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b27141714df4cb6e63ca8c7",
+      "key": "general atomics aeronautical systems|||software developer",
+      "location": "poway ca united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
