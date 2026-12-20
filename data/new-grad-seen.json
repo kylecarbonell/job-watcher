@@ -88343,6 +88343,18 @@
       "key": "leidos|||full stack software engineer",
       "location": "alexandria va united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:848b112359c5ce6ec72346b9406d30648a133e77",
+      "key": "newsbreak|||data infrastructure engineer new grad",
+      "location": "mountain view ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b27cac58adab3bec5610456",
+      "key": "tiktok|||product manager graduate tiktok live platform trust and ecosystem 2027 start",
+      "location": "san jose ca united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
