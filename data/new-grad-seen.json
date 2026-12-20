@@ -88319,6 +88319,30 @@
       "key": "general atomics aeronautical systems|||software developer",
       "location": "poway ca united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6ab26a8d30340229a322d998",
+      "key": "lucid computing|||member of technical staff",
+      "location": "san francisco ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b27392c8c05d77f4126b34d",
+      "key": "callan family office|||associate software engineer",
+      "location": "arlington va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b276bb68adab3bec560fba0",
+      "key": "general dynamics information technology|||software applications developer palantir",
+      "location": "falls church va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2740346b78cb638370b60b",
+      "key": "leidos|||full stack software engineer",
+      "location": "alexandria va united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
