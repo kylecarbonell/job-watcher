@@ -88409,6 +88409,12 @@
       "key": "city of new york|||it product specialist research assistant bureau of enterprise technology business solutions",
       "location": "long island city ny united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b281965095adb918528d285",
+      "key": "american medical association|||quality assurance analyst i hybrid",
+      "location": "chicago il united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
