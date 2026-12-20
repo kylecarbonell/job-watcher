@@ -8477,6 +8477,12 @@
       "key": "ibm|||associate application developer java and web technologies 2027",
       "location": "bedford ns canada",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b27e9566b78cb638370cccf",
+      "key": "bytedance|||frontend software engineer multiple positions",
+      "location": "seattle wa united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
