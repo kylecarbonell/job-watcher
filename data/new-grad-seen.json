@@ -88457,6 +88457,42 @@
       "key": "walts tv|||product listings specialist",
       "location": "chandler az united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:6a929931-45d9-4c1d-b83e-150f53ac7af2",
+      "key": "state of georgia|||data engineer 1",
+      "location": "atlanta ga",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:7a6f6b59f091ba95adf0e81fac4752eb552aa17c",
+      "key": "sharkninja|||applied ai analytics new grad",
+      "location": "london uk",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b28d9d66b78cb638370eb95",
+      "key": "next|||test analyst 12 month fixed term contract",
+      "location": "leicester leicestershire united kingdom",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b291e0214df4cb6e63ceb14",
+      "key": "national grid|||graduate technology architecture specialist it digital warwick",
+      "location": "warwick england united kingdom",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b28ca2814df4cb6e63ce0ed",
+      "key": "bytedance|||software engineer multiple positions",
+      "location": "san jose ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b292c6f8c05d77f4126f4e4",
+      "key": "pfizer|||quality assurance associate",
+      "location": "pearl river ny united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
