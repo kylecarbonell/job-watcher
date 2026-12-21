@@ -8489,6 +8489,24 @@
       "key": "bytedance|||software engineer multiple positions",
       "location": "san jose ca united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b296b9b8c05d77f41271386",
+      "key": "amazon|||mla design verification engineer annapurna labs",
+      "location": "cupertino ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2990a78adab3bec5616d07",
+      "key": "ibm|||associate enterprise applications specialist 2027",
+      "location": "calgary ab canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b29909f8adab3bec5616cf2",
+      "key": "ibm|||associate application developer application modernization 2027",
+      "location": "calgary ab canada",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
