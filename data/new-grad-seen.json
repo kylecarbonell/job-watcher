@@ -88415,6 +88415,24 @@
       "key": "american medical association|||quality assurance analyst i hybrid",
       "location": "chicago il united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:ca70b038-d0d2-4b96-9ca3-78792fd9a30d",
+      "key": "actively ai|||applied research engineer new grad",
+      "location": "new york",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b28395414df4cb6e63cce35",
+      "key": "torentify|||front end developer react angular",
+      "location": "united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2835ed8c05d77f4126d5cf",
+      "key": "american medical association|||quality assurance analyst i hybrid",
+      "location": "chicago il united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
