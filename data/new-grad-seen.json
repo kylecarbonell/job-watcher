@@ -88493,6 +88493,372 @@
       "key": "pfizer|||quality assurance associate",
       "location": "pearl river ny united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:00f745db-8d23-438c-9a96-300500538297",
+      "key": "tastylive|||junior software engineer",
+      "location": "chicago il",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:a53a0a6c-340c-4412-b269-dfcc7d3edae2",
+      "key": "tastytrade|||junior software engineer",
+      "location": "chicago il",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:f67c0acf-97b3-4183-90bb-1cae790e81e3",
+      "key": "rtx|||software engineer new grad",
+      "location": "annapolis md",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:bb608cf4-eb86-4168-8c92-f6089b9f9ea6",
+      "key": "royal bank of canada|||machine learning software engineer new grad",
+      "location": "montreal qc canada",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:fc43888b-0c84-4fb0-9212-dd4d290c2c83",
+      "key": "leidos|||junior growth production engineer",
+      "location": "reston va",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:fa0ce312f2c545c9c551fc055c4eae7a432a0426",
+      "key": "royal bank of canada|||software engineer new grad",
+      "location": "toronto on canada",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:6fdcafe3257ef019851e1b5e985f513370469579",
+      "key": "meow|||software engineer new grad",
+      "location": "new york",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:7104859a-80dc-4601-8224-e62bd8616757",
+      "key": "royal bank of canada|||data engineer new grad",
+      "location": "toronto on canada",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:2d32d8163f5c45d8717f745be7bc902cce8b116e",
+      "key": "xpeng motors|||software engineer new grad computing platform",
+      "location": "santa clara ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b298f1c6b78cb6383712918",
+      "key": "foreflight|||software engineer i platform experience",
+      "location": "austin tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2993cdb389ac6326ace6d3",
+      "key": "nutrafol|||email developer associate",
+      "location": "united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b170228bacfefb9f725b60d",
+      "key": "bae systems|||2027 entry level software engineer",
+      "location": "san diego ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2980c66b78cb63837122d9",
+      "key": "tastytrade|||junior software engineer",
+      "location": "chicago il united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2992d56b78cb6383712c9a",
+      "key": "general atomics aeronautical systems|||software developer",
+      "location": "poway ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6aa81b223a9f0a4fe6f171e0",
+      "key": "bae systems|||2027 entry level software engineer",
+      "location": "california united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b29598f14df4cb6e63d03ef",
+      "key": "ixopay|||jr software engineer",
+      "location": "united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b298f1914df4cb6e63d213b",
+      "key": "wokingham borough council|||junior digital innovation engineer",
+      "location": "wokingham england united kingdom",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b29837c8c05d77f41272187",
+      "key": "tastylive|||junior software engineer",
+      "location": "chicago il united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b048c397bec27df08f91e25",
+      "key": "bae systems|||software test engineer",
+      "location": "fort worth tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b297aa16b78cb6383711f08",
+      "key": "mission technologies a division of hii|||software engineer associate engineer software 1 31585",
+      "location": "columbia md united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2976ac095adb9185291b70",
+      "key": "meow|||software engineer december 2026 graduates",
+      "location": "new york ny united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2958438c05d77f41270989",
+      "key": "east texas a m university|||software applications developer i",
+      "location": "college station tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b297eb68adab3bec5616444",
+      "key": "university of rochester|||web coordinator internet projects",
+      "location": "rochester ny united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b296b9b8c05d77f41271386",
+      "key": "amazon|||mla design verification engineer annapurna labs",
+      "location": "cupertino ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b29526514df4cb6e63cfd53",
+      "key": "schimenti construction company|||project engineer",
+      "location": "rye brook new york united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2947aa6b78cb638371014e",
+      "key": "general dynamics information technology|||full stack software developer ts sci with polygraph",
+      "location": "herndon va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2949d0b389ac6326acbb64",
+      "key": "amentum|||c c software developer",
+      "location": "dahlgren va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2949e78adab3bec5614369",
+      "key": "amentum|||c c software developer",
+      "location": "dahlgren va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2949d76b78cb63837102dc",
+      "key": "rtx|||software engineer new grad onsite",
+      "location": "annapolis md united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2959a9b389ac6326acc65f",
+      "key": "prc saltillo|||technical tester",
+      "location": "wooster oh united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b29545714df4cb6e63cfe4a",
+      "key": "deloitte|||check out this job at deloitte delivery consultant infrastructure engineering solutions",
+      "location": "lake mary fl united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2950978adab3bec5614672",
+      "key": "msci inc|||software engineer analyst",
+      "location": "new york ny united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b294f90b389ac6326acbdc5",
+      "key": "lumen technologies|||software engineer ii san jose california",
+      "location": "san jose ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b293aca8adab3bec5613d0d",
+      "key": "tata consultancy services|||junior java developer",
+      "location": "tampa fl united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2961618c05d77f41270edb",
+      "key": "virginia tech|||associate software engineer",
+      "location": "blacksburg va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b295e1b8c05d77f41270cf0",
+      "key": "symbotic|||software engineer core systems platform services",
+      "location": "wilmington massachusetts united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b29782e8adab3bec56160bc",
+      "key": "halperns steak seafood|||quality assurance technician",
+      "location": "kalamazoo mi united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2991348adab3bec5616d91",
+      "key": "sei|||software engineer i",
+      "location": "chicago il united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b297af18adab3bec561617d",
+      "key": "early warning|||software engineer java paze",
+      "location": "scottsdale az united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b297e8814df4cb6e63d198a",
+      "key": "the lego group|||embedded firmware engineer",
+      "location": "boston ma united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b299e606b78cb63837132e2",
+      "key": "regeneron|||quality assurance investigation specialist",
+      "location": "rensselaer indiana united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b29836114df4cb6e63d1b9c",
+      "key": "intermountain health|||software engineer",
+      "location": "west valley city ut united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b29633a095adb91852910a1",
+      "key": "highmark health|||associate software engineer",
+      "location": "alabama united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2958126b78cb6383710c78",
+      "key": "centurylink|||software engineer ii san jose california",
+      "location": "san jose ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b29891b8c05d77f412723d3",
+      "key": "boeing|||embedded software engineer entry level",
+      "location": "hazelwood mo united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b297c3c8c05d77f41271cfd",
+      "key": "best buy canada|||sdet 1",
+      "location": "canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b29996a8c05d77f41272d0c",
+      "key": "american electric power|||associate infrastructure engineer",
+      "location": "new albany oh united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b29835f14df4cb6e63d1b97",
+      "key": "amentum|||entry level software engineer",
+      "location": "fredericksburg va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2964cbb389ac6326accc37",
+      "key": "texas a m agrilife center for managed technology services|||software applications developer i",
+      "location": "college station tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b29366c8c05d77f4126f723",
+      "key": "j t|||software engineer active ts sci with full scope polygraph",
+      "location": "fort george g meade md",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2990a78adab3bec5616d07",
+      "key": "ibm|||associate enterprise applications specialist 2027",
+      "location": "calgary ab canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b29909f8adab3bec5616cf2",
+      "key": "ibm|||associate application developer application modernization 2027",
+      "location": "calgary ab canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:Game Companies|[[2027] Software Engineer, Rendering - Early Career](https://jobright.ai/jobs/info/6b29529bb389ac6326acc00b?utm_campaign=Software%20Engineering&utm_source=1103)|Vancouver, BC, Canada",
+      "key": "game companies|||2027 software engineer rendering early career https jobright ai jobs info 6b29529bb389ac6326acc00b utm campaign software 20engineering utm source 1103",
+      "location": "vancouver bc canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b299c3714df4cb6e63d29d7",
+      "key": "jana kos division of style partners inc|||data entry product catalog assistant",
+      "location": "united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b227583714c4b0694cebf29",
+      "key": "spencer s|||assistant product manager",
+      "location": "egg harbor township nj united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b2974b814df4cb6e63d1398",
+      "key": "goodheart brand specialty foods|||product development assistant starting at 16 00 hr up to 1 200 sign on bonus",
+      "location": "san antonio tx united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6af722ab3ba46d7b6c163753",
+      "key": "twelve|||temporary product coordinator",
+      "location": "brooklyn ny united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b294483095adb918528fe11",
+      "key": "dollar tree stores|||merchandise assortment planner",
+      "location": "chesapeake va united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b297fff095adb9185292122",
+      "key": "hearst magazines|||associate product manager digital mobile streaming",
+      "location": "new york ny united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b189802a54f2b9c74e68cb4",
+      "key": "procore technologies|||associate product manager",
+      "location": "dublin leinster ireland",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b29394bb389ac6326acb475",
+      "key": "ordnance survey|||associate product manager",
+      "location": "southampton england united kingdom",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
