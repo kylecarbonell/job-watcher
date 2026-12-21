@@ -88433,6 +88433,30 @@
       "key": "american medical association|||quality assurance analyst i hybrid",
       "location": "chicago il united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b288ace6b78cb638370e1a3",
+      "key": "torentify|||software engineer python",
+      "location": "chicago il united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2890806b78cb638370e253",
+      "key": "game companies|||software engineer continuous integration",
+      "location": "san mateo ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b28898f095adb918528dec0",
+      "key": "square enix america|||coordinator gip md local merchandise",
+      "location": "el segundo ca united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b2870296b78cb638370de08",
+      "key": "walts tv|||product listings specialist",
+      "location": "chandler az united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
