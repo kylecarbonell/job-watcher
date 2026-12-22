@@ -8513,6 +8513,12 @@
       "key": "nvidia|||postdoctoral researcher new grad quantum simulation and ai research",
       "location": "austin tx santa clara ca",
       "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:e35d18ac-e509-451b-a45c-0f855f65e5ba",
+      "key": "nvidia|||system software engineer new grad",
+      "location": "united states",
+      "source_key": "simplifyjobs-new-grad"
     }
   ]
 }
