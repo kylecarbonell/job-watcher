@@ -8519,6 +8519,18 @@
       "key": "nvidia|||system software engineer new grad",
       "location": "united states",
       "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2ac6c8fa9450e2fd07bd86",
+      "key": "ibm|||confluent entry level software engineer",
+      "location": "toronto on canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2ae16d82ee6486b0b54106",
+      "key": "cisco|||software solutions engineer ii full time united states",
+      "location": "san jose ca united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
