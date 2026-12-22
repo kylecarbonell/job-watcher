@@ -88859,6 +88859,120 @@
       "key": "ordnance survey|||associate product manager",
       "location": "southampton england united kingdom",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:4b07c92d-573c-4050-93ff-af4e2063ce2e",
+      "key": "jsl technologies|||entry level software engineer",
+      "location": "port hueneme ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:a9ceea68-0e42-4c94-ab6d-fd1d84c3355c",
+      "key": "churchill downs|||junior data analyst",
+      "location": "louisville ky",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:4b20627d-0c8a-4e6a-8091-a9907c2cb6bb",
+      "key": "nvidia|||postdoctoral researcher new grad quantum simulation and ai research",
+      "location": "austin tx santa clara ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b29c2c814df4cb6e63d3f83",
+      "key": "january|||software engineer",
+      "location": "new york ny united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b29ca148adab3bec5618d4e",
+      "key": "auria space|||software developer",
+      "location": "reston va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b29ca10b389ac6326ad05e9",
+      "key": "auria space|||ui ux developer",
+      "location": "reston va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b048c527fd2e33bde094e3a",
+      "key": "bae systems|||software test engineer",
+      "location": "fort worth tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6af82d344ddfc50167b962c8",
+      "key": "mission technologies a division of hii|||software engineer 30476",
+      "location": "pocasset ma united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b29bf54b389ac6326ad004d",
+      "key": "mayo clinic|||software engineer",
+      "location": "rochester mn united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b29b66714df4cb6e63d3bdb",
+      "key": "everlaw|||software engineer i",
+      "location": "oakland ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b04964f58147eafa2993f0f",
+      "key": "bae systems|||software test engineer",
+      "location": "fort worth tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b29ab1b095adb918529393d",
+      "key": "mayo clinic healthcare london|||software engineer",
+      "location": "rochester mn united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b29ab1a095adb918529393a",
+      "key": "mayo clinic|||software engineer",
+      "location": "rochester mn united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b29c8dd14df4cb6e63d4384",
+      "key": "t rex solutions llc|||junior java developer",
+      "location": "washington washington united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b299edf8adab3bec56174c2",
+      "key": "hii|||software engineer associate engineer software 1",
+      "location": "columbia md united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b29d1f8095adb9185294be1",
+      "key": "trimble inc|||software engineer",
+      "location": "westminster co united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b29d5698c05d77f41274ba9",
+      "key": "littelfuse|||firmware engineer",
+      "location": "highland united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b29c14a14df4cb6e63d3f13",
+      "key": "atkinsrealis|||water infrastructure engineer",
+      "location": "escanaba mi united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b29b29e14df4cb6e63d3a5f",
+      "key": "zumiez|||associate product developer",
+      "location": "lynnwood wa united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
