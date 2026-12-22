@@ -89123,6 +89123,180 @@
       "key": "boeing|||embedded software engineer entry level",
       "location": "hazelwood mo united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:4491cdd3-5cf1-4d83-91f3-1203313519a3",
+      "key": "cast crew|||junior software engineer",
+      "location": "california",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:3eaad0f05b6a338a6ca133c3defa59caf8c67574",
+      "key": "state of georgia|||data engineer 1",
+      "location": "atlanta ga",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:9641e21a049cf76fb8abdb1c01ce07ac6daaf00f",
+      "key": "royal bank of canada|||data engineer new grad",
+      "location": "toronto on canada",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:e4e64498b2afaddda6c4a16787a5dfff42289435",
+      "key": "invesco|||early career analyst real estate data science",
+      "location": "dallas tx",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:394d14b2-d8de-41bf-8a9e-e9e632bb857e",
+      "key": "motorola solutions|||junior product owner command center voice software",
+      "location": "london uk scotland uk",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2ad71c82ee6486b0b53c9a",
+      "key": "shield|||engineer i software test and automation new grad 6218",
+      "location": "san diego ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2ac2770ca95bbbff87d220",
+      "key": "university of wisconsin madison school of pharmacy|||software engineer developer ii",
+      "location": "madison wi united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2ab01582ee6486b0b526e6",
+      "key": "excellus bcbs|||software engineer",
+      "location": "dewitt ny united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2ac78182ee6486b0b533bd",
+      "key": "solace|||junior software developer",
+      "location": "ottawa on canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2ac6c8fa9450e2fd07bd86",
+      "key": "ibm|||confluent entry level software engineer",
+      "location": "toronto on canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2ac16c0ca95bbbff87d14a",
+      "key": "saic|||software engineer associate",
+      "location": "pensacola fl united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1819ba75229156218a10a5",
+      "key": "bae systems|||engineer i embedded software",
+      "location": "broomfield co united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b182b2ad3076a5cf9aa0051",
+      "key": "bae systems|||fast labs software engineer early career levels secret",
+      "location": "merrimack nh united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2ab8a990afa188b0bcd95f",
+      "key": "mudflap|||software engineer ruby on rails",
+      "location": "san francisco ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2aa87b2c400b47be4a204d",
+      "key": "amentum|||software engineer 1",
+      "location": "hanover md united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1c587a8765b02ed79b6d92",
+      "key": "witron group|||junior it developer mfc",
+      "location": "arlington heights il united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2ac45982ee6486b0b53262",
+      "key": "backstage|||junior software engineer",
+      "location": "burbank ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2ad02d2c400b47be4a3247",
+      "key": "cast crew|||junior software engineer",
+      "location": "burbank ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2acbce0f76006e96e0c9df",
+      "key": "univera healthcare|||software engineer",
+      "location": "dewitt ny united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2acf10fa9450e2fd07c006",
+      "key": "intuitive machines|||application and data enablement engineer",
+      "location": "mountain view ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2ab5250ca95bbbff87c9ca",
+      "key": "east texas a m university|||software applications developer i",
+      "location": "college station tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2ad72cfa9450e2fd07c673",
+      "key": "trimble inc|||software engineer",
+      "location": "westminster co united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2ae16d82ee6486b0b54106",
+      "key": "cisco|||software solutions engineer ii full time united states",
+      "location": "san jose ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2ab04b90afa188b0bcd65b",
+      "key": "amentum|||junior c or c developer",
+      "location": "dahlgren va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2aaa462c400b47be4a212c",
+      "key": "mission technologies a division of hii|||software engineer associate engineer software 1 31585 job details hii s mission technologies division",
+      "location": "columbia md united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b2ac9f90f76006e96e0c969",
+      "key": "theguarantors|||product manager",
+      "location": "new york ny united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b2ac62990afa188b0bce218",
+      "key": "duponttm spectrumtm|||jr product manager",
+      "location": "alpharetta ga united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b2ad2702c400b47be4a32e2",
+      "key": "motorola solutions|||product owner remote",
+      "location": "illinois united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b2acc9f2c400b47be4a30e6",
+      "key": "analog devices|||product applications",
+      "location": "san jose ca united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
