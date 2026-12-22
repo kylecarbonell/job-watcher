@@ -88973,6 +88973,42 @@
       "key": "zumiez|||associate product developer",
       "location": "lynnwood wa united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2a46bd0ca95bbbff87a5e7",
+      "key": "micron technology|||new college grad product applications engineer",
+      "location": "san jose ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2a443c0ca95bbbff87a5b3",
+      "key": "booz allen hamilton|||software engineer",
+      "location": "rome ny united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2a11bd8adab3bec5619d29",
+      "key": "t rex solutions llc|||junior java developer",
+      "location": "washington washington united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2a00a78adab3bec5619a97",
+      "key": "supermicro|||application engineer",
+      "location": "san jose ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b29e92b095adb91852950cd",
+      "key": "littelfuse|||firmware engineer",
+      "location": "highland united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b29fa26095adb9185295562",
+      "key": "hearst television|||associate product manager digital mobile streaming",
+      "location": "new york ny united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
