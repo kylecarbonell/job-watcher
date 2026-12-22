@@ -89009,6 +89009,120 @@
       "key": "hearst television|||associate product manager digital mobile streaming",
       "location": "new york ny united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:f6f90c25-af0d-4612-bf8c-1dcfcfc782e5",
+      "key": "affirm|||software engineer 1",
+      "location": "remote in canada",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:e35d18ac-e509-451b-a45c-0f855f65e5ba",
+      "key": "nvidia|||system software engineer new grad",
+      "location": "united states",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:60763bd9df2ee3f7b7c33848805ec6af08bc76cc",
+      "key": "tastylive|||junior software engineer",
+      "location": "chicago il",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:bbc07f276652953f6da950cf97f17f73f45c2dc8",
+      "key": "royal bank of canada|||machine learning software engineer new grad",
+      "location": "montreal qc canada",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:d4c6ab95599b04231e39ba65766e1e737ca109f1",
+      "key": "republic services|||full stack engineer 1",
+      "location": "remote in usa",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2a57fb90afa188b0bcb9cf",
+      "key": "affirm|||software engineer i",
+      "location": "alberta canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2a97f40ca95bbbff87bb66",
+      "key": "torentify|||software developer react angular remote work",
+      "location": "saint louis mo united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2a8fcf90afa188b0bcc74c",
+      "key": "auria space|||junior software developer",
+      "location": "colorado springs co united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2a8ec80ca95bbbff87b7f1",
+      "key": "nonin medical inc|||design assurance engineer",
+      "location": "plymouth mn united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2a7f1e82ee6486b0b5121a",
+      "key": "aumovio|||test engineer",
+      "location": "new braunfels tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2a69260f76006e96e0a36a",
+      "key": "mouser|||mobile app developer",
+      "location": "poole dorset united kingdom",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6af147585e16e308a1469660",
+      "key": "nominal|||graduate software engineer mission dev engineer london",
+      "location": "london england united kingdom",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6a52eaade726ec56126a506f",
+      "key": "leidos|||software engineer ts sci polygraph",
+      "location": "annapolis junction md united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2a9e7f0f76006e96e0b30b",
+      "key": "defense contract management agency dcma|||quality assurance specialist keystone",
+      "location": "east hartford ct united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2a89c1fa9450e2fd079f80",
+      "key": "state street|||full stack software engineer officer",
+      "location": "toronto on canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2aa70082ee6486b0b5228f",
+      "key": "texas a m agrilife center for managed technology services|||software applications developer i",
+      "location": "college station tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2a5a03fa9450e2fd079585",
+      "key": "t rex solutions llc|||junior java developer",
+      "location": "washington washington united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2a4dbc5f6728216ae50ed6",
+      "key": "virginia tech|||associate software engineer",
+      "location": "blacksburg va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2964d3095adb9185291162",
+      "key": "boeing|||embedded software engineer entry level",
+      "location": "hazelwood mo united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
