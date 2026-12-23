@@ -8555,6 +8555,12 @@
       "key": "nvidia|||software engineer full stack new college grad 2027",
       "location": "santa clara ca united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2a04138c05d77f412756e8",
+      "key": "nvidia|||system software engineer new college grad 2027",
+      "location": "santa clara ca united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
