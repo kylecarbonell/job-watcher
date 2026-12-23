@@ -8561,6 +8561,12 @@
       "key": "nvidia|||system software engineer new college grad 2027",
       "location": "santa clara ca united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2c1e0d7906d2159fe48f82",
+      "key": "intel|||gpu software development engineer",
+      "location": "folsom ca united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
