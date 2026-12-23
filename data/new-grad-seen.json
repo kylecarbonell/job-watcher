@@ -89525,6 +89525,114 @@
       "key": "b braun medical inc us|||associate product manager i",
       "location": "bethlehem pa united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:8e0dafd5-3711-43fa-bbe8-8856ce9d0c60",
+      "key": "starbucks|||full stack engineer 1 data ai experience engineering engineering",
+      "location": "seattle wa",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:82de73f2-2156-4192-b53f-44970cc9da4c",
+      "key": "immersion consulting|||analyst junior software engineer",
+      "location": "annapolis md",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:1aed3017-5705-4524-a1c8-62c4ef3f9685",
+      "key": "nokia federal solutions|||software engineer 1 ai ml",
+      "location": "chantilly va",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:1b05703cc16a0c667989275707a722790ccacf90",
+      "key": "affirm|||software engineer 1",
+      "location": "remote in canada",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:fea0962a-f41a-4ce0-96bb-cba68396ff4b",
+      "key": "consumer direct care network|||it data engineer 1",
+      "location": "remote in usa",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:3bb9d1f0-efc9-44ab-8adb-f47d192cad84",
+      "key": "aflac|||it data engineer 1 ai llm",
+      "location": "remote in usa united states",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:8523ddb4614871f71983a5a553d6b42732c6cc25",
+      "key": "micron technology|||hbm product manager new college grad",
+      "location": "boise id",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2be766a09435ffa576e9f5",
+      "key": "decisive point consulting group|||testing technician",
+      "location": "united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1b8af433da2cbc90ec8573",
+      "key": "bae systems|||fast labs software engineer early career levels secret",
+      "location": "merrimack nh united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2bc0eda09435ffa576deb6",
+      "key": "torentify|||software developer python java",
+      "location": "united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2b90668933287d37334ca7",
+      "key": "synergy ecp|||software engineer",
+      "location": "annapolis junction md united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2bab4ea09435ffa576db68",
+      "key": "keen ai|||graduate software engineer",
+      "location": "birmingham england united kingdom",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2b878ec59bb841665f8669",
+      "key": "government of canada|||software development engineer",
+      "location": "varennes quebec canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2b83e5c59bb841665f85fe",
+      "key": "identity digital inc|||software engineer i entry level",
+      "location": "bellevue wa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2b83e1a09435ffa576d3be",
+      "key": "identity digital inc|||software engineer i entry level",
+      "location": "toronto on canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2b97718933287d37334da9",
+      "key": "blushcrunch studio|||qa tester mobile focus contractor",
+      "location": "united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2bdc4b3e6a59afa76c99f3",
+      "key": "mckesson|||associate software engineer incentives",
+      "location": "cork county cork ireland",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b2bebef7906d2159fe472c9",
+      "key": "clever devices|||associate product management",
+      "location": "woodbury ny united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
