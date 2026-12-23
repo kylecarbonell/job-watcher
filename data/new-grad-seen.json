@@ -89297,6 +89297,180 @@
       "key": "analog devices|||product applications",
       "location": "san jose ca united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:6c4b22ee-51ba-421a-9de9-085ca84deb26",
+      "key": "tangram flex|||software engineer 1",
+      "location": "dayton oh",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:f611ea58-154b-46b4-b432-75ce50130362",
+      "key": "amazon|||software engineer early career aws data services",
+      "location": "5 locationsboston ma seattle wa austin tx arlington county arlington va new york",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:d7f77a23-ce75-47a4-8cf4-c9f143a06fc4",
+      "key": "nvidia|||software engineer new grad full stack",
+      "location": "united states",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:13fff46f0929430009a5e19c138db47b2c294574",
+      "key": "tastytrade|||junior software engineer",
+      "location": "chicago il",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:3fd6c82bbfc561ea10e5ec32ecfb21baaf2aa8eb",
+      "key": "western alliance|||software engineer 1",
+      "location": "columbus oh",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:c6abe94489f3ba4f7d6ef6d3e0f973538a4ae193",
+      "key": "churchill downs|||junior data analyst",
+      "location": "louisville ky",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2af00e0f76006e96e0e019",
+      "key": "foundation medicine|||software engineer i",
+      "location": "boston ma united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2afef30f76006e96e0e7a2",
+      "key": "fundview|||software developer",
+      "location": "lubbock tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2af547fa9450e2fd07d6ab",
+      "key": "amazon|||software development engineer aws data services early career 2027 us",
+      "location": "boston ma united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2b02800ca95bbbff87f4ac",
+      "key": "mgm resorts international|||computer engineer park mgm",
+      "location": "las vegas nv united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2ae42e0f76006e96e0d891",
+      "key": "virtu financial|||software engineer desktop frontend developer c",
+      "location": "new york ny united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2b039290afa188b0bd033f",
+      "key": "state of oklahoma|||applications developer",
+      "location": "oklahoma city ok united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2afe08fa9450e2fd07dc4a",
+      "key": "kivo health|||full stack engineer",
+      "location": "seattle washington united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2ae36382ee6486b0b54242",
+      "key": "teradyne|||software engineer teradyne agoura hills ca job details teradyne",
+      "location": "agoura hills ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1874996e492f1d10aa9d14",
+      "key": "infosys|||technology analyst",
+      "location": "san jose ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2aec2ffa9450e2fd07d257",
+      "key": "lido|||new grad software engineer",
+      "location": "new york city ny united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2aeef20f76006e96e0df5b",
+      "key": "amentum|||entry level software engineer",
+      "location": "dahlgren va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2aeee8fa9450e2fd07d450",
+      "key": "amentum|||entry level software engineer",
+      "location": "dahlgren va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2aee43fa9450e2fd07d3be",
+      "key": "amentum|||entry level software engineer",
+      "location": "dahlgren va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2aec760f76006e96e0ddae",
+      "key": "amentum|||c c software developer",
+      "location": "dahlgren va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2aedce90afa188b0bcf91d",
+      "key": "teradyne|||software engineer",
+      "location": "agoura hills ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2aed3d0f76006e96e0de83",
+      "key": "tigercat industries|||electronic systems software developer",
+      "location": "cambridge on canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2b1a6afa9450e2fd07e545",
+      "key": "teradyne|||software engineer teradyne agoura hills ca",
+      "location": "agoura hills ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2ae6cefa9450e2fd07cf0c",
+      "key": "marvell technology|||accelerated computing solutions analyst early career",
+      "location": "santa clara ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2b1d510f76006e96e0f102",
+      "key": "nvidia|||software engineer full stack new college grad 2027",
+      "location": "santa clara ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b2af9170ca95bbbff87f02b",
+      "key": "continuum ai|||associate product manager platform",
+      "location": "chicago il united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b2afa800f76006e96e0e4fb",
+      "key": "blackstone|||blackstone infrastructure partners institutional client solutions ics product specialist analyst",
+      "location": "new york ny united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b2ae9320ca95bbbff87e7dd",
+      "key": "tolko industries|||product coordinator ewp 12 month term",
+      "location": "vernon british columbia canada",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b2af0cc90afa188b0bcfa88",
+      "key": "blackstone|||blackstone infrastructure partners institutional client solutions ics product specialist analyst",
+      "location": "new york ny united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
