@@ -89471,6 +89471,60 @@
       "key": "blackstone|||blackstone infrastructure partners institutional client solutions ics product specialist analyst",
       "location": "new york ny united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:771c1b47a939ace67b81c7a6de66178277f0df0b",
+      "key": "newsbreak|||software engineer junior new grad ml infra",
+      "location": "mountain view ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:126dee64017e099457542728df14d9fd2c86d8cd",
+      "key": "jp morgan chase|||consumer banking financial product analyst new grad consumer community banking financial product focused",
+      "location": "columbus oh new york",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2a04138c05d77f412756e8",
+      "key": "nvidia|||system software engineer new college grad 2027",
+      "location": "santa clara ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2b6b761a265ccf836e7ea8",
+      "key": "mantech|||junior software developer",
+      "location": "frederick md united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2b4a3ffa9450e2fd07ed42",
+      "key": "wren kitchens|||salesforce test analyst",
+      "location": "barton upon humber england united kingdom",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2b5ba2fa9450e2fd07f063",
+      "key": "shield|||engineer i software test and automation new grad 6218",
+      "location": "arlington va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2b5b94154a8943532bbc44",
+      "key": "shield|||engineer i software test and automation new grad 6218",
+      "location": "san diego ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2b3e512c400b47be4a5de3",
+      "key": "bandd foods|||quality assurance technician",
+      "location": "americus ga united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b2b3a4a0ca95bbbff880270",
+      "key": "b braun medical inc us|||associate product manager i",
+      "location": "bethlehem pa united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
