@@ -8531,6 +8531,30 @@
       "key": "cisco|||software solutions engineer ii full time united states",
       "location": "san jose ca united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:f611ea58-154b-46b4-b432-75ce50130362",
+      "key": "amazon|||software engineer early career aws data services",
+      "location": "5 locationsboston ma seattle wa austin tx arlington county arlington va new york",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:d7f77a23-ce75-47a4-8cf4-c9f143a06fc4",
+      "key": "nvidia|||software engineer new grad full stack",
+      "location": "united states",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2af547fa9450e2fd07d6ab",
+      "key": "amazon|||software development engineer aws data services early career 2027 us",
+      "location": "boston ma united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2b1d510f76006e96e0f102",
+      "key": "nvidia|||software engineer full stack new college grad 2027",
+      "location": "santa clara ca united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
