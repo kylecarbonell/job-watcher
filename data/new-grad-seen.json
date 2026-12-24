@@ -90053,6 +90053,66 @@
       "key": "ametek|||software engineer job details ametek inc",
       "location": "norwood ma united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:0c071038-d579-49bb-b55c-ab016f9cf005",
+      "key": "general dynamics information technology|||software engineer junior",
+      "location": "tampa fl",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:9b2f86a1-f316-46c9-a13f-5878390ee0e0",
+      "key": "amazon|||software engineer 1 commerce",
+      "location": "seattle wa san francisco",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:2eb6eaaf4580729dce50ec441bc9c7563f99b6be",
+      "key": "shield ai|||software engineer 1 hardware test",
+      "location": "seattle wa",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:2810c644-a759-4d73-83c3-e04f2baf4ea1",
+      "key": "deluxe media|||junior data scientist",
+      "location": "london uk germany united kingdom",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b0db888621caf01dbd9dd11",
+      "key": "ford motor company|||software embedded engineering talent pipeline early career program advanced ev",
+      "location": "palo alto ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1087fc9889c8801051b34b",
+      "key": "bwxt|||software developer job details bwxt",
+      "location": "erwin tn united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2cec9f7dc005e5d7573dd7",
+      "key": "torentify|||front end developer wfh",
+      "location": "myrtle point or united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2c7029b9c5ea21ace0d83e",
+      "key": "amentum|||sw developer junior team 09",
+      "location": "washington washington united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2ad3a80ca95bbbff87db74",
+      "key": "lawrence livermore national laboratory|||hpc resource scheduling postdoctoral researcher",
+      "location": "livermore ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b260ac58adab3bec560d32d",
+      "key": "baylor college of medicine|||scientific programmer i",
+      "location": "houston tx united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
