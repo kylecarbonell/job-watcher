@@ -8567,6 +8567,18 @@
       "key": "intel|||gpu software development engineer",
       "location": "folsom ca united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2c3231b9c5ea21ace0bfa1",
+      "key": "bytedance|||backend software engineer multiple positions",
+      "location": "seattle wa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2c32163e6a59afa76cc619",
+      "key": "bytedance|||software engineer graduate infrastructure distributed storage 2027 start",
+      "location": "san jose ca united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
