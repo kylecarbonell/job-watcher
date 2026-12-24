@@ -8579,6 +8579,12 @@
       "key": "bytedance|||software engineer graduate infrastructure distributed storage 2027 start",
       "location": "san jose ca united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:9b2f86a1-f316-46c9-a13f-5878390ee0e0",
+      "key": "amazon|||software engineer 1 commerce",
+      "location": "seattle wa san francisco",
+      "source_key": "simplifyjobs-new-grad"
     }
   ]
 }
