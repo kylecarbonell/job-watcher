@@ -90113,6 +90113,84 @@
       "key": "baylor college of medicine|||scientific programmer i",
       "location": "houston tx united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:f6d54aca-6632-406e-abdf-4a81a54b7b22",
+      "key": "hewlett packard enterprise|||software engineer 1",
+      "location": "sunnyvale ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:b4eb3690-1952-4c20-aa5d-0a7c9598b57c",
+      "key": "hewlett packard enterprise|||software engineer 1",
+      "location": "sunnyvale ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:0914b43b-29c6-489d-848f-3782886769c3",
+      "key": "hewlett packard enterprise|||software engineer 1",
+      "location": "sunnyvale ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:d1a1fbb9-6a31-4696-a611-118747c6cc36",
+      "key": "gainwell technologies|||early career business analyst",
+      "location": "remote in usa",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2d7059236dc79e96deee8e",
+      "key": "l3harris technologies|||associate integration test engineer 1",
+      "location": "colorado springs co united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2d5edbbaa602310700c92e",
+      "key": "chemanager international|||early career computer scientist perceptive systems onsite",
+      "location": "albuquerque nm united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2d5a897dc005e5d7575412",
+      "key": "ea sports|||software engineer ea sports academy",
+      "location": "vancouver bc canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2d4b06baa602310700c48a",
+      "key": "electronic arts ea|||software engineer ea sports academy",
+      "location": "vancouver bc canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2d3dc9c470f06583e48417",
+      "key": "boeing|||software engineer associate or experienced",
+      "location": "seal beach ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2d3b0001d02c0be7f11e71",
+      "key": "netrolynx ai|||software engineer",
+      "location": "florida united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2d2a661ed0bb05350706ae",
+      "key": "itv|||junior core engineer",
+      "location": "london england united kingdom",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2d6e69baa602310700ccaa",
+      "key": "hewlett packard enterprise|||software engineer i",
+      "location": "sunnyvale ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b1cd51c8765b02ed79b8932",
+      "key": "crocs inc|||product line coordinator job details crocs inc",
+      "location": "westwood ma united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
