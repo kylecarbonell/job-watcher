@@ -89861,6 +89861,120 @@
       "key": "macy s|||product development assistant",
       "location": "new york ny united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:beab905f-2ef4-480a-a1f0-38fa811746f4",
+      "key": "soleo health|||junior software engineer",
+      "location": "chesterfield mo",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:ff8a0e8f-352d-4cc4-938c-b9973e245bef",
+      "key": "genuine parts company|||software engineer 1",
+      "location": "birmingham al",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:e80e6f22-7750-46f3-b9ac-e060d2647519",
+      "key": "frost|||software engineer 1 financial crimes",
+      "location": "5 locationshouston tx austin tx dallas tx san antonio tx fort worth tx",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2c608ac59bb841665fd7e3",
+      "key": "wayfair|||software engineer i",
+      "location": "boston ma united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2c3b398933287d37338be8",
+      "key": "broadridge|||full stack software engineer hybrid",
+      "location": "newark nj united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2c4128c59bb841665fca94",
+      "key": "mobility global|||sw qa anlayst",
+      "location": "london ontario canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2c341e3e6a59afa76cc766",
+      "key": "dsv global transport and logistics|||quality assurance assistant",
+      "location": "tulsa ok united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2c360b3e6a59afa76cc879",
+      "key": "low carbon contracts company|||quality assurance qa engineer",
+      "location": "birmingham england united kingdom",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2c3231b9c5ea21ace0bfa1",
+      "key": "bytedance|||backend software engineer multiple positions",
+      "location": "seattle wa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2c32163e6a59afa76cc619",
+      "key": "bytedance|||software engineer graduate infrastructure distributed storage 2027 start",
+      "location": "san jose ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2c08928933287d3733703c",
+      "key": "lynx|||software engineer test automation",
+      "location": "united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2c2f0ba09435ffa577116d",
+      "key": "bending spoons|||graduate software engineer us",
+      "location": "atlanta ga united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2c6b07a09435ffa5772ab4",
+      "key": "aaa auto club enterprises|||associate cloud engineer",
+      "location": "costa mesa ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2c2c0b3e6a59afa76cc2d5",
+      "key": "quicken loans|||software engineer i",
+      "location": "detroit mi united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2c3da2a09435ffa5771773",
+      "key": "m t bank|||2027 technology development program cloud platform engineering",
+      "location": "buffalo ny united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2c048ab9c5ea21ace0a5f9",
+      "key": "boeing|||software engineer associate or experienced",
+      "location": "colorado springs co united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b2c62513e6a59afa76cda6e",
+      "key": "monster energy|||new product development specialist",
+      "location": "corona ca united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b2c62503e6a59afa76cda6d",
+      "key": "monster energy|||new product development specialist",
+      "location": "corona ca united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b2c5c52a09435ffa577252d",
+      "key": "nbcuniversal|||product specialist",
+      "location": "universal city ca united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
