@@ -89975,6 +89975,84 @@
       "key": "nbcuniversal|||product specialist",
       "location": "universal city ca united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:bd282e8d41e814e644adfd32510d1214b817090b",
+      "key": "agentdynamics|||forward deployed software engineer early career",
+      "location": "san francisco",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:f1e147977a80b4dbeb6e43fa354f6431e47f67cb",
+      "key": "quora|||full stack software engineer new grad",
+      "location": "remote in usa remote in canada",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2cbdb93e6a59afa76cf2ce",
+      "key": "biospace|||quality assurance investigation specialist",
+      "location": "rensselaer ny united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2cbb373e6a59afa76cf261",
+      "key": "siemens eda siemens digital industries software|||software engineer c digital logic design",
+      "location": "burlington ma united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2c70043e6a59afa76cdff6",
+      "key": "amentum|||cloud developer junior team 03",
+      "location": "washington washington united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2c7004b9c5ea21ace0d833",
+      "key": "amentum|||sw developer junior team 09",
+      "location": "washington washington united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2c8eb63e6a59afa76ce7be",
+      "key": "civil service world|||student placement junior software developer",
+      "location": "plymouth england united kingdom",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2cb117a09435ffa5773b5b",
+      "key": "general dynamics information technology|||software engineer jr",
+      "location": "tampa fl united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2c0badb9c5ea21ace0a82d",
+      "key": "sigma|||gtm engineer",
+      "location": "san francisco ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2c7a7a3e6a59afa76ce298",
+      "key": "rocket money|||software engineer i",
+      "location": "detroit mi united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2c928ac59bb841665fe5db",
+      "key": "siemens|||software engineer c digital logic design",
+      "location": "burlington ma united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2c51ad3e6a59afa76cd59f",
+      "key": "boeing|||software engineer associate experienced or senior bixby",
+      "location": "seal beach ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2c6c8aa09435ffa5772b3e",
+      "key": "ametek|||software engineer job details ametek inc",
+      "location": "norwood ma united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
