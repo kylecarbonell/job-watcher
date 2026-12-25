@@ -90239,6 +90239,12 @@
       "key": "boeing|||software engineer associate or experienced",
       "location": "chantilly va united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b2e011d01d02c0be7f139fd",
+      "key": "nexiora holdings|||associate product analyst",
+      "location": "austin tx united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
