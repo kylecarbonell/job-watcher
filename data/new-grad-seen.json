@@ -90191,6 +90191,54 @@
       "key": "crocs inc|||product line coordinator job details crocs inc",
       "location": "westwood ma united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:c09a7d6a-caaa-4820-98b7-82469a8a1b19",
+      "key": "decision technologies|||junior software engineer",
+      "location": "washington washington",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:508b2abd-c90b-447f-8804-f3826e073ed2",
+      "key": "nova biomedical|||software engineer 1",
+      "location": "waltham ma",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2daa3101d02c0be7f13305",
+      "key": "accenture|||epic mychart application developer 6651514",
+      "location": "albany new york united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2c15b27906d2159fe489d5",
+      "key": "lockheed martin|||software engineer early career",
+      "location": "king of prussia pa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2a681c90afa188b0bcbcef",
+      "key": "microsoft|||software engineer",
+      "location": "redmond wa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2d978dc470f06583e49661",
+      "key": "t rex solutions llc|||junior java developer",
+      "location": "washington washington united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2d94e501d02c0be7f130e0",
+      "key": "hewlett packard enterprise|||software engineer i",
+      "location": "sunnyvale ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2c0db17906d2159fe484c3",
+      "key": "boeing|||software engineer associate or experienced",
+      "location": "chantilly va united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
