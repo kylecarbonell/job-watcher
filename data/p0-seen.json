@@ -8585,6 +8585,12 @@
       "key": "amazon|||software engineer 1 commerce",
       "location": "seattle wa san francisco",
       "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2a681c90afa188b0bcbcef",
+      "key": "microsoft|||software engineer",
+      "location": "redmond wa united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
