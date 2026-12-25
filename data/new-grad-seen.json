@@ -90281,6 +90281,114 @@
       "key": "optimum|||assoc product manager b2b",
       "location": "bethpage ny united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:924c69b1-4cf1-44aa-a2d1-f58ebe0b6e90",
+      "key": "lockheed martin|||software engineer early career space",
+      "location": "huntsville al",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:c5589ee5-b3d8-4fe6-a7d3-ed502610c6a6",
+      "key": "lockheed martin|||software engineer early career space",
+      "location": "littleton co",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:6a2fc117-8ac5-4c65-a08b-da70770c5031",
+      "key": "lockheed martin|||software engineer early career",
+      "location": "king of prussia pa",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:38b59e45-2ce7-4998-bd0c-0b592b06e12f",
+      "key": "vsolvit|||junior software developer c",
+      "location": "norco ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:9fb6abdc-8189-45b8-bdb7-fbb4e5545afe",
+      "key": "vsolvit|||junior full stack developer",
+      "location": "norco ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:d3342a94-dae3-44ee-9b1d-9a9f00676599",
+      "key": "ibm|||entry level software engineer",
+      "location": "austin tx",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:d07ef26a-a384-4037-8679-db8b775437c3",
+      "key": "ibm|||entry level back end developer",
+      "location": "poughkeepsie ny",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:ce933a53-ef90-4535-b521-39c440a0476b",
+      "key": "the manitowoc company|||software engineer 1",
+      "location": "shady grove pa",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:98731328-40bc-46f2-9223-b5a3f90d84f0",
+      "key": "lockheed martin|||data analyst early career",
+      "location": "fort worth tx",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:c25be901-0050-4a54-832c-fc93bc9eaa2d",
+      "key": "lockheed martin|||data analyst early career grs core lmls aero segment",
+      "location": "fort worth tx",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:b2c976b2-7753-4159-94f9-00cc6b62d289",
+      "key": "lockheed martin|||data scientist asc early career",
+      "location": "fort worth tx",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:28c9ad11-c524-400c-a923-30ef55704eac",
+      "key": "lockheed martin|||artificial intelligence machine learning engineering early career space",
+      "location": "littleton co",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:61d0007d-fa7f-4c94-b0d9-d843a3436234",
+      "key": "lockheed martin|||machine learning engineer associate early career space",
+      "location": "littleton co",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:d002057b-9dd3-4606-8234-9daf9897a820",
+      "key": "ibm|||entry level product management",
+      "location": "poughkeepsie ny",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2eaf124eb7c84abdda8a35",
+      "key": "boeing|||real time software engineer associate or experienced",
+      "location": "st charles mo united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2e977f2b2cc6cccfe74481",
+      "key": "infosys|||specialist programmer",
+      "location": "south brunswick nj united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2e7b2a2b2cc6cccfe742c1",
+      "key": "asml|||software quality assurance engineer",
+      "location": "san jose ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b2ea933a1c613142a3b22ea",
+      "key": "deutsche bank|||bin sponsorship product analyst",
+      "location": "new york ny united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
