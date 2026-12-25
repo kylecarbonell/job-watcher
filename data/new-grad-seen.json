@@ -90245,6 +90245,42 @@
       "key": "nexiora holdings|||associate product analyst",
       "location": "austin tx united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:bd5bc55696999ba0bdd697f042efc6ffa31ef07f",
+      "key": "rtx|||software engineer new grad",
+      "location": "annapolis md",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2d831d01d02c0be7f12eb2",
+      "key": "hewlett packard enterprise|||software engineer i",
+      "location": "sunnyvale ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b2e1e0e241a73c892d42a44",
+      "key": "gartner|||product demo portuguese speaker recent college grads",
+      "location": "fort myers fl united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b2e2d212b2cc6cccfe73bac",
+      "key": "altice usa|||assoc product manager b2b",
+      "location": "bethpage ny united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b2e4265241a73c892d42ca5",
+      "key": "optimum financial group|||assoc product manager b2b",
+      "location": "bethpage ny united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b2e4ad5241a73c892d42e1b",
+      "key": "optimum|||assoc product manager b2b",
+      "location": "bethpage ny united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
