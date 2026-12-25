@@ -8591,6 +8591,24 @@
       "key": "microsoft|||software engineer",
       "location": "redmond wa united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:d3342a94-dae3-44ee-9b1d-9a9f00676599",
+      "key": "ibm|||entry level software engineer",
+      "location": "austin tx",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:d07ef26a-a384-4037-8679-db8b775437c3",
+      "key": "ibm|||entry level back end developer",
+      "location": "poughkeepsie ny",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:d002057b-9dd3-4606-8234-9daf9897a820",
+      "key": "ibm|||entry level product management",
+      "location": "poughkeepsie ny",
+      "source_key": "simplifyjobs-new-grad"
     }
   ]
 }
