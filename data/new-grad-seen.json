@@ -90407,6 +90407,156 @@
       "key": "blushcrunch studio|||qa tester mobile focus contractor",
       "location": "united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:d472abc8-d90c-44ef-ab19-dbc4eee8665f",
+      "key": "auria|||junior software developer",
+      "location": "colorado springs co reston va",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:2e04a71d-51ab-4a1f-8def-aae9f28717c9",
+      "key": "seacorp|||software engineer 1 4 tactical navigation systems",
+      "location": "norfolk va",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:505a25e4-90ce-4c55-82ae-c3f3f68d998a",
+      "key": "seacorp|||software engineer 1 combat systems development combat systems development",
+      "location": "middletown ri",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:3ad925eb-577a-49b7-a1d5-889f7c37a046",
+      "key": "seacorp|||software engineer 1",
+      "location": "newport ri",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:dd6dd3fd-6f13-4fbb-b58b-e9d5363e65f2",
+      "key": "huntington ingalls industries|||early career software engineer",
+      "location": "annapolis junction md",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:dac5dafe-cacc-4f6d-89a7-f82d52c302f5",
+      "key": "quevera|||python api developer software engineer 0",
+      "location": "annapolis junction md",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:83c652a5-05e7-4a0e-ab04-0f0763e29962",
+      "key": "quevera|||junior software engineer",
+      "location": "odenton md",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:a5f0ee27-0022-4c8c-80bd-2b26bc3a4c56",
+      "key": "engrain|||junior software developer",
+      "location": "greenwood village co",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:cd66658c-8034-4eca-bc3b-edf7f73931d8",
+      "key": "lloyds bank|||software engineer new grad",
+      "location": "halifax uk",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:b2b599fb-9ed0-4089-89f5-67b894a5b803",
+      "key": "lloyds bank|||software engineer new grad",
+      "location": "edinburgh uk",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:ef4af465-6d29-4274-8e27-47ab2aed3393",
+      "key": "lloyds bank|||software engineer new grad",
+      "location": "leeds uk",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:3dc5ad29-1968-4b1d-bc44-77ed1483edcf",
+      "key": "lloyds bank|||software engineer new grad",
+      "location": "bristol uk",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:4f5ded9e-aef3-4c23-8c8f-9cca2070dba9",
+      "key": "millennial software solutions|||entry level full stack developer",
+      "location": "chantilly va",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:d09cb782-230b-4c84-a59e-da984bc17b1d",
+      "key": "college board|||software engineer 1 new grad",
+      "location": "remote in usa united states",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:dad40b8f-df3f-42c8-9f98-0735ed2f52c2",
+      "key": "visa|||software engineer new grad",
+      "location": "austin tx",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:4a82ccc4-e154-4968-9e67-1b1c6ead068f",
+      "key": "visa|||software engineer new grad",
+      "location": "austin tx",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:3958494b-6174-48f4-9364-b7401314676c",
+      "key": "college board|||software engineer 1 new grad technology",
+      "location": "remote in usa united states",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:0e936f4c8610f9c0e812bf50985cf3345b847e01",
+      "key": "disco|||junior ai product engineer",
+      "location": "new york",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:b705f439e3936833667e354d0d167f926efbe16d",
+      "key": "fogsphere|||junior software engineer with site reliability engineering influences",
+      "location": "london uk",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:06868183-d444-4893-aab2-c047800e2558",
+      "key": "evri|||operations intelligence data analyst new grad operations intelligence",
+      "location": "morley uk",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:f30225230181786874aee670ae2ecf97528e885c",
+      "key": "bank of montreal|||business and process analyst new grad",
+      "location": "chicago il",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2f6dc0241a73c892d44391",
+      "key": "torentify|||cloud engineer 100 remote",
+      "location": "united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2de09b1edfd7030e5f5098",
+      "key": "hewlett packard enterprise|||software engineer i",
+      "location": "sunnyvale ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2f8152a1c613142a3b3075",
+      "key": "state of oklahoma|||applications developer",
+      "location": "oklahoma city ok united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b2f947a4eb7c84abdda99a3",
+      "key": "aldenaire|||associate product analyst",
+      "location": "chicago il united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
