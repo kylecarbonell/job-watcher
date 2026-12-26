@@ -90557,6 +90557,72 @@
       "key": "aldenaire|||associate product analyst",
       "location": "chicago il united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:87ebb9e4-267e-4b9c-a928-cfc331afa5ad",
+      "key": "tetramem|||software engineer 1 compiler runtime",
+      "location": "san jose ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:ebaabe2c-e6e3-42c7-9ac9-95445a48a7b4",
+      "key": "identity digital|||software engineer 1",
+      "location": "bellevue wa",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:34fc10fd-9c22-48fa-abc2-76a49f697f46",
+      "key": "identity digital|||software engineer 1",
+      "location": "toronto on canada",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:461f2ed7-f3ab-43bd-bd78-bdbcd15fbc76",
+      "key": "maverick power|||junior software developer research and development",
+      "location": "plano tx",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:c0c2fb2a-a52d-4323-babf-3f032163acf5",
+      "key": "united wheels|||junior data engineer",
+      "location": "miamisburg oh",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:a2e22a29-2636-435e-9d72-0b78b169d6a6",
+      "key": "red cat holdings|||junior autonomy and applied ai software engineer",
+      "location": "fort pierce fl",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:07a6dadf-9fcd-4962-9091-51e272747dc6",
+      "key": "booyah|||junior data analyst",
+      "location": "denver co",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b126c6e16fb26a9adf31031",
+      "key": "rhoback|||associate frontend developer ui ux",
+      "location": "charlottesville va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2fcb8aa1c613142a3b377e",
+      "key": "torentify|||software developer javascript html",
+      "location": "saint louis mo united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2fc037253dbcd7bb022eee",
+      "key": "torentify|||backend java developer",
+      "location": "glen allen va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b2607478adab3bec560d1f5",
+      "key": "wren kitchens|||junior product engagement associate",
+      "location": "barton upon humber england united kingdom",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
