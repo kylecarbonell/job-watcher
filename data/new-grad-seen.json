@@ -90389,6 +90389,18 @@
       "key": "deutsche bank|||bin sponsorship product analyst",
       "location": "new york ny united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:9210cf1f-6213-4b01-abb0-cb8369ea8af3",
+      "key": "britebound|||junior software engineer",
+      "location": "boston ma",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:ed8bed54-bf13-4504-a65b-a69b2b6924c7",
+      "key": "janson|||junior data analyst developer",
+      "location": "killeen tx",
+      "source_key": "simplifyjobs-new-grad"
     }
   ]
 }
