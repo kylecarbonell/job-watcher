@@ -8609,6 +8609,18 @@
       "key": "ibm|||entry level product management",
       "location": "poughkeepsie ny",
       "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:dad40b8f-df3f-42c8-9f98-0735ed2f52c2",
+      "key": "visa|||software engineer new grad",
+      "location": "austin tx",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:4a82ccc4-e154-4968-9e67-1b1c6ead068f",
+      "key": "visa|||software engineer new grad",
+      "location": "austin tx",
+      "source_key": "simplifyjobs-new-grad"
     }
   ]
 }
