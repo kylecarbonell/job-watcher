@@ -90635,6 +90635,54 @@
       "key": "mobility ideal health|||software engineer 1",
       "location": "edison nj",
       "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:96e4f19b-57ef-4034-bd52-1a226f2996bd",
+      "key": "bask health|||junior backend engineer",
+      "location": "remote in usa",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:50de9d82-3adc-4b62-a776-8edf256d186d",
+      "key": "bask health|||junior backend engineer platform",
+      "location": "remote in usa",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:ab0ff825-4776-4c80-804f-5dc624143d56",
+      "key": "bask health|||junior full stack engineer merchant tools",
+      "location": "remote in usa",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:cf765841a0638c901e78380d5e81bebd337d59a6",
+      "key": "jampack ai|||founding product engineer",
+      "location": "new york",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:d20e60f0-621e-42c4-8e0c-5668d3439eef",
+      "key": "bask health|||junior product manager patient experience",
+      "location": "remote in usa",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b13f78a05340fd786c5200a",
+      "key": "everest|||2027 information technology rotational development program",
+      "location": "warren nj united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b30cf4d241a73c892d45e38",
+      "key": "bytedance|||backend and infra software engineer graduate dev infra us 2027 start",
+      "location": "san jose ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2aaa8d90afa188b0bcd4b6",
+      "key": "mission technologies a division of hii|||early career software engineer 30877",
+      "location": "annapolis junction md united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
