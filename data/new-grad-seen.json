@@ -90683,6 +90683,24 @@
       "key": "mission technologies a division of hii|||early career software engineer 30877",
       "location": "annapolis junction md united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:15f44fe3-53a7-40ff-933f-753f8442c1b9",
+      "key": "pioneering evolution|||junior software engineer net angular",
+      "location": "arlington county arlington va",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b30b8caa1c613142a3b4a64",
+      "key": "lockheed martin|||software engineer early career",
+      "location": "sunnyvale ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6a42840a6c326942b4e831c7",
+      "key": "ciena|||software engineer new grad",
+      "location": "atlanta ga united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
