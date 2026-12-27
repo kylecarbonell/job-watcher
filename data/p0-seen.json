@@ -8621,6 +8621,12 @@
       "key": "visa|||software engineer new grad",
       "location": "austin tx",
       "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b30cf4d241a73c892d45e38",
+      "key": "bytedance|||backend and infra software engineer graduate dev infra us 2027 start",
+      "location": "san jose ca united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
