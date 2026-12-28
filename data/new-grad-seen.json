@@ -90737,6 +90737,24 @@
       "key": "wolverine trading|||software engineer n tiered software developer",
       "location": "chicago il united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:87cb64a1cd50d3010f96428180f68c767214b870",
+      "key": "nvidia|||software engineer new grad full stack",
+      "location": "united states",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b31ee312b2cc6cccfe77f79",
+      "key": "the atlantic|||engineer",
+      "location": "washington washington united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b31fd8c4eb7c84abddac5e6",
+      "key": "torentify|||data entry specialist java",
+      "location": "java south dakota united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
