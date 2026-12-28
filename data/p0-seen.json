@@ -8633,6 +8633,12 @@
       "key": "nvidia|||software engineer new grad full stack",
       "location": "united states",
       "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1fb3775db7d5b781939710",
+      "key": "google|||associate partner solutions engineer gtech ads sellside",
+      "location": "san francisco ca united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
