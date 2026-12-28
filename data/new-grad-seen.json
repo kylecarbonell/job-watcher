@@ -90701,6 +90701,42 @@
       "key": "ciena|||software engineer new grad",
       "location": "atlanta ga united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:69111ce7-003b-471b-ac27-5daf3fcce344",
+      "key": "niksun|||junior engineer products python",
+      "location": "princeton nj",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b31a89a241a73c892d46b26",
+      "key": "wolverine trading|||entry level c software engineer december 2026 graduates",
+      "location": "chicago il united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b31a88f241a73c892d46b22",
+      "key": "wolverine trading|||new grad c software engineer",
+      "location": "chicago il united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b31a88e241a73c892d46b21",
+      "key": "wolverine trading|||entry level c software engineer",
+      "location": "chicago il united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b31a88aa1c613142a3b57f9",
+      "key": "wolverine trading|||entry level c software engineer spring 2027 graduates",
+      "location": "chicago il united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b31a884a1c613142a3b57f1",
+      "key": "wolverine trading|||software engineer n tiered software developer",
+      "location": "chicago il united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
