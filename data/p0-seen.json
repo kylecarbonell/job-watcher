@@ -8627,6 +8627,12 @@
       "key": "bytedance|||backend and infra software engineer graduate dev infra us 2027 start",
       "location": "san jose ca united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:87cb64a1cd50d3010f96428180f68c767214b870",
+      "key": "nvidia|||software engineer new grad full stack",
+      "location": "united states",
+      "source_key": "simplifyjobs-new-grad"
     }
   ]
 }
