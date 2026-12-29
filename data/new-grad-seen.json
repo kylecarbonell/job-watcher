@@ -90911,6 +90911,120 @@
       "key": "legrand|||associate product manager",
       "location": "syracuse ny united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:601e5971-eb43-4ccb-a45f-09d6f1dddc35",
+      "key": "bae systems|||software engineer 1",
+      "location": "wayne nj",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:c0e9542d-f2fa-4edd-8430-0400dc08b3c5",
+      "key": "bae systems|||software engineer 1",
+      "location": "fort wayne in",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:a65f6baf-17a2-4352-b9da-cc9071534345",
+      "key": "united airlines|||junior full stack developer",
+      "location": "chicago il",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:eba259a3-0909-41e5-8491-e4fede983234",
+      "key": "united airlines|||junior full stack developer",
+      "location": "chicago il",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:e4e4eebcaa87539e7c809d0751368027aae195ab",
+      "key": "nvidia|||system software engineer new grad",
+      "location": "united states",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:6f44c800-c595-482f-94ee-85911dd9b54d",
+      "key": "general atomics|||machine learning engineer 1",
+      "location": "poway ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:5ed5463f-a908-4714-ba0d-d92cf856fe8b",
+      "key": "nvidia|||ai research scientist new grad",
+      "location": "santa clara ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:509ff67d-e77c-4c21-b8b6-1c323ddfd7a1",
+      "key": "infinite computer solutions|||junior product manager",
+      "location": "georgia",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b32f9cd241a73c892d4e1b8",
+      "key": "microsoft|||software engineer",
+      "location": "redmond wa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b32ce5e2b2cc6cccfe7e535",
+      "key": "crowdstrike|||software engineer sensor sensor performance and stability hybrid",
+      "location": "redmond wa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b32e584a1c613142a3bca1b",
+      "key": "united airlines|||junior full stack developer",
+      "location": "chicago il united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b32f2b3253dbcd7bb02c6ba",
+      "key": "ibm|||solution engineer confluent",
+      "location": "lisle il united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b32cf35253dbcd7bb02bb51",
+      "key": "venmo|||software engineer",
+      "location": "chicago il united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b32d2d44eb7c84abddb2c00",
+      "key": "canvas credit union|||symitar programmer analyst i",
+      "location": "lone tree co united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b32d029a1c613142a3bc2e8",
+      "key": "canvas credit union|||symitar programmer any i",
+      "location": "lone tree co united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b32c8ae76ff64cd1eb51df5",
+      "key": "spacex|||embedded software engineer wireless starlink",
+      "location": "palo alto ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b32cd9b76ff64cd1eb5206c",
+      "key": "wilson mcshane corporation|||cobol developer",
+      "location": "bloomington mn united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b32d6654eb7c84abddb2d6b",
+      "key": "symbotic|||new grad software engineer platform",
+      "location": "wilmington massachusetts united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b32edcf241a73c892d4de92",
+      "key": "sentry|||it product analyst hybrid work model",
+      "location": "freeport il 61032 united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
