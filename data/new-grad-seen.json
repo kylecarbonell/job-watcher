@@ -91025,6 +91025,42 @@
       "key": "sentry|||it product analyst hybrid work model",
       "location": "freeport il 61032 united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6abd4412064da25272dfc913",
+      "key": "jsl technologies inc|||entry level software engineer",
+      "location": "port hueneme ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b337fb5266ae79a6dd7fe25",
+      "key": "shield|||engineer ii integration new grad 6202",
+      "location": "arlington va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b334e978e18639b54389687",
+      "key": "clera|||product engineer",
+      "location": "san francisco ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b33720c266ae79a6dd7fc38",
+      "key": "mount saint mary s university|||web specialist web services department",
+      "location": "los angeles ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b3329a32b2cc6cccfe7fb77",
+      "key": "gourmet home products|||product development assistant",
+      "location": "new york ny united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b332721a9f16d41e7171471",
+      "key": "club demonstration services|||full time product demonstrator in costco",
+      "location": "lihue hi united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
