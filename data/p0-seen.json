@@ -8669,6 +8669,18 @@
       "key": "spacex|||embedded software engineer wireless starlink",
       "location": "palo alto ca united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b338e6d7705faf5cbe8a9e1",
+      "key": "bytedance|||backend development engineer graduate infrastructure platform delivery 2027 start",
+      "location": "san jose ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b338bc98c97ce6de2975b17",
+      "key": "google|||platform customer engineer startups google cloud",
+      "location": "austin tx united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
