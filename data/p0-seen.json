@@ -8681,6 +8681,24 @@
       "key": "google|||platform customer engineer startups google cloud",
       "location": "austin tx united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1a9d4fc431073053250d3b",
+      "key": "microsoft|||software engineer ctj poly",
+      "location": "annapolis junction md united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b33bea9cf95b79b8de63252",
+      "key": "microsoft|||software engineer",
+      "location": "redmond wa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b12f0ba8871bada0e27db37",
+      "key": "ibm|||application developer cloud fullstack",
+      "location": "brookhaven ga united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
