@@ -91061,6 +91061,102 @@
       "key": "club demonstration services|||full time product demonstrator in costco",
       "location": "lihue hi united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:8bbc1e7e-41ea-4609-aa18-525ea80f01d1",
+      "key": "washington nationals|||junior analyst game strategy",
+      "location": "washington washington",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b33c0de266ae79a6dd807d9",
+      "key": "bny|||associate full stack engineer",
+      "location": "new york ny united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6a51d03abf63b66c7997d339",
+      "key": "oklo inc|||software engineer i",
+      "location": "santa clara ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1a9d4fc431073053250d3b",
+      "key": "microsoft|||software engineer ctj poly",
+      "location": "annapolis junction md united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b33bea9cf95b79b8de63252",
+      "key": "microsoft|||software engineer",
+      "location": "redmond wa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b33d3637705faf5cbe8b50a",
+      "key": "vivsoft|||junior salesforce developer",
+      "location": "united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b12f0ba8871bada0e27db37",
+      "key": "ibm|||application developer cloud fullstack",
+      "location": "brookhaven ga united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2dcd54236dc79e96def883",
+      "key": "morgan stanley|||associate software engineer",
+      "location": "alpharetta ga united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2139a9f16ddea9fb4bced7",
+      "key": "accenture|||manchester technology degree apprenticeship 2027",
+      "location": "manchester england united kingdom",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b338bc98c97ce6de2975b17",
+      "key": "google|||platform customer engineer startups google cloud",
+      "location": "austin tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b338fec8c97ce6de2975c4b",
+      "key": "bae systems|||engineering leadership development program embedded software",
+      "location": "sterling heights mi united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b338e6d7705faf5cbe8a9e1",
+      "key": "bytedance|||backend development engineer graduate infrastructure platform delivery 2027 start",
+      "location": "san jose ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b33a428cf95b79b8de62e50",
+      "key": "state of hawai i|||information technology band a programmer oahu",
+      "location": "downtown hi united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b33ead48a2fac6e2201be8a",
+      "key": "quidelortho|||informatics solution engineer",
+      "location": "texas united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b33ed2c7705faf5cbe8bede",
+      "key": "parsons corporation|||software engineer ts",
+      "location": "centreville va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b33c7c68a2fac6e2201b22c",
+      "key": "njm insurance group|||insurance product management analyst associate hybrid",
+      "location": "trenton nj united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
