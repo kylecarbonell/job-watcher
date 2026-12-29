@@ -8639,6 +8639,36 @@
       "key": "google|||associate partner solutions engineer gtech ads sellside",
       "location": "san francisco ca united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:e4e4eebcaa87539e7c809d0751368027aae195ab",
+      "key": "nvidia|||system software engineer new grad",
+      "location": "united states",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:5ed5463f-a908-4714-ba0d-d92cf856fe8b",
+      "key": "nvidia|||ai research scientist new grad",
+      "location": "santa clara ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b32f9cd241a73c892d4e1b8",
+      "key": "microsoft|||software engineer",
+      "location": "redmond wa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b32f2b3253dbcd7bb02c6ba",
+      "key": "ibm|||solution engineer confluent",
+      "location": "lisle il united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b32c8ae76ff64cd1eb51df5",
+      "key": "spacex|||embedded software engineer wireless starlink",
+      "location": "palo alto ca united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
