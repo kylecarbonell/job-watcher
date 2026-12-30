@@ -91325,6 +91325,72 @@
       "key": "ariat international|||product information analyst",
       "location": "san leandro ca united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:6b927903c741e2b93a7d0c2ee335df140e74d8d8",
+      "key": "cencora|||engineer 1 full stack engineering",
+      "location": "pennsylvania",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b12e1a927e95e21ac714833",
+      "key": "ibm|||application developer java web technologies",
+      "location": "durham nc united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b34ea3e2509c7c268dd6fc3",
+      "key": "mcculla ireland ltd|||quality assurance assistant",
+      "location": "lisburn northern ireland united kingdom",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b34324b8c97ce6de2978aeb",
+      "key": "venmo|||software engineer ios",
+      "location": "new york ny united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1851a12577beec1bc15e5f",
+      "key": "oracle|||junior federal enterprise architect va",
+      "location": "united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b34a0758c97ce6de2979ef9",
+      "key": "tsc|||embedded software engineer",
+      "location": "huntsville al united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b34a46a29124bfbce9be96b",
+      "key": "brown university health|||applications analyst",
+      "location": "providence ri united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b34f41a15592f2f616f755e",
+      "key": "microsoft|||software engineer",
+      "location": "redmond wa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b34f4102509c7c268dd70e9",
+      "key": "microsoft|||software engineer",
+      "location": "redmond wa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b35076ddc2f7ffbf87d3561",
+      "key": "blue square|||product specialist",
+      "location": "doncaster england united kingdom",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b34bc4e266ae79a6dd845ee",
+      "key": "its|||junior category manager",
+      "location": "harlow england united kingdom",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
