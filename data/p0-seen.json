@@ -8741,6 +8741,18 @@
       "key": "microsoft|||software engineer",
       "location": "redmond wa united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b35400e4aff1da020ca411f",
+      "key": "microsoft|||software engineer ctj poly",
+      "location": "redmond wa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b12f2ae8871bada0e27dd0c",
+      "key": "ibm|||application developer cloud fullstack",
+      "location": "dallas tx united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
