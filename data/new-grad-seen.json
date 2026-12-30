@@ -91247,6 +91247,84 @@
       "key": "iff|||sensory panel leader product experience researcher i",
       "location": "south brunswick new jersey united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:5af6530ac82fa499e24dbe657fd3818e52382fd1",
+      "key": "jsl technologies|||entry level software engineer",
+      "location": "port hueneme ca",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b34564b7705faf5cbe8e08a",
+      "key": "assa abloy group|||junior software developer",
+      "location": "mississauga ontario canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b348b908c97ce6de2979c09",
+      "key": "bytedance|||software engineer graduate traffic infrastructure 2027 start",
+      "location": "san jose ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b34606d266ae79a6dd83940",
+      "key": "motorola solutions|||embedded software engineer",
+      "location": "allen tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b345c148c97ce6de2979487",
+      "key": "lyft|||software engineer",
+      "location": "san francisco ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b34524029124bfbce9bdc5b",
+      "key": "serco|||junior application developer hybrid toronto",
+      "location": "toronto on canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b21c6627f1a1669054d3387",
+      "key": "bae systems|||cloud engineer",
+      "location": "sterling va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b21a6c13313803f2057fb4d",
+      "key": "mongodb|||software engineer 2 atlas growth partner integrations",
+      "location": "new york ny united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b348b5f29124bfbce9be571",
+      "key": "tigercat industries|||electronic systems software developer",
+      "location": "cambridge on canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b34464a7705faf5cbe8dd25",
+      "key": "paypal|||software engineer ios",
+      "location": "new york ny united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b344795cf95b79b8de6610c",
+      "key": "highmark health|||associate software engineer",
+      "location": "pittsburgh pa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b3454268a2fac6e2201dfba",
+      "key": "northwell health|||associate product services management analyst",
+      "location": "lake success ny united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b345501cf95b79b8de663ce",
+      "key": "ariat international|||product information analyst",
+      "location": "san leandro ca united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
