@@ -8699,6 +8699,24 @@
       "key": "ibm|||application developer cloud fullstack",
       "location": "brookhaven ga united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b348b908c97ce6de2979c09",
+      "key": "bytedance|||software engineer graduate traffic infrastructure 2027 start",
+      "location": "san jose ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b345c148c97ce6de2979487",
+      "key": "lyft|||software engineer",
+      "location": "san francisco ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b21a6c13313803f2057fb4d",
+      "key": "mongodb|||software engineer 2 atlas growth partner integrations",
+      "location": "new york ny united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
