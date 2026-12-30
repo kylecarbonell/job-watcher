@@ -91157,6 +91157,96 @@
       "key": "njm insurance group|||insurance product management analyst associate hybrid",
       "location": "trenton nj united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:a3fbe24c-94a3-4fa0-a788-91e0d9347ee5",
+      "key": "lindy|||full stack software engineer early career",
+      "location": "san francisco",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:1f2b38188c7ebed9ac72904dbb75ab07966fdc51",
+      "key": "greatamerica financial services|||software engineer 1",
+      "location": "cedar rapids ia",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:a6c4199d-2ef8-486f-be5a-4bec3bdb61d4",
+      "key": "bank of montreal|||data science analyst new grad audit ai analytics",
+      "location": "toronto on canada",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:5be85b1e-bea2-480d-84e9-2c7cee51976d",
+      "key": "bank of montreal|||data science analyst new grad audit ai analytics",
+      "location": "toronto on canada",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:8d771f2f-8f5b-4171-b168-c1781a808b9a",
+      "key": "bank of montreal|||data science analyst new grad audit ai analytics",
+      "location": "toronto on canada",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:d16501c4-53dc-4487-86ec-85031e4e25ce",
+      "key": "bank of montreal|||data science analyst new grad audit ai analytics",
+      "location": "toronto on canada",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b3419c78c97ce6de297824f",
+      "key": "together ai|||software engineer new grad 2027",
+      "location": "san francisco ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b21b8da7f1a1669054d2971",
+      "key": "bae systems|||cloud engineer",
+      "location": "sterling va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b342bb129124bfbce9bd22b",
+      "key": "teradyne|||software engineering co op spring 2027 teradyne north reading ma",
+      "location": "north reading ma united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6a805c0a927c79391ad103ac",
+      "key": "pemco|||software engineer",
+      "location": "seattle wa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b218b213e9ec7da8310bb42",
+      "key": "bae systems|||engineer i ios test",
+      "location": "washington ohio united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b3427facf95b79b8de65731",
+      "key": "milliman|||product analyst milwaukee mortgage solutions hybrid",
+      "location": "brookfield wi united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b3403487705faf5cbe8c88a",
+      "key": "pure insurance|||product technician specialist",
+      "location": "united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b33faf38a2fac6e2201c4db",
+      "key": "buywander|||product grading associate",
+      "location": "denver co united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b33f1d829124bfbce9bbdbc",
+      "key": "iff|||sensory panel leader product experience researcher i",
+      "location": "south brunswick new jersey united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
