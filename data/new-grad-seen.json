@@ -91391,6 +91391,174 @@
       "key": "its|||junior category manager",
       "location": "harlow england united kingdom",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:be798287-4eb9-4c3c-a176-10728f3795c4",
+      "key": "achievers|||junior software engineer",
+      "location": "toronto on canada",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:49c90d69-2644-4296-82a1-3983564973b7",
+      "key": "loop|||ai software engineer new grad",
+      "location": "san francisco",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:9a14fd93-fd38-4aef-b16a-1ab877ceb461",
+      "key": "loop|||ai software engineer new grad",
+      "location": "chicago il",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:27871362-11f9-4c55-9985-92178f11b1a3",
+      "key": "loop|||ai software engineer new grad",
+      "location": "new york",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:1c9a95f3-9922-4703-a24f-3b8da92709f9",
+      "key": "jb harris group|||junior business data analyst",
+      "location": "newnan ga",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:cf192bd1fc24888ef4a763235c7e6516b0e5ce71",
+      "key": "janson|||junior data analyst developer",
+      "location": "killeen tx",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b3558eb54de026ba79fb520",
+      "key": "walter findlay ltd|||quality assurance technician",
+      "location": "caldwell id united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b3540e1dc2f7ffbf87d466a",
+      "key": "boeing|||software engineer associate experienced or senior bixby",
+      "location": "seal beach ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b35400e4aff1da020ca411f",
+      "key": "microsoft|||software engineer ctj poly",
+      "location": "redmond wa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b353c4ed57a28677af86ebc",
+      "key": "healthpartners|||application analyst and developer epic radiant",
+      "location": "bloomington mn united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b353aa9dc2f7ffbf87d43ef",
+      "key": "hudson hospital clinic|||application analyst and developer epic radiant",
+      "location": "bloomington mn united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b353a9c54de026ba79fa9ab",
+      "key": "park nicollet health services|||application analyst and developer epic radiant",
+      "location": "bloomington mn united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b353956dc2f7ffbf87d438a",
+      "key": "amery hospital clinic|||application analyst and developer epic radiant",
+      "location": "bloomington mn united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b35365e4c09c305ccd91af5",
+      "key": "olivia hospital clinic|||application analyst and developer epic radiant",
+      "location": "bloomington mn united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b3513eedc2f7ffbf87d36e7",
+      "key": "achievers|||junior software engineer",
+      "location": "toronto on canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b12f2ae8871bada0e27dd0c",
+      "key": "ibm|||application developer cloud fullstack",
+      "location": "dallas tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b3522374c09c305ccd913e2",
+      "key": "torentify|||associate software engineer",
+      "location": "albuquerque nm united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b3516ba4c09c305ccd91058",
+      "key": "canda solutions|||implementation specialist level 1",
+      "location": "columbia md united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6afd0fcf56aa9772e7d5656a",
+      "key": "boeing|||software engineer entry level",
+      "location": "annapolis junction md united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b351a5d4aff1da020ca343f",
+      "key": "advanced facility solutions|||web developer",
+      "location": "san jose ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b351814dc2f7ffbf87d384b",
+      "key": "next|||product operations assistant",
+      "location": "leicester leicestershire united kingdom",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b355311dc2f7ffbf87d4cf2",
+      "key": "fortress information security|||fastlane product associate dow",
+      "location": "orlando fl united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6adfc584c5c64fa3d9cbf638",
+      "key": "abercrombie fitch co|||associate analyst product facing insight analytics a f co",
+      "location": "united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6adfcf735dc7953215a4324d",
+      "key": "shorr packaging corp|||national accounts corrugated product manager i",
+      "location": "cincinnati oh united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b2a56d690afa188b0bcb98f",
+      "key": "best buy|||swat product flow specialist",
+      "location": "tinley park il united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b2a572782ee6486b0b5090a",
+      "key": "best buy|||swat product flow specialist",
+      "location": "st peters mo united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b2a55bd0f76006e96e09f81",
+      "key": "best buy|||swat product flow specialist",
+      "location": "brentwood tn united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b2a5804fa9450e2fd0794c9",
+      "key": "best buy|||swat product flow specialist",
+      "location": "dearborn mi united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
