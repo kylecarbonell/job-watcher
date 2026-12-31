@@ -8765,6 +8765,36 @@
       "key": "microsoft|||software engineer",
       "location": "redmond wa united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:d21664f8581cfac2114e472711f94217fa4c6c97",
+      "key": "adobe|||software engineer new grad",
+      "location": "6 locationsseattle wa san francisco austin tx san jose ca new york lehi ut",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:b8abd8a8aa282fdfa18d94695c67d60fb5e1a860",
+      "key": "adobe|||machine learning engineer new grad",
+      "location": "7 locationsseattle wa san francisco austin tx san jose ca waltham ma new york lehi ut",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b364da86887318a209cfac7",
+      "key": "bytedance|||frontend software engineer multiple positions",
+      "location": "seattle wa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2245d893b485be5433dee3",
+      "key": "qualcomm|||software engineer automotive platform",
+      "location": "san diego ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b3631644d43cd23618cd733",
+      "key": "bytedance|||software development engineer graduate intent based networking 2027 start",
+      "location": "san jose ca united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
