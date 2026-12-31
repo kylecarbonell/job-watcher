@@ -91631,6 +91631,54 @@
       "key": "best buy|||swat product flow specialist",
       "location": "collegeville pa united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b35e1b8d57a28677af897bb",
+      "key": "agiliti|||associate software engineer",
+      "location": "minneapolis mn united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b35de094aff1da020ca691e",
+      "key": "agiliti|||associate software engineer",
+      "location": "minneapolis mn united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b35be0cdc2f7ffbf87d699f",
+      "key": "b4corp|||812350 software engineer 300 000 00",
+      "location": "herndon va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b35a06e23c9935090aedcb4",
+      "key": "bering straits native corporation bsnc|||junior software engineer",
+      "location": "dayton oh united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b35817b54de026ba79fc2fe",
+      "key": "amazon|||software development engineer i",
+      "location": "seattle wa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6afcf44dd16375029492870b",
+      "key": "boeing|||software engineer entry level",
+      "location": "annapolis junction md united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b35b3e054de026ba79fccfb",
+      "key": "mgm resorts international|||computer engineer the cosmopolitan of las vegas",
+      "location": "las vegas nv united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b35f13f54de026ba79fd592",
+      "key": "microsoft|||software engineer",
+      "location": "redmond wa united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
