@@ -8753,6 +8753,18 @@
       "key": "ibm|||application developer cloud fullstack",
       "location": "dallas tx united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b35817b54de026ba79fc2fe",
+      "key": "amazon|||software development engineer i",
+      "location": "seattle wa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b35f13f54de026ba79fd592",
+      "key": "microsoft|||software engineer",
+      "location": "redmond wa united states",
+      "source_key": "jobright-swe-new-grad"
     }
   ]
 }
