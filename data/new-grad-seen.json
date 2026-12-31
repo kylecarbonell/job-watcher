@@ -91559,6 +91559,78 @@
       "key": "best buy|||swat product flow specialist",
       "location": "dearborn mi united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:da046f58-4304-4048-b4ae-46640efc18df",
+      "key": "phenom people|||product development engineer 1 ai native",
+      "location": "horsham pa",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:823e379fe4491669817cc0dc046921ca9b8a6ef9",
+      "key": "maverick power|||junior software developer research and development",
+      "location": "plano tx",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b3596dc4aff1da020ca5e54",
+      "key": "quanta manufacturing fremont|||test engineer lvl 1 early career",
+      "location": "fremont ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b357d514aff1da020ca5812",
+      "key": "education services llc|||multimedia web content developer",
+      "location": "draper ut united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b356ad0dc2f7ffbf87d55bb",
+      "key": "quecon inc|||system administrator infrastructure engineer",
+      "location": "egg harbor township nj united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b3566794aff1da020ca4efa",
+      "key": "carollo engineers|||infrastructure engineer all levels entry through senior",
+      "location": "walnut creek ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6ac5af5e4ac55253f5d77ec3",
+      "key": "fish richardson p c|||technology specialist computer science and electrical engineering",
+      "location": "boston ma united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b356de8d57a28677af88138",
+      "key": "ferguson|||quality assurance associate i",
+      "location": "upper marlboro md united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b3586b654de026ba79fc481",
+      "key": "shameless foods|||product development coordinator",
+      "location": "santa ana ca united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b357e5a4aff1da020ca584b",
+      "key": "shameless foods|||product development coordinator",
+      "location": "santa ana ca united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b356f204aff1da020ca52a8",
+      "key": "best buy|||swat product flow specialist",
+      "location": "estero fl united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b356c604c09c305ccd92f84",
+      "key": "best buy|||swat product flow specialist",
+      "location": "collegeville pa united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
