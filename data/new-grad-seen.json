@@ -91679,6 +91679,108 @@
       "key": "microsoft|||software engineer",
       "location": "redmond wa united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:d21664f8581cfac2114e472711f94217fa4c6c97",
+      "key": "adobe|||software engineer new grad",
+      "location": "6 locationsseattle wa san francisco austin tx san jose ca new york lehi ut",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:0cf77fed-3c34-4add-918b-069d7a20bee6",
+      "key": "betty|||junior insights analyst",
+      "location": "london uk",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:b8abd8a8aa282fdfa18d94695c67d60fb5e1a860",
+      "key": "adobe|||machine learning engineer new grad",
+      "location": "7 locationsseattle wa san francisco austin tx san jose ca waltham ma new york lehi ut",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b23f93b4f423626a864b1a3",
+      "key": "jefferies|||2027 technology associate new york ib crm analytics",
+      "location": "new york ny united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b367467dc2f7ffbf87d7e0d",
+      "key": "boeing|||software engineer associate or experienced",
+      "location": "chantilly va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b3671662b2a00ec06fcc65d",
+      "key": "bae systems|||software engineer i",
+      "location": "fort wayne in united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b356cf04aff1da020ca51d5",
+      "key": "state of arkansas|||quality assurance specialist",
+      "location": "jonesboro ar united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b36520f6887318a209cfbbf",
+      "key": "belay technologies|||junior software engineer",
+      "location": "fort meade md united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b364da86887318a209cfac7",
+      "key": "bytedance|||frontend software engineer multiple positions",
+      "location": "seattle wa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b2245d893b485be5433dee3",
+      "key": "qualcomm|||software engineer automotive platform",
+      "location": "san diego ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b3631644d43cd23618cd733",
+      "key": "bytedance|||software development engineer graduate intent based networking 2027 start",
+      "location": "san jose ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b232e3b665b591caac409d7",
+      "key": "tenstorrent|||staff engineer cpu formal verification",
+      "location": "austin tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1ad6cc4bab701e690c8e01",
+      "key": "eaton|||software engineer",
+      "location": "davenport ia united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b364f37d5e448a481eb745c",
+      "key": "phillips 66|||it analyst industrial placement",
+      "location": "south killingholme england united kingdom",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b3624a64d43cd23618cd5cf",
+      "key": "arcticom llc a bsnc company|||junior software engineer",
+      "location": "dayton oh united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b1a1df1251d77672327dd14",
+      "key": "matx|||technical product manager",
+      "location": "united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b36432bd5e448a481eb72e9",
+      "key": "construction innovations llc|||assistant technical product specialist",
+      "location": "mather ca united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
