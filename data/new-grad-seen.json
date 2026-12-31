@@ -91781,6 +91781,96 @@
       "key": "construction innovations llc|||assistant technical product specialist",
       "location": "mather ca united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:0f4e0eaf-020c-465c-b7e3-118e39a53384",
+      "key": "northwestern mutual|||data engineer 1",
+      "location": "milwaukee wi",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b36bd096887318a209d12fc",
+      "key": "onyx point llc|||cloud software engineer 1 kr6290",
+      "location": "hanover md united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b36a3482b2a00ec06fcd33d",
+      "key": "mcsg technologies|||cfs software developer",
+      "location": "greenbelt md united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6ac5a7f40e027c0f3b3afc71",
+      "key": "fish richardson p c|||technology specialist computer science and electrical engineering",
+      "location": "atlanta ga united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b36991d58d1f681241530a6",
+      "key": "siemens digital industries software|||application engineering information developer and technical writer",
+      "location": "santa clara ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b1192653e3468f6f3db7bae",
+      "key": "wyetech llc|||cswe1 cloud software engineer",
+      "location": "annapolis junction md united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b12ddee27e95e21ac714624",
+      "key": "ibm|||application developer hybrid cloud manage",
+      "location": "paramus nj united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b3679b36887318a209d01d1",
+      "key": "deloitte|||tech transformation engineering new grad 2027 multiple locations",
+      "location": "toronto on canada",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b11d516085aa0770a92fb99",
+      "key": "ibm|||application developer rdbms",
+      "location": "dallas tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b12e2e827e95e21ac714959",
+      "key": "ibm|||application developer open source",
+      "location": "dallas tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b12f2b2593d8542eff5287b",
+      "key": "ibm|||application developer cloud fullstack",
+      "location": "paramus nj united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b35423e4c09c305ccd91f4a",
+      "key": "dev10|||entry level software developer",
+      "location": "chicago il united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b35423c54de026ba79fac46",
+      "key": "dev10|||entry level software developer",
+      "location": "dallas tx united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b368e794d43cd23618ce77b",
+      "key": "bae systems|||software engineer i",
+      "location": "fort wayne in united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b369ddc4d43cd23618ceaed",
+      "key": "volexity|||product manager cybersecurity washington dc",
+      "location": "silver spring md united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
