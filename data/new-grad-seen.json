@@ -91991,6 +91991,60 @@
       "key": "microsoft|||software engineer",
       "location": "redmond wa united states",
       "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:f3b03198-02a1-45ad-a969-18a559c1d6d5",
+      "key": "janson|||junior data analyst developer",
+      "location": "fort cavazos tx",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6aa3b7184238ea18d430da74",
+      "key": "standard solar|||platform developer",
+      "location": "rockville md united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6ac5a6460e027c0f3b3afc44",
+      "key": "fish richardson p c|||technology specialist computer science and electrical engineering",
+      "location": "silicon valley california united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b3808afdc2f7ffbf87dc4bf",
+      "key": "boeing|||software engineer associate or experienced",
+      "location": "colorado springs co united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b38085dd5e448a481ebc224",
+      "key": "boeing|||software systems engineer associate or experienced",
+      "location": "colorado springs co united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b382b7e2b2a00ec06fd151a",
+      "key": "eliseai|||associate product manager housing",
+      "location": "san francisco ca united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b38255b4d43cd23618d2d7f",
+      "key": "jacques marie mage|||product development coordinator",
+      "location": "los angeles ca united states",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b38027e2b2a00ec06fd0f38",
+      "key": "eliseai|||product solutions analyst housing",
+      "location": "toronto on canada",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b37e0702b2a00ec06fd03bf",
+      "key": "loft|||product development production coordinator",
+      "location": "new york city ny united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
