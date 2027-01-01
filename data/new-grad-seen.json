@@ -91871,6 +91871,30 @@
       "key": "volexity|||product manager cybersecurity washington dc",
       "location": "silver spring md united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b243399426e365208324d8d",
+      "key": "payit|||associate cloud engineer",
+      "location": "kansas city",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b36c71edc2f7ffbf87d92c5",
+      "key": "intact insurance u s|||software developer i hybrid",
+      "location": "canton ma united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b36d8ed4d43cd23618cf8f4",
+      "key": "visa|||sw engineer",
+      "location": "foster city ca united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b36cadd58d1f68124153e1d",
+      "key": "taco inc|||product management specialist",
+      "location": "cranston ri united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
