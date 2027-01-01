@@ -91895,6 +91895,72 @@
       "key": "taco inc|||product management specialist",
       "location": "cranston ri united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:5d07a338-7e90-4e44-b20a-fc12e318d0d4",
+      "key": "netjets|||software engineer new grad",
+      "location": "columbus oh",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:e705666b1f122a337e3cfde49483f6c7f9afefa4",
+      "key": "lockheed martin|||software engineer early career space",
+      "location": "huntsville al",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:c6cae378aab8f980a023ccd6270b142e28f89157",
+      "key": "lattice semiconductor|||junior bmc firmware engineer",
+      "location": "duluth ga",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:f2af1c8c9808a576a68eaa0708b45bfde0932d58",
+      "key": "lockheed martin|||data analyst early career",
+      "location": "fort worth tx",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:03971cbf7a04aa757b2754c09ab14bb04408a324",
+      "key": "lockheed martin|||data analyst early career grs core lmls aero segment",
+      "location": "fort worth tx",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:b0baeaefcad3c1cbbf78c56f7ccc81101634a07c",
+      "key": "lockheed martin|||data scientist asc early career",
+      "location": "fort worth tx",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b11d715085aa0770a92fd15",
+      "key": "westinghouse electric company|||project procurement engineer",
+      "location": "cranberry township pa united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b373f404d43cd23618d063e",
+      "key": "apogee research llc|||embedded software engineer",
+      "location": "arlington va united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6b372030dc2f7ffbf87da004",
+      "key": "university of minnesota|||technology and web development assistant",
+      "location": "minneapolis mn united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b35163bdc2f7ffbf87d37b1",
+      "key": "mayfair mayfair|||product builder product owner",
+      "location": "london england united kingdom",
+      "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b3511cb23c9935090aeac9c",
+      "key": "mayfair mayfair|||product builder product owner",
+      "location": "london england united kingdom",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
