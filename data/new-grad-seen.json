@@ -92063,6 +92063,18 @@
       "key": "eliseai|||product operations associate finance transformation future platforms housing",
       "location": "new york ny united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:74b3ce1db16787ff39698a77665d202eb19d2272",
+      "key": "booz allen|||data scientist junior",
+      "location": "quantico va stafford va",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b258548b389ac6326ac1928",
+      "key": "appian|||product manager",
+      "location": "mclean va united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
