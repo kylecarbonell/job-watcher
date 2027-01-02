@@ -92045,6 +92045,24 @@
       "key": "loft|||product development production coordinator",
       "location": "new york city ny united states",
       "source_key": "jobright-pm-new-grad"
+    },
+    {
+      "id": "simplifyjobs-new-grad:9fcdcfa8-456c-406a-b2fb-c681aebf6bfd",
+      "key": "flexi software|||junior full stack software engineer",
+      "location": "atlanta ga",
+      "source_key": "simplifyjobs-new-grad"
+    },
+    {
+      "id": "jobright-swe-new-grad:6aa384bd4233a2201a2b1c7c",
+      "key": "standard solar|||platform developer",
+      "location": "rockville md united states",
+      "source_key": "jobright-swe-new-grad"
+    },
+    {
+      "id": "jobright-pm-new-grad:6b3846834d43cd23618d30a9",
+      "key": "eliseai|||product operations associate finance transformation future platforms housing",
+      "location": "new york ny united states",
+      "source_key": "jobright-pm-new-grad"
     }
   ]
 }
